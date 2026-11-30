@@ -151,8 +151,8 @@ export default async function Page(props: Params) {
             <Link href="/case-study/" className="text-sm font-medium text-orange-ink hover:underline">← Case studies</Link>
             <div className="mt-8 max-w-5xl">
               <p className="text-sm font-semibold uppercase tracking-[0.16em] text-orange-ink">Restaurant marketing case study · Fielmente × Eazotel</p>
-              <h1 className="mt-5 text-4xl font-semibold leading-tight text-primary2 md:text-6xl">Syah Udaipur: Turning Tripadvisor discovery into direct guest enquiries</h1>
-              <p className="mt-6 max-w-3xl text-lg leading-8 text-[#55536E]">How Fielmente combined Tripadvisor sponsored advertising, a dedicated reservation website and Eazotel guest engagement for an intimate six-seat restaurant in Udaipur.</p>
+              <h1 className="mt-5 text-4xl font-semibold leading-tight text-primary2 md:text-6xl">Syah Udaipur: From #9 to #5 on Tripadvisor in under two months</h1>
+              <p className="mt-6 max-w-3xl text-lg leading-8 text-[#55536E]">A four-position climb into Udaipur’s Top 5 restaurants, alongside Fielmente’s Tripadvisor sponsored advertising, dedicated reservation website and Eazotel guest engagement.</p>
               <div className="mt-8 flex flex-wrap gap-3">{["Tripadvisor Advertising","Landing Page","Eazotel"].map(t=><span key={t} className="rounded-full border border-[#E4E3EC] bg-[#f8f8fb] px-4 py-2 text-sm font-medium text-primary2">{t}</span>)}</div>
             </div>
           </Container>
@@ -240,6 +240,30 @@ export default async function Page(props: Params) {
 
       {data.slug === "syah-udaipur-tripadvisor-ads" && (
         <SectionWithContainer sectionClassName="">
+          <section className="mx-auto max-w-6xl space-y-7" aria-labelledby="syah-ranking">
+            <div className="max-w-4xl">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-orange-ink">Tripadvisor ranking evidence · 30 November 2026</p>
+              <h2 id="syah-ranking" className="mt-3 text-3xl font-semibold leading-tight text-primary2 md:text-4xl">From #9 to #5 of 961 restaurants in Udaipur</h2>
+              <p className="mt-4 text-base leading-8 text-[#55536E]">In under two months, Syah moved up four positions during our engagement. Its listing shows a 5.0 rating across 327 reviews, placing it in the top 1% by restaurant rank.</p>
+            </div>
+            <div className="grid items-center gap-4 rounded-2xl border border-[#E4E3EC] bg-[#f8f8fb] p-6 text-center sm:grid-cols-3 md:p-8">
+              <div><p className="text-xs font-semibold uppercase tracking-wider text-[#55536E]">Starting rank</p><p className="mt-2 text-5xl font-bold text-primary2">#9</p><p className="mt-2 text-sm text-[#55536E]">October 2026 · team-reported</p></div>
+              <div><p className="text-3xl font-bold text-[#257a59]">↑ 4 positions</p><p className="mt-2 text-sm text-[#55536E]">Under two months</p></div>
+              <div><p className="text-xs font-semibold uppercase tracking-wider text-[#55536E]">Current rank</p><p className="mt-2 text-5xl font-bold text-[#257a59]">#5</p><p className="mt-2 text-sm text-[#55536E]">30 November 2026 · listing screenshot</p></div>
+            </div>
+            <figure className="overflow-hidden rounded-2xl border border-[#E4E3EC] bg-white shadow-sm">
+              <a href="/images/blog/syah-udaipur-tripadvisor-ranking-30-nov-2026.png" target="_blank" rel="noopener noreferrer" aria-label="Open original Tripadvisor ranking screenshot at full resolution">
+                <Image src="/images/blog/syah-udaipur-tripadvisor-ranking-30-nov-2026.png" alt="Original Tripadvisor screenshot showing Syah Udaipur ranked number 5 of 961 restaurants, with a 5.0 rating from 327 reviews and a separate sponsored ad above the listing" width={2048} height={1505} sizes="(max-width: 768px) 100vw, 1100px" className="block h-auto w-full object-contain" />
+              </a>
+              <figcaption className="border-t border-[#E4E3EC] px-5 py-4 text-sm leading-6 text-[#55536E]">Original campaign-team screenshot, 30 November 2026. The listing rank is visible below the restaurant name; the banner marked “Ad” is separate paid visibility. Click to view the full screenshot.</figcaption>
+            </figure>
+            <p className="text-sm leading-7 text-[#55536E]">The starting rank of #9 is reported by the team. This screenshot verifies the #5 listing rank, not a causal link between paid advertising and organic rank.</p>
+          </section>
+        </SectionWithContainer>
+      )}
+
+      {data.slug === "syah-udaipur-tripadvisor-ads" && (
+        <SectionWithContainer sectionClassName="">
           <article className="mx-auto max-w-6xl space-y-16">
             <header className="mx-auto max-w-4xl text-center">
               <p className="text-sm font-semibold uppercase tracking-[0.24em] text-orange-ink">The complete guest journey</p>
@@ -273,7 +297,7 @@ export default async function Page(props: Params) {
               <p className="mt-6 text-sm text-white/70">A reservation request is not a confirmed booking; confirmation remains with the restaurant.</p>
             </div>
             <div className="space-y-7">
-              <div className="max-w-3xl"><span className="text-sm font-bold tracking-[0.2em] text-orange-ink">04 / MEASURE</span><h3 className="mt-3 text-3xl font-semibold text-primary2 md:text-4xl">What the Tripadvisor dashboard actually shows</h3><p className="mt-4 text-lg leading-8 text-[#55536E]">These figures come from the campaign screenshot supplied by the team. They demonstrate visibility and clicks, not verified bookings or revenue.</p></div>
+              <div className="max-w-3xl"><span className="text-sm font-bold tracking-[0.2em] text-orange-ink">04 / MEASURE</span><h3 className="mt-3 text-3xl font-semibold text-primary2 md:text-4xl">What the Tripadvisor dashboard actually shows</h3><p className="mt-4 text-lg leading-8 text-[#55536E]">These historical figures come from the initial October 2026 campaign screenshot supplied by the team. They demonstrate paid visibility and clicks, not verified bookings or revenue.</p></div>
               <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">{[{label:"Booked impressions",value:"42,252"},{label:"Delivered impressions",value:"4,567"},{label:"Ad clicks",value:"31"},{label:"Click-through rate",value:"0.68%"}].map(m=><div key={m.label} className="rounded-2xl border border-[#E4E3EC] bg-[#f8f8fb] p-7"><p className="text-4xl font-bold text-primary2">{m.value}</p><p className="mt-3 text-sm text-[#55536E]">{m.label}</p></div>)}</div>
               <div className="rounded-2xl border border-[#E4E3EC] p-6"><div className="mb-3 flex justify-between gap-3 text-sm font-medium text-primary2"><span>Impression delivery</span><span>4,567 of 42,252</span></div><div className="h-4 overflow-hidden rounded-full bg-[#e8e2d6]"><div className="h-full rounded-full bg-[#257a59]" style={{width:"10.81%"}}/></div><p className="mt-3 text-sm text-[#55536E]">10.8% of booked impressions delivered at the time of the screenshot. Delivery status: Awaiting Data.</p></div>
             </div>

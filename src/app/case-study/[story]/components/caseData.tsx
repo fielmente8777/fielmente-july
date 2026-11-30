@@ -191,33 +191,33 @@ export const casStudiesData: CaseStudy[] = [
   {
     slug: "syah-udaipur-tripadvisor-ads",
     metaData: {
-      title: "TripAdvisor Ads Case Study: Syah Udaipur | Fielmente",
+      title: "Syah Udaipur: #9 to #5 on Tripadvisor in Two Months | Fielmente",
       description:
-        "How Fielmente and Eazotel launched TripAdvisor ads for Syah Udaipur, with a reservation landing page, analytics and central lead management.",
+        "Syah Udaipur moved from #9 to #5 of 961 restaurants on Tripadvisor in under two months, with a 5.0 rating and 327 reviews. Explore Fielmente’s campaign and reservation strategy.",
     },
     // Syah's logo and its reservation site (built by us). Swap the second for restaurant photography when available.
     img: "/clientsLogo/syah-udaipur.png",
     hotelImg: "/our-work/sites/reserve-syahudaipur-com.webp",
     hotelImgAlt: "Syah Udaipur reservation website screenshot",
-    title: "TripAdvisor Ads Case Study: Syah Udaipur",
+    title: "Syah Udaipur: From #9 to #5 on Tripadvisor in Under Two Months",
     description:
-      "How Fielmente and Eazotel helped a six-seat fine-dining restaurant launch TripAdvisor advertising and connect sponsored discovery with a dedicated reservation page, analytics and centralized lead management.",
+      "How Syah Udaipur climbed four positions in Tripadvisor’s restaurant rankings during its engagement with Fielmente and Eazotel, alongside sponsored advertising, a dedicated reservation website and centralized lead management.",
     metrics: [
-      {
-        label: "TripAdvisor impressions",
-        value: "4,567",
-        note: "Latest supplied campaign snapshot",
-      },
-      { label: "Ad clicks", value: "31", note: "Latest supplied dashboard" },
-      {
-        label: "Click-through rate",
-        value: "0.68%",
-        note: "31 clicks from 4,567 delivered impressions",
-      },
+      { label: "Tripadvisor restaurant rank", value: "#9 → #5", note: "In under two months; #5 of 961 restaurants on 30 Nov 2026" },
+      { label: "Positions gained", value: "4", note: "Starting rank reported by the campaign team" },
+      { label: "Guest rating", value: "5.0/5", note: "Tripadvisor listing, 30 Nov 2026" },
+      { label: "Guest reviews", value: "327", note: "Tripadvisor listing, 30 Nov 2026" },
     ],
     metricsNote:
-      "Campaign dashboard snapshot: 42,252 booked impressions, 4,567 delivered impressions, 31 clicks and 0.68% CTR. Delivery indicator: Awaiting Data. These metrics do not represent verified enquiries or confirmed reservations.",
+      "Ranking snapshot dated 30 November 2026. The starting rank of #9 is reported by the campaign team; the current #5 rank is documented in the supplied screenshot. Sponsored visibility and organic restaurant ranking are separate outcomes. Historical October ad metrics appear below.",
     data: [
+      {
+        title: "A Top 5 Tripadvisor milestone in under two months",
+        description: [
+          "When the engagement began, Syah Udaipur was ranked #9 on Tripadvisor, according to the campaign team. By 30 November 2026, its public listing displayed #5 of 961 restaurants in Udaipur, with a perfect 5.0 rating and 327 reviews. This is a four-position improvement, placing Syah within the top 1% of the listed restaurants by rank.",
+          "The improvement was observed during the Fielmente and Eazotel engagement. The screenshot confirms the current organic listing rank and separately shows a paid advertisement at the top of the page. It does not establish that advertising caused the organic ranking improvement.",
+        ],
+      },
       {
         title: "From restaurant discovery to a direct reservation journey",
         description: [
@@ -296,7 +296,7 @@ export const casStudiesData: CaseStudy[] = [
       {
         title: "Clear attribution matters",
         description: [
-          "<b>Advertising metrics:</b> Impressions, clicks and CTR are taken from the supplied TripAdvisor advertising dashboard screenshot shared in October 2026. <b>Delivery:</b> The screenshot shows 42,252 booked impressions, of which 4,567 were delivered at the time captured. <b>Website/CRM:</b> Google Analytics, Search Console and the Eazotel dashboard are included in the implementation, but conversion totals and direct booking revenue were not included in the supplied evidence. <b>Ranking:</b> The placement screenshot is paid promotion, not proof of organic SEO ranking.",
+          "<b>Advertising metrics:</b> Impressions, clicks and CTR are taken from the supplied TripAdvisor advertising dashboard screenshot shared in October 2026. <b>Delivery:</b> The screenshot shows 42,252 booked impressions, of which 4,567 were delivered at the time captured. <b>Website/CRM:</b> Google Analytics, Search Console and the Eazotel dashboard are included in the implementation, but conversion totals and direct booking revenue were not included in the supplied evidence. <b>Ranking:</b> The 30 November listing screenshot confirms #5 of 961 restaurants; the starting #9 rank is team-reported. The separate paid placement is not an organic ranking result, and causation has not been established.",
         ],
         lists: [
           "<b>Publishing checklist — complete when data is available:</b> Add the actual campaign spend, outbound clicks verified in Analytics, enquiry totals verified in Eazotel, confirmed reservations, revenue and screenshots of the reservation page/dashboard. Use these to update the case study's results section over time.",
