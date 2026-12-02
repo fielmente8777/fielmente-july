@@ -63,10 +63,7 @@ export const AppProvider = ({ children }: { children: React.ReactNode }) => {
       // PHONE NUMBER
       // -----------------------------
 
-      const ukNo = "+447438375533";
-      const indNo = "+919501868775";
-
-      const selectedNumber = currentPath.startsWith("/UK/") ? ukNo : indNo;
+      const selectedNumber = contacts.whatsapp;
 
       // -----------------------------
       // GET BUTTON CLICK INFORMATION

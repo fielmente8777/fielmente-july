@@ -1,5 +1,4 @@
 "use client";
-import { usePathname } from "next/navigation";
 
 import useClickOutside from '@/hooks/useClickOutside';
 import { countries } from "@/utils/countryCode";
@@ -236,9 +235,7 @@ const PopUpForm = () => {
         },
     ];
 
-    const pathname = usePathname();
-    const ukno = "+447438375533";
-    const indNo = contacts.phone.length > 1 ? contacts.phone[1] : contacts.phone[0];
+    const whatsappNo = contacts.whatsapp.replace(/\D/g, "");
 
     return (
         <form
@@ -295,7 +292,7 @@ const PopUpForm = () => {
                 {formRes ? "Loading...." : "Get a Free Consultation"}
             </button>
 
-            <Link target="_blank" href={`https://wa.me/${pathname === "/uk" ? ukno.replace(/\s+/g, "") : indNo.replace(/\s+/g, "")}`} className="text-primary2 flex items-center justify-center gap-1 text-md font-semibold px-8 py-2 duration-300 active:scale-75 hover:scale-105 group">
+            <Link target="_blank" href={`https://wa.me/${whatsappNo}`} className="text-primary2 flex items-center justify-center gap-1 text-md font-semibold px-8 py-2 duration-300 active:scale-75 hover:scale-105 group">
                 <span className="mr-2">
                     <WhatsAppIcon />
                 </span>
