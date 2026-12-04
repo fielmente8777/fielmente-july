@@ -34,6 +34,158 @@ const FNB_CTA = {
 
 export const casStudiesData: CaseStudy[] = [
   {
+    "slug": "villa-antilla-black-friday-2026",
+    "title": "Villa Antilla, Spain: From Incomplete Tracking to 4.6× Reported ROAS",
+    "description": "How Fielmente helped Villa Antilla generate €5,805 in ad-attributed sales on €1,273 in media spend and 51% year-on-year website shop sales growth during Black Friday 2026.",
+    "img": "/images/blog/villa-antilla-black-friday-2026.svg",
+    "hotelImg": "/images/blog/villa-antilla-black-friday-2026.svg",
+    "hotelImgAlt": "Illustrated Villa Antilla Black Friday campaign banner with €5,805 in reported ad-attributed sales and 4.6 times ROAS",
+    "metaData": {
+      "title": "Villa Antilla Black Friday 2026 Hotel Marketing Case Study | Fielmente",
+      "description": "Villa Antilla Spain: 4.6× reported ROAS, €5,805 ad-attributed sales and 51% year-on-year online shop sales growth. Explore Fielmente’s tracking and multilingual campaign strategy."
+    },
+    "metrics": [
+      {
+        "label": "Reported ad-attributed sales",
+        "value": "€5,805",
+        "note": "€1,273 total media spend"
+      },
+      {
+        "label": "Reported combined ROAS",
+        "value": "4.6×",
+        "note": "Google and Meta platform totals"
+      },
+      {
+        "label": "Website shop sales growth",
+        "value": "+51%",
+        "note": "Year on year, 17-day windows"
+      },
+      {
+        "label": "Spain Google PMax ROAS",
+        "value": "8.8×",
+        "note": "€471 spend; €4,159.74 purchase value"
+      }
+    ],
+    "metricsNote": "Source: Villa Antilla × Fielmente Black Friday 2026 Results, 3 December 2026. Figures are reported, not independently audited. Ad-platform purchase value and all-channel WooCommerce revenue overlap and must not be added. Tracking remains incomplete; deduplicated and incremental ROAS are unknown.",
+    "data": [
+      {
+        "title": "The property and the Black Friday opportunity",
+        "description": [
+          "Hotel & Thalasso Villa Antilla in Orio, Basque Country, Spain, wanted to increase direct room bookings, gift vouchers and wellness experience sales during its 16 November–2 December 2026 promotion. The campaign focused on Spain and France, with a limited German Search test. The offer was available directly through the hotel's website."
+        ],
+        "lists": [
+          "<b>32% off</b> dynamic room rates.",
+          "<b>Three nights for the price of two.</b>",
+          "<b>20% off</b> selected escapes. Stays eligible until 31 May.",
+          "<b>Agency:</b> Fielmente, with email and analytics supported by Eazotel. <a href=\"https://www.villaantilla.com/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary2 underline\">Villa Antilla official website</a>."
+        ]
+      },
+      {
+        "title": "The initial challenge: incomplete conversion tracking",
+        "description": [
+          "Before the campaign, the measurement setup did not reliably connect every website purchase, room booking and phone enquiry to its marketing source. GA4 was only fully active just before Black Friday, and the separate Witbooking booking engine had not been fully integrated. This meant the team could not establish a complete historical or cross-platform attribution baseline.",
+          "Rather than treating clicks or impressions as revenue, Fielmente made measurement an important part of campaign execution."
+        ]
+      },
+      {
+        "title": "How we started tracking revenue during the campaign",
+        "description": [
+          "Fielmente set up a Google Ads booking-engine tag to capture room bookings and raised purchase tracking issues with Google Ads support, the website developer and Witbooking. The team used Google Ads, Meta Ads Manager, WooCommerce order attribution, GA4 and Eazotel email reporting to build a clearer view of performance.",
+          "The campaign captured 13 room bookings through the Google Ads tag. This was an important improvement in visibility, but full booking-engine integration, shop event attribution and phone-to-booking tracking were not yet complete."
+        ],
+        "lists": [
+          "<b>Booking measurement:</b> Google Ads tag captured room purchases.",
+          "<b>Website measurement:</b> GA4 and WooCommerce provided traffic and paid order records.",
+          "<b>Campaign measurement:</b> Google and Meta reported attributed purchases, value and engagement.",
+          "<b>Email measurement:</b> Eazotel provided delivery, open and click data; campaign-tagged URLs remain a next step."
+        ]
+      },
+      {
+        "title": "The strategy: Google Ads, Meta and Eazotel",
+        "description": [
+          "Fielmente built localized campaigns around purchase intent, audience discovery and repeat communication. Spain's Google Performance Max campaign launched on 20 November, and France's on 23 November. Both ended on 2 December."
+        ],
+        "lists": [
+          "<b>Google Performance Max:</b> Spain and France, with separate budgets and language-specific targeting. A small German Search test was deprioritized due to limited search volume.",
+          "<b>Meta Ads:</b> Sales and awareness campaigns, a French carousel and voiceover reel, and an Instagram post boost.",
+          "<b>Email:</b> Spanish and French launch messages and two reminders to previously engaged recipients.",
+          "<b>Landing pages:</b> Two Black Friday designs to support the promotional journey."
+        ]
+      },
+      {
+        "title": "Results: €1,273 in ad spend and €5,805 in reported purchase value",
+        "description": [
+          "Google Ads accounted for approximately 85% of the reported advertising purchase value. Meta extended reach and recorded three purchases. Across both platforms, the report recorded 415,000 impressions, 3,464 clicks and interactions, and 19 purchases, including 13 room bookings captured through the booking-engine tag."
+        ],
+        "lists": [
+          "<b>Google Ads total:</b> €715 spend, €4,957.10 purchase value, 16 purchases, 6.9× ROAS.",
+          "<b>Spain PMax:</b> €471 spend, €4,159.74 purchase value, 13 purchases, 8.8× ROAS.",
+          "<b>France PMax:</b> €233.24 spend, €797.36 purchase value, three purchases, 3.4× ROAS.",
+          "<b>Meta:</b> €558.03 total spend, €848 purchase value, three purchases, 1.5× overall ROAS; the sales campaign alone returned 2.8×.",
+          "<b>Local intent:</b> 69 call-related Google actions and 31 requests for directions; these are not verified reservations."
+        ]
+      },
+      {
+        "title": "Website shop performance: 51% year-on-year sales growth",
+        "description": [
+          "WooCommerce recorded €14,051 from 68 paid shop orders during Black Friday 2026, compared with €9,335 from 36 orders over the same dates in 2025. In the preceding 17 days of 2026, the shop recorded €8,507 from 47 paid orders. Shop totals exclude separate booking-engine room bookings."
+        ],
+        "lists": [
+          "<b>Black Friday 2025:</b> €9,335; 36 orders.",
+          "<b>30 October–15 November 2026:</b> €8,507; 47 orders.",
+          "<b>Black Friday 2026:</b> €14,051; 68 orders.",
+          "<b>Growth:</b> +51% sales and +89% orders year on year; +65% sales and +45% orders versus the preceding 17 days.",
+          "<b>Top sellers:</b> The two leading thalasso escapes generated €6,312, about 45% of shop revenue. Average paid order value was approximately €207."
+        ]
+      },
+      {
+        "title": "Email marketing powered by Eazotel",
+        "description": [
+          "Three email waves in Spanish and French were sent on 17 November, 24 November and 1 December. The two reminders targeted people who had previously opened or clicked. The last-chance reminder on 1 December coincided with the highest shop sales day, nine orders worth €2,202. This is a timing association rather than proof of email-attributed revenue."
+        ],
+        "lists": [
+          "<b>16,526</b> reported deliveries across six sends, including repeat recipients.",
+          "<b>6,785</b> reported opens; 41% aggregate open rate.",
+          "<b>760</b> reported clicks; 4.6% aggregate click rate.",
+          "<b>French reminder:</b> 70% open rate and 9% click rate on 24 November."
+        ]
+      },
+      {
+        "title": "Measurement limitations and why the reported return is incomplete",
+        "description": [
+          "WooCommerce recorded 21 orders worth €4,672 from Google Ads clicks across all Google campaigns, whereas the Black Friday Google Ads campaigns reported just three shop purchases. The scopes differ; this is an attribution discrepancy to investigate, not a like-for-like reconciliation. Six paid shop orders carried no recorded source.",
+          "Witbooking had not yet linked Google Hotel Center; full booking-engine reports were not available. Email URLs lacked campaign tags and call-related actions were not connected to confirmed reservations.",
+          "The report describes the €5,805 purchase value and 4.6× ROAS as conservative because some conversions were missing. However, platform attribution can also overlap; actual deduplicated and incremental revenue cannot be established from the report. Ad-attributed purchase value and total shop sales are not additive."
+        ]
+      },
+      {
+        "title": "What the next campaign can build on",
+        "lists": [
+          "<b>Scale what works:</b> Spain PMax was the strongest reported revenue channel; France showed an encouraging 13.45% interaction rate. Test budget expansion with measurement safeguards.",
+          "<b>Start earlier:</b> Prepare localized creative, tracking and landing pages before the promotional window.",
+          "<b>Mobile first:</b> 98% of Google spend went to phones. Improve offer clarity and booking paths on mobile.",
+          "<b>Close measurement gaps:</b> Complete booking engine and shop purchase integrations, standardize email URL tags, reconcile orders and connect call outcomes to bookings.",
+          "<b>Re-engage audiences:</b> Continue targeted email reminders and test retargeting for seasonal offers."
+        ],
+        "description": [
+          "Villa Antilla’s Black Friday campaign shows the value of combining direct sales marketing with a better measurement foundation. The team moved from incomplete tracking to visible purchase signals and reported encouraging commercial results, while identifying the remaining work needed for a more reliable view of return."
+        ]
+      },
+      {
+        "title": "How we measured",
+        "description": [
+          "Source: Villa Antilla × Fielmente, Black Friday 2026 Results, dated 3 December 2026, pages 2–23. Reporting covers 16 November–2 December 2026. Google Ads reports Black Friday campaigns only; Meta reports sales, awareness and Instagram boost, using 7-day click or 1-day view attribution; WooCommerce includes completed and processing paid orders across all sources. Eazotel email reports exclude test sends. Results have not been independently audited."
+        ]
+      }
+    ],
+    "cta": {
+      "eyebrow": "Hotel performance marketing",
+      "title": "Make your next hotel campaign measurable.",
+      "description": "Talk to Fielmente about direct booking strategy, multilingual Google and Meta campaigns, and hospitality technology powered by Eazotel.",
+      "label": "Get a Free Consultation"
+    }
+  },
+  {
     slug: "pearl-courtyard-varanasi-google-business-profile-calls",
     metaData: {
       title: "Pearl Courtyard Varanasi Google Ads & Calls Case Study | Fielmente",
