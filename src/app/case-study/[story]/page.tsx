@@ -91,7 +91,50 @@ export default async function Page(props: Params) {
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
-      {data.slug === "pearl-courtyard-varanasi-google-business-profile-calls" ? (
+      {data.slug === "villa-antilla-black-friday-2026" ? (
+        <section className="relative isolate overflow-hidden bg-[#17143f] text-white">
+          <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,rgba(242,102,51,0.17),transparent_57%)]" />
+          <Container className="relative pb-12 pt-28 md:pb-20 md:pt-36 lg:pt-40">
+            <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-xs text-[#c9c6df] md:text-sm">
+              <Link href="/" className="hover:text-white">Home</Link><span aria-hidden="true">/</span>
+              <Link href="/case-study/" className="hover:text-white">Case studies</Link><span aria-hidden="true">/</span>
+              <span className="text-white">Villa Antilla</span>
+            </nav>
+            <div className="mt-10 grid min-w-0 items-center gap-10 lg:grid-cols-[1.15fr_1fr] lg:gap-16">
+              <div className="min-w-0">
+                <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.15em] text-[#ffab88]"><span aria-hidden="true" className="h-px w-7 bg-[#ffab88]" /> International hospitality case study</p>
+                <h1 className="mt-5 max-w-3xl text-[clamp(2.4rem,4.5vw,4.35rem)] font-semibold leading-[1.08] tracking-[-0.045em] text-white">From incomplete tracking to <span className="text-[#ffab88]">4.6× reported ROAS.</span></h1>
+                <p className="mt-5 text-xl font-semibold text-white md:text-2xl">Villa Antilla, Spain</p>
+                <p className="mt-4 max-w-xl text-base leading-7 text-[#d6d3e6] md:text-lg md:leading-8">How Fielmente combined conversion tracking, multilingual advertising and Eazotel email marketing to support 51% year-on-year Black Friday shop revenue growth.</p>
+                <div className="mt-6 flex flex-wrap gap-2.5 text-xs text-[#e3e0ee] md:text-sm">
+                  {["Google Ads", "Meta Ads", "Eazotel email", "Spain & France"].map(tag => <span key={tag} className="rounded-full border border-white/20 px-3.5 py-2">{tag}</span>)}
+                </div>
+                <a href="#villa-results" className="mt-8 inline-flex items-center gap-3 rounded-full bg-[#f26633] px-6 py-3.5 text-sm font-semibold text-[#17143f] transition hover:bg-[#ffab88]">Explore the results <span aria-hidden="true">↓</span></a>
+              </div>
+              <figure className="m-0 min-w-0 rounded-[24px] border border-white/15 bg-[#242047] p-5 shadow-[0_28px_70px_-35px_rgba(0,0,0,0.6)] sm:p-8">
+                <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/15 pb-4">
+                  <span className="text-xs font-semibold uppercase tracking-[0.15em] text-[#ffab88]">Black Friday 2026</span>
+                  <span className="text-xs text-[#c9c6df]">16 Nov – 2 Dec</span>
+                </div>
+                <div className="mt-6">
+                  <p className="text-[clamp(3rem,5.8vw,5.25rem)] font-bold leading-none tracking-[-0.06em] text-white">€5,805</p>
+                  <p className="mt-3 text-sm font-medium text-[#d6d3e6]">Reported ad-attributed purchase value</p>
+                  <p className="mt-1 text-xs text-[#c9c6df]">€1,273 combined Google &amp; Meta media spend</p>
+                </div>
+                <div className="mt-6 grid grid-cols-2 gap-3">
+                  <div className="min-w-0 rounded-xl bg-white/5 p-4"><p className="text-3xl font-bold tracking-tight text-[#ffab88] md:text-4xl">8.8×</p><p className="mt-2 text-xs leading-5 text-[#d6d3e6]">Spain Google PMax ROAS</p></div>
+                  <div className="min-w-0 rounded-xl bg-white/5 p-4"><p className="text-3xl font-bold tracking-tight text-[#ffab88] md:text-4xl">+51%</p><p className="mt-2 text-xs leading-5 text-[#d6d3e6]">Shop revenue growth YoY</p></div>
+                </div>
+                <div className="mt-7 border-t border-white/15 pt-5">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-[#d6d3e6]">Online shop revenue</p>
+                  {[{year:"2025",value:"€9,335",width:"66.4%",color:"#8b85ad"},{year:"2026",value:"€14,051",width:"100%",color:"#f26633"}].map(row => <div key={row.year} className="mt-4"><div className="mb-1.5 flex justify-between text-xs text-white"><span>{row.year}</span><span className="font-semibold">{row.value}</span></div><div className="h-2.5 overflow-hidden rounded-full bg-white/10"><div className="h-full rounded-full" style={{width:row.width,backgroundColor:row.color}}/></div></div>)}
+                </div>
+                <figcaption className="mt-5 text-xs leading-5 text-[#c9c6df]">Reported figures from the campaign report. Shop revenue covers all channels and is not additive to ad-attributed sales.</figcaption>
+              </figure>
+            </div>
+          </Container>
+        </section>
+      ) : data.slug === "pearl-courtyard-varanasi-google-business-profile-calls" ? (
         <section className="relative overflow-hidden bg-[#17143f] text-white">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(242,102,51,0.14),transparent_55%)]" />
           <Container className="relative pb-10 pt-28 md:pb-16 md:pt-36 lg:pt-40">
@@ -166,7 +209,7 @@ export default async function Page(props: Params) {
 
       {hasKpis && (
         <SectionWithContainer sectionClassName="">
-          <h2 id={data.slug === "pearl-courtyard-varanasi-google-business-profile-calls" ? "pearl-results" : undefined} className="mb-5 scroll-mt-28 text-[1.75rem]/[2.5rem] text-primary2 font-semibold">Results at a glance</h2>
+          <h2 id={data.slug === "villa-antilla-black-friday-2026" ? "villa-results" : data.slug === "pearl-courtyard-varanasi-google-business-profile-calls" ? "pearl-results" : undefined} className="mb-5 scroll-mt-28 text-[1.75rem]/[2.5rem] text-primary2 font-semibold">Results at a glance</h2>
           <CaseStudyKpis kpis={kpis} metrics={data.metrics} />
           {data.metricsNote && (
             <p className="mt-4 text-sm/relaxed text-[#55536E]">{data.metricsNote}</p>
