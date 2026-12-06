@@ -34,6 +34,83 @@ const FNB_CTA = {
 
 export const casStudiesData: CaseStudy[] = [
   {
+    slug: "corbett-the-grand-resort-marketing",
+    metaData: {
+      title: "Corbett The Grand Resort Marketing Case Study | Fielmente",
+      description: "How Fielmente repositioned Corbett The Grand, a 25-acre, 150+ room resort in Ramnagar, around weddings, corporate offsites and family celebrations, with tracked Google ranking gains from March to November 2026.",
+    },
+    img: "/images/blog/corbett-the-grand-aerial.jpg",
+    hotelImg: "/images/blog/corbett-the-grand-aerial.jpg",
+    hotelImgAlt: "Aerial view of Corbett The Grand in Ramnagar: lazy-river pool, lawns, cottages and surrounding paddy fields",
+    title: "Corbett The Grand, Jim Corbett: Repositioning a 25-Acre Resort Around Celebrations",
+    description: "How Fielmente moved a large-format resort in Ramnagar away from generic jungle marketing and towards weddings, corporate offsites and family celebrations, with tracked gains in local Google rankings.",
+    metrics: [
+      { label: "Positions gained · resort near me", value: "+101", note: "#143 → #42, Mar–Nov 2026" },
+      { label: "wedding resorts in Ramnagar", value: "Page 1", note: "#11 → #8, peaking at #5 in Jun–Aug" },
+      { label: "Travel creators hosted", value: "10", note: "On-property content stay, June 2026" },
+      { label: "Google Business Profile posts", value: "42", note: "Published Feb–Nov 2026" },
+    ],
+    metricsNote: "Source: Fielmente keyword rank tracking (19 March–10 November 2026) and campaign records for Corbett The Grand. Rankings are point-in-time Google positions and move over time; they are not bookings or revenue.",
+    data: [
+      {
+        title: "Overview",
+        lists: [
+          "<b>Property:</b> Corbett The Grand, a 4-star resort in Ramnagar, Uttarakhand, near Jim Corbett National Park",
+          "<b>Scale:</b> 25 acres, 150+ rooms and cottages, events of up to 2,000 guests",
+          "<b>Services:</b> Positioning, Meta and Google Ads, local SEO and Google Business Profile, social content and creator collaborations",
+          "<b>Partner since:</b> January 2026",
+        ],
+      },
+      {
+        title: "The challenge: a resort built for scale, marketed like every other jungle stay",
+        description: [
+          "Almost every resort around Jim Corbett sells the same story: tigers, safari and the river. Corbett The Grand's real advantage is that it can host a large destination wedding, a corporate conference or three generations of one family on a single campus. That advantage was barely visible online.",
+          "The resort needed direct, qualified demand in its three revenue lines (destination weddings, corporate MICE and leisure stays) and visibility for the local searches where those decisions start.",
+        ],
+      },
+      {
+        title: "What we did",
+        lists: [
+          "<b>1. Positioning, \"Grandeur in Nature\" -</b> Moved the brand from wildlife clichés to celebrations at scale: one venue, every function, every guest under one roof.",
+          "<b>2. Segment-led paid media -</b> Separate Meta and Google campaigns for weddings, corporate offsites, leisure stays and seasonal peaks, with WhatsApp-first lead capture.",
+          "<b>3. Local SEO and Google Business Profile -</b> Profile optimisation, regular geo-tagged posts and keyword tracking for local wedding, banquet and resort searches.",
+          "<b>4. Content that shows the scale -</b> Drone and property shoots, real-wedding reels and a hosted stay for 10 travel creators.",
+        ],
+      },
+      {
+        title: "Results: tracked Google ranking gains, March to November 2026",
+        lists: [
+          "• resort near me: #143 → #42 (+101 positions)",
+          "• luxury resort near me: #52 → #28 (+24)",
+          "• best resorts with swimming pool Ramnagar: #31 → #20 (+11)",
+          "• cottages in Jim Corbett Ramnagar: #34 → #25 (+9)",
+          "• resorts in Jim Corbett Ramnagar: #33 → #25 (+8)",
+          "• banquet halls in Jim Corbett: #18 → #12 (+6)",
+          "• conference hall in Jim Corbett: #18 → #12 (+6)",
+          "• wedding resorts in Ramnagar: #11 → #8, reaching page 1 and peaking at #5",
+        ],
+      },
+      {
+        title: "What's next",
+        description: [
+          "The next phase focuses on the 2027 wedding and offsite season: dedicated wedding, corporate and venue-capacity pages, a familiarisation stay for wedding planners and event agencies, and segment-led campaigns with every lead tracked through to bookings in the Eazotel dashboard.",
+        ],
+      },
+      {
+        title: "How we measured",
+        description: [
+          "Rankings come from Fielmente's keyword tracker for Corbett The Grand, first recorded on 19 March 2026 and last checked on 10 November 2026; no earlier baseline was recorded. Positions are point-in-time Google results and some terms moved down again after August. Post and creator counts come from Fielmente's campaign records. This case study does not report leads, bookings or revenue.",
+        ],
+      },
+    ],
+    cta: {
+      eyebrow: "Resort marketing",
+      title: "Want results like these for your property?",
+      description: "Talk to Fielmente about positioning, Google and Meta campaigns, local SEO and hospitality technology powered by Eazotel.",
+      label: "Get a Free Consultation",
+    },
+  },
+  {
     "slug": "villa-antilla-black-friday-2026",
     "title": "Villa Antilla, Spain: From Incomplete Tracking to 4.6× Reported ROAS",
     "description": "How Fielmente helped Villa Antilla generate €5,805 in ad-attributed sales on €1,273 in media spend and 51% year-on-year website shop sales growth during Black Friday 2026.",
