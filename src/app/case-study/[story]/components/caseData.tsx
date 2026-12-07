@@ -34,6 +34,52 @@ const FNB_CTA = {
 
 export const casStudiesData: CaseStudy[] = [
   {
+    // Full story (website, Eazotel CRM, Meta, Google, SEO, content). Visual sections: ./NaadWellnessStory.tsx.
+    // Google Ads figures are the ones in "naad-wellness-google-ads" below, so the two pages agree.
+    slug: "naad-wellness",
+    metaData: {
+      title: "Naad Wellness Case Study: Website, CRM, Ads & SEO | Fielmente",
+      description: "How Fielmente and Eazotel rebuilt Naad Wellness's marketing in 2026: a new website, Eazotel CRM, Meta and Google ads, SEO and 527 creatives. 7,764 enquiries in ten months.",
+    },
+    className: "object-contain",
+    img: "/clientsLogo/naad-wellness.png",
+    imgBg: "#110D3C",
+    hotelImg: "/case-study/naad-wellness/instagram-grid.webp",
+    hotelImgAlt: "Naad Wellness Instagram grid designed by Fielmente",
+    title: "Full-Funnel Marketing Case Study: Naad Wellness",
+    description: "A new website, the Eazotel CRM, Meta and Google ads, SEO and 527 creatives: 7,764 enquiries captured in ten months.",
+    metrics: [
+      { label: "Enquiries captured in Eazotel", value: "7,764", note: "February – November 2026" },
+      { label: "Meta cost per 1,000 views", value: "₹9.68", note: "from ₹52.65 (−82%)" },
+      { label: "Target keywords on Google page 1", value: "11 of 16", note: "from 0 in March 2026" },
+      { label: "Leads called the same or next day", value: "93%", note: "from 26% (February → August)" },
+    ],
+    cta: {
+      eyebrow: "Fielmente × Eazotel",
+      title: "Run a retreat, resort or hotel?",
+      description: "Fielmente is a hospitality marketing agency and certified Google Ads Partner; Eazotel is our hotel CRM. Together we build the website, the lead engine and the campaigns, and report on all of it in one place.",
+      label: "Get a Free Consultation",
+    },
+    data: [
+      {
+        title: "What We Learned",
+        lists: [
+          "<b>Quality beats volume -</b> Website and chatbot enquiries answered about twice as often as Meta form leads and turned into stays far more often. That is why search and the website now carry more of the budget.",
+          "<b>Speed wins the booking -</b> Half of the guests who share stay dates want to arrive within a week. A 15-minute first call and an instant WhatsApp reply after hours are the next targets.",
+          "<b>Longer stays, deeper care -</b> Panchakarma and long healing stays are the most valuable enquiries. Next: dedicated programme pages, stronger internal links to them and one main domain for both websites.",
+        ],
+      },
+      {
+        title: "How We Measured",
+        description: [
+          "Period: February to November 2026, compared with the months before we took over. Figures come from Naad's Meta Ads Manager, Google Ads, Google Analytics, Eazotel dashboard and local SEO keyword tracker. Meta compares Feb 2025 – Jan 2026 with 1 Feb – 18 Nov 2026.",
+          "Eazotel enquiries are leads with contact details captured in the CRM (web form, chatbot, Meta lead form and WhatsApp), counted by the month they arrived; November runs to 27 November. Google Ads enquiries are tracked calls, WhatsApp chats, forms and booking clicks, so the two counts overlap and are not added together. The Google figures are monthly averages from our <a href=\"/case-study/naad-wellness-google-ads/\" class=\"text-primary2 underline\">Naad Wellness Google Ads case study</a>. Enquiries are not confirmed bookings.",
+          "Creatives © Naad Wellness, designed and produced by Fielmente.",
+        ],
+      },
+    ],
+  },
+  {
     "slug": "villa-antilla-black-friday-2026",
     "title": "Villa Antilla, Spain: From Incomplete Tracking to 4.6× Reported ROAS",
     "description": "How Fielmente helped Villa Antilla generate €5,805 in ad-attributed sales on €1,273 in media spend and 51% year-on-year website shop sales growth during Black Friday 2026.",
@@ -728,6 +774,7 @@ export const casStudiesData: CaseStudy[] = [
           "<b>Location:</b> Kundli, Delhi NCR, India",
           "<b>Service:</b> Google Ads management, landing pages and conversion tracking",
           "<b>Period compared:</b> Nov 2024 – Jan 2026 (14 months) vs Mar – Sep 2026 (7 months)",
+          "<b>Full story:</b> <a href=\"/case-study/naad-wellness/\" class=\"text-primary2 underline\">how the website, Eazotel CRM, Meta ads, SEO and content worked together</a>",
         ],
       },
       {

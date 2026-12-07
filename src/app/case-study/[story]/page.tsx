@@ -10,6 +10,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import CaseStudyChart from "./components/CaseStudyChart";
 import CaseStudyKpis, { kpisFromResults } from "./components/CaseStudyKpis";
+import NaadWellnessStory, { NaadWellnessHero } from "./components/NaadWellnessStory";
 
 interface Params {
   params: Promise<{ story: string }>;
@@ -91,7 +92,9 @@ export default async function Page(props: Params) {
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
-      {data.slug === "villa-antilla-black-friday-2026" ? (
+      {data.slug === "naad-wellness" ? (
+        <NaadWellnessHero />
+      ) : data.slug === "villa-antilla-black-friday-2026" ? (
         <section className="relative isolate overflow-hidden bg-[#17143f] text-white">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,rgba(242,102,51,0.17),transparent_57%)]" />
           <Container className="relative pb-12 pt-28 md:pb-20 md:pt-36 lg:pt-40">
@@ -209,7 +212,7 @@ export default async function Page(props: Params) {
 
       {hasKpis && (
         <SectionWithContainer sectionClassName="">
-          <h2 id={data.slug === "villa-antilla-black-friday-2026" ? "villa-results" : data.slug === "pearl-courtyard-varanasi-google-business-profile-calls" ? "pearl-results" : undefined} className="mb-5 scroll-mt-28 text-[1.75rem]/[2.5rem] text-primary2 font-semibold">Results at a glance</h2>
+          <h2 id={data.slug === "naad-wellness" ? "naad-results" : data.slug === "villa-antilla-black-friday-2026" ? "villa-results" : data.slug === "pearl-courtyard-varanasi-google-business-profile-calls" ? "pearl-results" : undefined} className="mb-5 scroll-mt-28 text-[1.75rem]/[2.5rem] text-primary2 font-semibold">Results at a glance</h2>
           <CaseStudyKpis kpis={kpis} metrics={data.metrics} />
           {data.metricsNote && (
             <p className="mt-4 text-sm/relaxed text-[#55536E]">{data.metricsNote}</p>
@@ -226,6 +229,8 @@ export default async function Page(props: Params) {
           )}
         </SectionWithContainer>
       )}
+
+      {data.slug === "naad-wellness" && <NaadWellnessStory />}
 
       {data.slug === "pearl-courtyard-varanasi-google-business-profile-calls" && (
         <SectionWithContainer sectionClassName="">
