@@ -84,8 +84,8 @@ export const casStudiesData: CaseStudy[] = [
     "title": "Villa Antilla, Spain: From Incomplete Tracking to 4.6× Reported ROAS",
     "description": "How Fielmente helped Villa Antilla generate €5,805 in ad-attributed sales on €1,273 in media spend and 51% year-on-year website shop sales growth during Black Friday 2026.",
     "img": "/images/blog/villa-antilla-black-friday-2026.svg",
-    "hotelImg": "/images/blog/villa-antilla-black-friday-2026.svg",
-    "hotelImgAlt": "Illustrated Villa Antilla Black Friday campaign banner with €5,805 in reported ad-attributed sales and 4.6 times ROAS",
+    "hotelImg": "/images/case-study/villa-antilla/villa-antilla-og.jpg",
+    "hotelImgAlt": "Hotel & Thalasso Villa Antilla, a white curved building, seen across the beach at Orio, Spain",
     "metaData": {
       "title": "Villa Antilla Black Friday 2026 Hotel Marketing Case Study | Fielmente",
       "description": "Villa Antilla Spain: 4.6× reported ROAS, €5,805 ad-attributed sales and 51% year-on-year online shop sales growth. Explore Fielmente’s tracking and multilingual campaign strategy."

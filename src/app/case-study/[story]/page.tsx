@@ -11,6 +11,7 @@ import { notFound } from "next/navigation";
 import CaseStudyChart from "./components/CaseStudyChart";
 import CaseStudyKpis, { kpisFromResults } from "./components/CaseStudyKpis";
 import NaadWellnessStory, { NaadWellnessHero } from "./components/NaadWellnessStory";
+import VillaAntillaInsights from "./components/VillaAntillaInsights";
 
 interface Params {
   params: Promise<{ story: string }>;
@@ -114,25 +115,16 @@ export default async function Page(props: Params) {
                 </div>
                 <a href="#villa-results" className="mt-8 inline-flex items-center gap-3 rounded-full bg-[#f26633] px-6 py-3.5 text-sm font-semibold text-[#17143f] transition hover:bg-[#ffab88]">Explore the results <span aria-hidden="true">↓</span></a>
               </div>
-              <figure className="m-0 min-w-0 rounded-[24px] border border-white/15 bg-[#242047] p-5 shadow-[0_28px_70px_-35px_rgba(0,0,0,0.6)] sm:p-8">
-                <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/15 pb-4">
-                  <span className="text-xs font-semibold uppercase tracking-[0.15em] text-[#ffab88]">Black Friday 2026</span>
-                  <span className="text-xs text-[#c9c6df]">16 Nov – 2 Dec</span>
+              <figure className="m-0 min-w-0">
+                <div className="relative aspect-[4/3] overflow-hidden rounded-t-[200px] rounded-b-3xl border-[3px] border-[#f26633] bg-[#242047] shadow-[0_28px_70px_-35px_rgba(0,0,0,0.6)] sm:aspect-[4/5] sm:rounded-t-[280px] lg:max-h-[600px]">
+                  <Image src="/images/case-study/villa-antilla/hotel-beach.jpg" alt="Hotel & Thalasso Villa Antilla, the white curved building, seen across Orio beach" fill priority sizes="(max-width: 1024px) 100vw, 520px" className="object-cover object-[50%_52%]" />
+                  <div className="absolute inset-x-4 bottom-4 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 rounded-2xl bg-[#17143f]/90 px-4 py-3 text-white">
+                    <span className="whitespace-nowrap text-sm text-[#c9c6df]">€1,273 spend</span>
+                    <span aria-hidden="true" className="font-bold text-[#f26633]">→</span>
+                    <span className="whitespace-nowrap text-lg font-bold md:text-xl">€5,805 reported purchase value</span>
+                  </div>
                 </div>
-                <div className="mt-6">
-                  <p className="text-[clamp(3rem,5.8vw,5.25rem)] font-bold leading-none tracking-[-0.06em] text-white">€5,805</p>
-                  <p className="mt-3 text-sm font-medium text-[#d6d3e6]">Reported ad-attributed purchase value</p>
-                  <p className="mt-1 text-xs text-[#c9c6df]">€1,273 combined Google &amp; Meta media spend</p>
-                </div>
-                <div className="mt-6 grid grid-cols-2 gap-3">
-                  <div className="min-w-0 rounded-xl bg-white/5 p-4"><p className="text-3xl font-bold tracking-tight text-[#ffab88] md:text-4xl">8.8×</p><p className="mt-2 text-xs leading-5 text-[#d6d3e6]">Spain Google PMax ROAS</p></div>
-                  <div className="min-w-0 rounded-xl bg-white/5 p-4"><p className="text-3xl font-bold tracking-tight text-[#ffab88] md:text-4xl">+51%</p><p className="mt-2 text-xs leading-5 text-[#d6d3e6]">Shop revenue growth YoY</p></div>
-                </div>
-                <div className="mt-7 border-t border-white/15 pt-5">
-                  <p className="text-xs font-semibold uppercase tracking-wider text-[#d6d3e6]">Online shop revenue</p>
-                  {[{year:"2025",value:"€9,335",width:"66.4%",color:"#8b85ad"},{year:"2026",value:"€14,051",width:"100%",color:"#f26633"}].map(row => <div key={row.year} className="mt-4"><div className="mb-1.5 flex justify-between text-xs text-white"><span>{row.year}</span><span className="font-semibold">{row.value}</span></div><div className="h-2.5 overflow-hidden rounded-full bg-white/10"><div className="h-full rounded-full" style={{width:row.width,backgroundColor:row.color}}/></div></div>)}
-                </div>
-                <figcaption className="mt-5 text-xs leading-5 text-[#c9c6df]">Reported figures from the campaign report. Shop revenue covers all channels and is not additive to ad-attributed sales.</figcaption>
+                <figcaption className="mt-3 text-xs leading-5 text-[#c9c6df]">The hotel across Orio beach. Photo: Hotel &amp; Thalasso Villa Antilla. Figures are reported, not audited.</figcaption>
               </figure>
             </div>
           </Container>
@@ -231,6 +223,11 @@ export default async function Page(props: Params) {
       )}
 
       {data.slug === "naad-wellness" && <NaadWellnessStory />}
+      {data.slug === "villa-antilla-black-friday-2026" && (
+        <SectionWithContainer sectionClassName="">
+          <VillaAntillaInsights />
+        </SectionWithContainer>
+      )}
 
       {data.slug === "pearl-courtyard-varanasi-google-business-profile-calls" && (
         <SectionWithContainer sectionClassName="">
