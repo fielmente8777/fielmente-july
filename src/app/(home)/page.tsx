@@ -13,7 +13,7 @@ import HomeAbout from "./components/HomeAbout";
 import HowItWork from "./components/HowItWork";
 import IndustryWeServe from "./components/IndustryWeServe";
 import MarketingExperts from "./components/MarketingExperts";
-import OtaCostsWithFielmente from "./components/OtaCostsWithFielmente";
+import HomeOurWork from "./components/HomeOurWork";
 import OurProducts from "./components/OurProducts";
 import EazotelAppDownload from "./components/EazotelAppDownload";
 import OurServices from "./components/OurServices";
@@ -152,7 +152,8 @@ export default function Home() {
       <HomeScrollReveal><CountriesWeWorked {...landingPageData[0]?.countriesSection} /></HomeScrollReveal>
       <HomeScrollReveal><SlidingTitle titles={homePageData?.servicesTitles} /></HomeScrollReveal>
       {/* <OurWork {...homePageData?.ourWorkData} /> */}
-      <HomeScrollReveal><OtaCostsWithFielmente {...homePageData?.maximizeGrowthData} /></HomeScrollReveal>
+      {/* Real results instead of the generic "grow your occupancy rate by 5X" block (OtaCostsWithFielmente). */}
+      <HomeScrollReveal><HomeOurWork /></HomeScrollReveal>
       <HomeScrollReveal><SlidingTitle titles={homePageData?.moreServicesTitles} /></HomeScrollReveal>
       <HomeScrollReveal><MarketingExperts {...homePageData?.marketingExpertiseData} /></HomeScrollReveal>
       {/* <Blogs {...homePageData?.blogsData} /> */}
