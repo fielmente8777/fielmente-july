@@ -5,73 +5,73 @@ import { BannerPropsType } from "@/@types/@types";
 import Image, { getImageProps } from "next/image";
 import Link from "next/link";
 import Form from "../forms/Form";
-import { Container, SectionWithContainer } from "../sectionComponants";
+import { SectionWithContainer } from "../sectionComponants";
 import AnimatedWord from "./ui/AnimatedWord";
 
 const BANNER_ALT = "Hotel courtyard with a pool at night, lit by wall lanterns";
 
-const Banner: React.FC<BannerPropsType> = ({ title, description, imgSrc }) => {
+// Hero: headline on the left, the enquiry form as a vertical card on the right (stacked on phones).
+// The section grows with its content instead of a fixed aspect ratio, so the form can never be cut off
+// or covered at any screen width. The photo is a full-bleed background (opaque crop, no cut-out shape).
+const Banner: React.FC<BannerPropsType> = ({ title, description }) => {
   const {
     props: { srcSet: desktopSrcSet },
-  } = getImageProps({ src: imgSrc, alt: BANNER_ALT, fill: true, sizes: "100vw", priority: true });
+  } = getImageProps({ src: "/home/hero-desktop.webp", alt: BANNER_ALT, fill: true, sizes: "100vw", priority: true });
   const { props: mobileImg } = getImageProps({ src: "/home/bnr-sm.webp", alt: BANNER_ALT, fill: true, sizes: "100vw", priority: true });
+
   return (
-    <SectionWithContainer
-      defaultPadding={false}
-      sectionClassName="py-7"
-      containerClassName=""
-    >
-      <div className="relative overflow-hidden w-full md:aspect-[4/1.9255] aspect-[4/6.2]">
-        {/* One <picture> instead of two <Image>s: phones get the tall crop, larger screens the wide one.
-            Before, both images were in the page (and both preloaded on every device). */}
+    <SectionWithContainer defaultPadding={false} sectionClassName="py-7" containerClassName="">
+      <div className="relative isolate overflow-hidden w-full rounded-[28px] bg-[#16110c]">
+        {/* One <picture>: phones get the tall crop, larger screens the wide one. */}
         <picture>
           <source media="(min-width: 768px)" srcSet={desktopSrcSet} sizes="100vw" />
           {/* eslint-disable-next-line @next/next/no-img-element -- art direction needs a plain <img> inside <picture> (Next.js docs pattern) */}
-          <img {...mobileImg} alt={BANNER_ALT} className="object-cover md:object-contain" />
+          <img {...mobileImg} alt={BANNER_ALT} className="-z-10 object-cover object-center" />
         </picture>
+        {/* Darker on the text side so white type stays readable over the lit walls. */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-gradient-to-b from-black/70 via-black/55 to-black/75 lg:bg-gradient-to-r lg:from-black/80 lg:via-black/55 lg:to-black/30"
+        />
 
-        <div className="absolute inset-0  z-20">
-          <Container className="xl:mt-20 mt-4">
-            <div className="flex flex-col lg:gap-7 gap-3.5">
-              {/* <div className="flex justify-center items-center gap-2 px-2.5 py-1.5 bg-white/10 backdrop-blur-xs text-white shadow-2xl shadow-white/15 rounded-full w-fit mx-auto"> */}
-              <div className="flex justify-center items-center gap-2 px-2.5 py-1.5 text-white rounded-full w-fit mx-auto glassy-card">
-                <Image
-                  src="/home/Frame-3.png"
-                  alt="Hotels and resorts that work with Fielmente"
-                  width={40}
-                  height={20}
-                />
-                <p className="max-md:text-[10px] text-[10px]">{title}</p>
-              </div>
+        <div className="grid lg:grid-cols-[minmax(0,1.25fr)_minmax(320px,400px)] items-center gap-8 lg:gap-12 px-5 py-8 sm:px-8 md:px-10 lg:px-14 lg:py-16">
+          <div className="flex flex-col gap-4 lg:gap-6 text-white text-center lg:text-left">
+            <div className="flex flex-wrap justify-center lg:justify-start gap-2">
+              <span className="inline-flex items-center gap-2 px-2.5 py-1.5 rounded-full glassy-card">
+                <Image src="/home/Frame-3.png" alt="Hotels and resorts that work with Fielmente" width={40} height={20} />
+                <span className="text-[11px]">{title}</span>
+              </span>
               <a
                 href="https://www.google.com/partners/agency?id=7707754365"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mx-auto inline-flex max-w-full items-center rounded-full border border-white/40 bg-black/25 px-4 py-1.5 text-center text-xs font-semibold text-white hover:bg-white/15"
+                className="inline-flex items-center rounded-full border border-white/40 bg-black/25 px-3.5 py-1.5 text-[11px] font-semibold hover:bg-white/15"
               >
                 Fielmente · Part of Eazotel, a Google Partner
               </a>
-              <h1 className="text-white text-center lg:text-[2.5rem]/tight md:text-2xl text-[1.4rem] max-sm:min-h-[99px] font-semibold pointer-events-auto">
-                Fielmente - India’s Leading <br />
-                <Link className="inter-link" href="/">
-                  <span>
-                    <AnimatedWord /> Marketing{" "}
-                  </span>
-                  <i> Agency</i>
-                </Link>
-                <span className="mt-1 block text-[0.68em] font-medium leading-snug">
-                  Hospitality Digital Marketing &amp; Direct Booking Growth
-                </span>
-              </h1>
-
-              <p className="text-white text-center lg:text-lg max-sm:text-[10px] max-w-5xl mx-auto">
-                {description}
-              </p>
-              <div className="max-w-5xl w-full mx-auto">
-                <Form />
-              </div>
             </div>
-          </Container>
+
+            <h1 className="text-[1.6rem]/tight sm:text-3xl/tight lg:text-[2.6rem]/[1.15] font-semibold text-balance">
+              Fielmente - India’s Leading{" "}
+              <Link className="inter-link" href="/">
+                <span className="whitespace-nowrap">
+                  <AnimatedWord /> Marketing
+                </span>{" "}
+                <i>Agency</i>
+              </Link>
+              <span className="mt-2 block text-[0.6em] font-medium leading-snug text-white/90">
+                Hospitality Digital Marketing &amp; Direct Booking Growth
+              </span>
+            </h1>
+
+            <p className="text-sm sm:text-base lg:text-lg text-white/85 max-w-xl mx-auto lg:mx-0">
+              {description}
+            </p>
+          </div>
+
+          <div className="w-full max-w-md mx-auto lg:max-w-none">
+            <Form />
+          </div>
         </div>
       </div>
     </SectionWithContainer>
