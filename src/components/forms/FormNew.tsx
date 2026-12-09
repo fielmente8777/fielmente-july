@@ -2,9 +2,9 @@
 import { countries } from "@/utils/countryCode";
 import CountryCodeOptions from "@/components/forms/CountryCodeOptions";
 import { FillMail, FillMessage, FillPhone, FillUser } from "@/utils/OldFormIcons";
-import axios from "axios";
-import React, { ChangeEvent, FormEvent, useCallback, useMemo, useState } from "react";
-import { contacts } from "../../../contact";
+import FormShield from "@/components/forms/FormShield";
+import { submitLead } from "@/lib/submitLead";
+import React, { ChangeEvent, FormEvent, useCallback, useMemo, useState, useEffect, useRef } from "react";
 import CustomCaptchaForm from "./CaptchaForm";
 
 interface FormState {
@@ -22,6 +22,11 @@ interface ValidationErrors {
 }
 
 const FormNew = () => {
+  // When the form appeared: forms sent within a few seconds are bots (checked by /api/lead).
+  const startedAt = useRef(0);
+  useEffect(() => {
+    startedAt.current = Date.now();
+  }, []);
   const [formState, setFormState] = useState<FormState>({
     userName: "",
     userEmail: "",
@@ -116,28 +121,17 @@ const FormNew = () => {
     setFormRes(true);
 
     try {
-      const { data } = await axios.post(
-        "https://nexon.eazotel.com/eazotel/addcontacts",
-        // FORM_API,
-        {
-          Domain: contacts.formDomain,
-          email: formState.userEmail,
-          Name: formState.userName,
-          Contact: `${formState.countryCode}${formState.userPhone}`,
-          Description: formState.userMessage,
-          created_from: "webform",
-          source_url: window.location.href,
-          // email: formState.userEmail,
-          // name: formState.userName,
-          // phone: `${formState.countryCode}${formState.userPhone}`,
-          // message: formState.userMessage,
-        },
-        {
-          headers: {
-            "Content-Type": "application/json",
-          },
-        }
-      );
+      // Goes through /api/lead, which drops bot submissions before they reach the CRM.
+      const result = await submitLead({
+        form: e.currentTarget,
+        startedAt: startedAt.current,
+        name: formState.userName,
+        email: formState.userEmail,
+        countryCode: formState.countryCode,
+        phone: formState.userPhone,
+        description: formState.userMessage ? `Message: ${formState.userMessage}` : "",
+      });
+      const data = { Status: result.ok, message: result.message };
 
       // if (data.success) {
       if (data.Status){
@@ -155,7 +149,7 @@ const FormNew = () => {
         // Open thank you page
         window.open("/thank-you/", "_blank");
       } else {
-        alert("Something went wrong! Please try again.");
+        alert(data.message || "Something went wrong. Please try again.");
       }
     } catch (error) {
       console.error("Form submission error:", error);
@@ -239,6 +233,7 @@ const FormNew = () => {
       onSubmit={handleSubmit}
       className="flex flex-col gap-4 max-md:px-4 p-6 max-md:mt-6 text-base rounded-lg lg:max-w-[24.875rem] w-full bg-[#F5F5F5]"
     >
+      <FormShield />
       <p className="text-xl lg:text-[1.8rem]/[2.5rem] font-normal text-primary2">
         Get A <b className="capitalize">FREE</b> Consultation!
       </p>

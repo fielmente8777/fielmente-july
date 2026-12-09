@@ -2,11 +2,16 @@
 
 import { countries } from "@/utils/countryCode";
 import { FillMail, FillMessage, FillPhone, FillUser } from "@/utils/OldFormIcons";
-import axios from "axios";
-import React, { useState } from "react";
-import { contacts } from "../../../contact";
+import FormShield from "@/components/forms/FormShield";
+import { submitLead } from "@/lib/submitLead";
+import React, { useState, useEffect, useRef } from "react";
 
 const FormOld = () => {
+  // When the form appeared: forms sent within a few seconds are bots (checked by /api/lead).
+  const startedAt = useRef(0);
+  useEffect(() => {
+    startedAt.current = Date.now();
+  }, []);
   const [userName, setUserName] = useState("");
   const [userEmail, setUserEmail] = useState("");
   const [userMessage, setUserMessage] = useState("");
@@ -48,30 +53,17 @@ const FormOld = () => {
     }
 
     try {
-      const { data } = await axios.post(
-        `https://nexon.eazotel.com/eazotel/addcontacts`,
-        // `https://www.privyr.com/api/v1/incoming-leads/0vZfjMQw/jncSLqGC#generic-webhook`, //test
-        // `https://www.privyr.com/api/v1/incoming-leads/0vZfjMQw/7lHAUjtz#generic-webhook`,
-        {
-          Domain: contacts.formDomain,
-          email: userEmail,
-          Name: userName,
-          Contact: `${countryCode}${userPhone}`,
-          Description: userMessage,
-          created_from: "webform",
-          source_url: window.location.href,
-
-          // email: userEmail,
-          // name: userName,
-          // phone: `${countryCode}${userPhone}`,
-          // message: userMessage,
-        },
-        {
-          headers: {
-            "Content-Type": "application/json",
-          },
-        }
-      );
+      // Goes through /api/lead, which drops bot submissions before they reach the CRM.
+      const result = await submitLead({
+        form: e.currentTarget,
+        startedAt: startedAt.current,
+        name: userName,
+        email: userEmail,
+        countryCode: countryCode,
+        phone: userPhone,
+        description: userMessage ? `Message: ${userMessage}` : "",
+      });
+      const data = { Status: result.ok, message: result.message };
       // if (data.success) {
         if (data?.Status) {
         setFormRes(true);
@@ -85,7 +77,7 @@ const FormOld = () => {
         // router.push(`/thank-you/?name=${encodeURIComponent(userName)}`);
       } else {
         setFormRes(false);
-        alert("Something went wrong!");
+        alert(data.message || "Something went wrong. Please try again.");
       }
     } catch (error) {
       console.log(error);
@@ -175,6 +167,7 @@ const FormOld = () => {
       onSubmit={handleSubmit}
       className="flex flex-col gap-4 max-md:px-4 p-6 max-md:mt-6 text-base rounded-lg lg:max-w-[24.875rem] w-full bg-[#F5F5F5]"
     >
+      <FormShield />
       <p className="text-xl lg:text-[1.8rem]/[2.5rem] font-normal text-primary2">
         Get A <b className="capitalize">FREE</b> Consultation!
       </p>
