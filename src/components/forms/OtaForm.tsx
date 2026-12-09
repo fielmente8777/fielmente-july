@@ -1,12 +1,17 @@
 "use client";
 import { countries } from "@/utils/countryCode";
 import CountryCodeOptions from "@/components/forms/CountryCodeOptions";
-import axios from "axios";
+import FormShield from "@/components/forms/FormShield";
+import { submitLead } from "@/lib/submitLead";
 import { useRouter } from "next/navigation";
-import React, { useState } from "react";
-import { contacts } from "../../../contact";
+import React, { useState, useEffect, useRef } from "react";
 
 const OtaForm = () => {
+  // When the form appeared: forms sent within a few seconds are bots (checked by /api/lead).
+  const startedAt = useRef(0);
+  useEffect(() => {
+    startedAt.current = Date.now();
+  }, []);
   const router = useRouter();
   const [formData, setFormData] = useState({
     userName: "",
@@ -75,28 +80,17 @@ const OtaForm = () => {
     setIsSubmitting(true);
 
     try {
-      const { data } = await axios.post(
-        // `https://www.privyr.com/api/v1/incoming-leads/0vZfjMQw/7lHAUjtz#generic-webhook`,
-        `https://nexon.eazotel.com/eazotel/addcontacts`,
-        {
-          Domain: contacts.formDomain,
-          email: formData.userEmail,
-          Name: formData.userName,
-          Contact: `${countryCode}${formData.userPhone}`,
-          Description: formData.userMessage,
-          created_from: "webform",
-          source_url: window.location.href,
-          // email: formData.userEmail,
-          // name: formData.userName,
-          // phone: `${countryCode}${formData.userPhone}`,
-          // message: formData.userMessage,
-        },
-        {
-          headers: {
-            "Content-Type": "application/json",
-          },
-        }
-      );
+      // Goes through /api/lead, which drops bot submissions before they reach the CRM.
+      const result = await submitLead({
+        form: e.currentTarget,
+        startedAt: startedAt.current,
+        name: formData.userName,
+        email: formData.userEmail,
+        countryCode: countryCode,
+        phone: formData.userPhone,
+        description: formData.userMessage ? `Message: ${formData.userMessage}` : "",
+      });
+      const data = { Status: result.ok, message: result.message };
       console.log("API Response:", data);
       if (data.Status){
       // if (data.success) {
@@ -110,7 +104,7 @@ const OtaForm = () => {
         setCountryCode("+91");
         window.open("/thank-you/", "_blank");
       } else {
-        alert("Something went wrong. Please try again.");
+        alert(data.message || "Something went wrong. Please try again.");
       }
     } catch (error) {
       console.error("Submission error:", error);
@@ -176,6 +170,7 @@ const OtaForm = () => {
       className="flex flex-col gap-2 max-md:p-4 px-4 py-6  rounded-xl w-full bg-[#FFFFFF]"
       noValidate
     >
+      <FormShield />
       <p className="text-2xl  font-semibold text-primary2">
         Get A FREE Consultation!
       </p>
