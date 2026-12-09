@@ -25,18 +25,17 @@ const Banner: React.FC<BannerPropsType> = ({ title, description }) => {
         {/* One <picture>: phones get the tall crop, larger screens the wide one. */}
         <picture>
           <source media="(min-width: 768px)" srcSet={desktopSrcSet} sizes="100vw" />
-          {/* eslint-disable-next-line @next/next/no-img-element -- art direction needs a plain <img> inside <picture> (Next.js docs pattern) */}
           <img {...mobileImg} alt={BANNER_ALT} className="-z-10 object-cover object-center" />
         </picture>
         {/* Darker on the text side so white type stays readable over the lit walls. */}
         <div
           aria-hidden="true"
-          className="absolute inset-0 -z-10 bg-gradient-to-b from-black/70 via-black/55 to-black/75 lg:bg-gradient-to-r lg:from-black/80 lg:via-black/55 lg:to-black/30"
+          className="absolute inset-0 -z-10 bg-gradient-to-b from-black/70 via-black/55 to-black/75 xl:bg-gradient-to-r xl:from-black/80 xl:via-black/55 xl:to-black/30"
         />
 
-        <div className="grid lg:grid-cols-[minmax(0,1.25fr)_minmax(320px,400px)] items-center gap-8 lg:gap-12 px-5 py-8 sm:px-8 md:px-10 lg:px-14 lg:py-16">
-          <div className="flex flex-col gap-4 lg:gap-6 text-white text-center lg:text-left">
-            <div className="flex flex-wrap justify-center lg:justify-start gap-2">
+        <div className="grid xl:grid-cols-[minmax(0,1fr)_400px] items-center gap-8 xl:gap-14 px-5 py-8 sm:px-8 md:px-12 md:py-12 xl:px-14 xl:py-16">
+          <div className="min-w-0 flex flex-col gap-4 xl:gap-6 text-white text-center xl:text-left">
+            <div className="flex flex-wrap justify-center xl:justify-start gap-2">
               <span className="inline-flex items-center gap-2 px-2.5 py-1.5 rounded-full glassy-card">
                 <Image src="/home/Frame-3.png" alt="Hotels and resorts that work with Fielmente" width={40} height={20} />
                 <span className="text-[11px]">{title}</span>
@@ -51,12 +50,10 @@ const Banner: React.FC<BannerPropsType> = ({ title, description }) => {
               </a>
             </div>
 
-            <h1 className="text-[1.6rem]/tight sm:text-3xl/tight lg:text-[2.6rem]/[1.15] font-semibold text-balance">
+            <h1 className="text-[1.6rem]/tight sm:text-3xl/tight lg:text-[2.4rem]/[1.15] xl:text-[2.5rem]/[1.15] font-semibold text-balance">
               Fielmente - India’s Leading{" "}
               <Link className="inter-link" href="/">
-                <span className="whitespace-nowrap">
-                  <AnimatedWord /> Marketing
-                </span>{" "}
+                <AnimatedWord /> Marketing{" "}
                 <i>Agency</i>
               </Link>
               <span className="mt-2 block text-[0.6em] font-medium leading-snug text-white/90">
@@ -64,12 +61,12 @@ const Banner: React.FC<BannerPropsType> = ({ title, description }) => {
               </span>
             </h1>
 
-            <p className="text-sm sm:text-base lg:text-lg text-white/85 max-w-xl mx-auto lg:mx-0">
+            <p className="text-sm sm:text-base lg:text-lg text-white/85 max-w-2xl mx-auto xl:mx-0">
               {description}
             </p>
           </div>
 
-          <div className="w-full max-w-md mx-auto lg:max-w-none">
+          <div className="w-full max-w-md mx-auto xl:max-w-none">
             <Form />
           </div>
         </div>
