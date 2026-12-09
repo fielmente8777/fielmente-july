@@ -7,142 +7,135 @@ import { MdArrowOutward } from "react-icons/md";
 import CountryCodeOptions from "./CountryCodeOptions";
 import FormShield from "@/components/forms/FormShield";
 
+// Hero enquiry form: a vertical card (name, phone, email, button), one field per row at every width.
+const fieldBox =
+  "flex items-center gap-3 rounded-xl border border-white/25 bg-black/30 px-3.5 h-[52px] text-white transition-colors focus-within:border-white focus-within:bg-black/45";
+const inputClass =
+  "w-full min-w-0 bg-transparent text-[15px] text-white placeholder:text-white/70 no-spinner focus:outline-none";
+
 const Form = () => {
-  const {
-    formData,
-    isSubmitting,
-    handleSubmit,
-    handleChange,
-    errors,
-    setFieldValue,
-  } = useConsultationForm({
-    includeMessage: false, 
-    onSubmitSuccess: () => {
-    },
+  const { formData, isSubmitting, handleSubmit, handleChange, errors, setFieldValue } = useConsultationForm({
+    includeMessage: false,
+    onSubmitSuccess: () => {},
   });
 
   const handlePhoneChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const value = e.target.value.replace(/\D/g, ""); // Remove non-numeric characters
-    if (value.length <= 10) {
-      setFieldValue("phone", value);
-    }
+    const value = e.target.value.replace(/\D/g, ""); // digits only
+    if (value.length <= 10) setFieldValue("phone", value);
   };
 
-  const formDataFields = [
-    {
-      icon: <UserIcon />,
-      tag: "input",
-      type: "text",
-      name: "name",
-      placeholder: "Full Name*",
-      required: true,
-      value: formData.name,
-      onChange: handleChange,
-    },
-    {
-      icon: <CallIcon />,
-      tag: "div",
-      name: "phone",
-      placeholder: "Phone Number*",
-      required: true,
-      content: (
-        <div className="flex gap-2 text-base">
+  const errorText = (name: string) =>
+    errors[name] ? (
+      <p id={`hero-${name}-error`} className="mt-1.5 text-[13px] text-[#ffb4a1]">
+        {errors[name]}
+      </p>
+    ) : null;
+
+  return (
+    <form
+      onSubmit={handleSubmit}
+      noValidate
+      aria-label="Get a free quote"
+      className="relative flex flex-col gap-3 rounded-[22px] border border-white/20 bg-white/10 p-5 sm:p-6 shadow-[0_24px_60px_rgba(0,0,0,0.45)] backdrop-blur-md"
+    >
+      <FormShield />
+      <div className="mb-1 text-white text-left">
+        <p className="text-xl font-semibold">Get a free quote</p>
+        <p className="mt-1 text-sm text-white/80">Share your details and our team will get back to you.</p>
+      </div>
+
+      <div>
+        <label className={fieldBox}>
+          <span className="sr-only">Full name</span>
+          <UserIcon />
+          <input
+            id="name"
+            name="name"
+            type="text"
+            autoComplete="name"
+            placeholder="Full name*"
+            required
+            value={formData.name}
+            onChange={handleChange}
+            aria-invalid={Boolean(errors.name)}
+            aria-describedby={errors.name ? "hero-name-error" : undefined}
+            className={inputClass}
+          />
+        </label>
+        {errorText("name")}
+      </div>
+
+      <div>
+        <div className={fieldBox}>
+          <span className="shrink-0 text-white">
+            <CallIcon />
+          </span>
           <select
             id="countryCode"
             name="countryCode"
             value={formData.countryCode}
             onChange={(e) => setFieldValue("countryCode", e.target.value)}
-            className="w-auto bg-transparent text-white focus:outline-none"
-            style={{ inlineSize: `${formData.countryCode.length + 2}ch` }}
-            aria-label="Country Code"
+            className="shrink-0 bg-transparent text-[15px] text-white focus:outline-none"
+            style={{ inlineSize: `${formData.countryCode.length + 2.5}ch` }}
+            aria-label="Country code"
           >
             <CountryCodeOptions value={formData.countryCode} optionClassName="text-black" />
           </select>
+          <span aria-hidden="true" className="h-6 w-px shrink-0 bg-white/30" />
           <input
-            type="tel"
             id="phone"
             name="phone"
-            max={"9999999999"}
-            placeholder="Phone Number*"
+            type="tel"
+            inputMode="numeric"
+            autoComplete="tel-national"
+            placeholder="Phone number*"
             aria-label="Phone number"
+            required
             value={formData.phone}
             onChange={handlePhoneChange}
-            className="w-full bg-transparent rounded-md placeholder:text-black-primary text-white no-spinner focus:outline-none py-2"
+            aria-invalid={Boolean(errors.phone)}
+            aria-describedby={errors.phone ? "hero-phone-error" : undefined}
+            className={inputClass}
           />
         </div>
-      ),
-    },
-    {
-      tag: "input",
-      icon: <MailIcon />,
-      type: "email",
-      name: "email",
-      placeholder: "Email Id*",
-      required: true,
-      value: formData.email,
-      onChange: handleChange,
-    },
-  ];
+        {errorText("phone")}
+      </div>
 
-  return (
-    <form
-      onSubmit={handleSubmit}
-      className={`grid md:grid-cols-4 md:rounded-full rounded-[20px] overflow-hidden glassy-card xl:p-2 max-md:p-2`}
-      noValidate
-    >
-      <FormShield />
-      <div className="md:col-span-3 grid md:grid-cols-3 md:py-2 py-1">
-        {formDataFields.map((data, index) => (
-          <div
-            key={index}
-            className={`w-full flex gap-2 items-center md:px-4 max-md:py-2 ${
-              formDataFields.length - 1 !== index ? "md:border-r max-md:border-b" : ""
-            } border-white/40`}
-          >
-            <label htmlFor={data.name} className="text-white">
-              {data.icon}
-            </label>
-            <div className="w-full bg-transparent flex flex-col items-start">
-              <div className="w-full">
-                {data.tag === "div"
-                  ? data.content
-                  : React.createElement(data.tag, {
-                      id: data.name,
-                      type: data.type,
-                      name: data.name,
-                      value: data.value,
-                      onChange: data.onChange,
-                      placeholder: data.placeholder,
-                      "aria-label": String(data.placeholder ?? "").replace(/\*$/, ""),
-                      required: data.required,
-                      autoComplete: "off",
-                      spellCheck: "false",
-                      className:
-                        "w-full placeholder:text-white max-md:text-sm bg-transparent text-white no-spinner resize-none focus:outline-none valid:outline-blue-primary invalid:outline-Saffron-primary md:py-2",
-                    })}
-              </div>
-              {errors[data.name] && (
-                <p className="text-sm text-red-500 mt-1">{errors[data.name]}</p>
-              )}
-            </div>
-          </div>
-        ))}
+      <div>
+        <label className={fieldBox}>
+          <span className="sr-only">Email</span>
+          <MailIcon />
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autoComplete="email"
+            placeholder="Email address*"
+            required
+            value={formData.email}
+            onChange={handleChange}
+            aria-invalid={Boolean(errors.email)}
+            aria-describedby={errors.email ? "hero-email-error" : undefined}
+            className={inputClass}
+          />
+        </label>
+        {errorText("email")}
       </div>
 
       <button
         type="submit"
         disabled={isSubmitting}
-        className="w-full max-md:py-2 text-center bg-white text-black border-orange-primary px-8 h-full max-md:text-sm text-nowrap font-semibold duration-300 rounded-full border-white hover:scale-105 border disabled:opacity-50 disabled:cursor-not-allowed"
+        className="mt-1 flex h-[52px] w-full items-center justify-center gap-2 rounded-full bg-white px-6 font-semibold text-black transition-transform duration-200 hover:scale-[1.02] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white disabled:cursor-not-allowed disabled:opacity-60"
       >
         {isSubmitting ? (
-          "Loading...."
+          "Sending…"
         ) : (
-          <span className="flex items-center justify-center gap-2">
+          <>
             Get a FREE Quote!
-            <span className="aspect-square md:text-lg text-sm w-7 bg-black text-white rounded-full flex items-center justify-center">
+            <span className="flex aspect-square w-7 items-center justify-center rounded-full bg-black text-white">
               <MdArrowOutward />
             </span>
-          </span>
+          </>
         )}
       </button>
     </form>
