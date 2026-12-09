@@ -74,7 +74,8 @@ export default function FormShield() {
           <input type="text" name={HONEYPOT_FIELD} tabIndex={-1} autoComplete="off" defaultValue="" />
         </label>
       </div>
-      {SITE_KEY && <div ref={box} className="empty:hidden" />}
+      {/* Turnstile box: a full-width last row, so it never takes a column of a one-line form. */}
+      {SITE_KEY && <div ref={box} className="empty:hidden" style={{ gridColumn: "1 / -1", order: 99, width: "100%" }} />}
     </>
   );
 }
