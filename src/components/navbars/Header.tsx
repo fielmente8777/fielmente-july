@@ -10,6 +10,7 @@ import { navLinks } from "./navLinks";
 import { contacts } from "../../../contact";
 import { IndustriesPanel, ProductsPanel } from "./MegaMenu";
 import type { SiteMenu } from "./menuData";
+import { TRIAL_URL } from "@/lib/products";
 const Header = ({ menu }: { menu?: SiteMenu }) => {
   const { setIsOpenPopupForm, setIsMobileNavOpen } = useAppContext();
 
@@ -223,15 +224,15 @@ const Header = ({ menu }: { menu?: SiteMenu }) => {
               </button>
             </div>
 
+            {/* Free Eazotel account: WhatsApp and email marketing at no cost (Eazotel onboarding). */}
             <a
-              href={contacts.WhatsAppCta}
+              href={TRIAL_URL}
               target="_blank"
               rel="noopener noreferrer"
-              // onClick={() => openPopupForm()}
-              className="inline-flex max-xl:hidden items-center text-lg backdrop-blur-md justify-center gap-2 px-8 py-3 tracking-wide text-white bg-[#1B1B1B]/95 shadow-inner rounded-full duration-300 ease-in-out active:scale-95"
+              className="inline-flex max-xl:hidden items-center text-base font-semibold justify-center gap-2 pl-6 pr-2 py-2 text-white bg-[#F26633] hover:bg-[#E2551F] shadow-[0_8px_24px_rgba(242,102,51,0.35)] rounded-full duration-300 ease-in-out active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F26633]"
             >
-              Get a Free Audit Report
-              <span className="w-6 aspect-square flex items-center justify-center bg-white rounded-full text-primary">
+              Get WhatsApp &amp; Email Marketing Free
+              <span className="w-8 aspect-square flex items-center justify-center bg-white rounded-full text-[#F26633]">
                 <ICon />
               </span>
             </a>
