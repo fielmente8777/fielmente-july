@@ -231,7 +231,7 @@ const Header = ({ menu }: { menu?: SiteMenu }) => {
               rel="noopener noreferrer"
               className="inline-flex max-xl:hidden items-center text-base font-semibold justify-center gap-2 pl-6 pr-2 py-2 text-white bg-[#F26633] hover:bg-[#E2551F] shadow-[0_8px_24px_rgba(242,102,51,0.35)] rounded-full duration-300 ease-in-out active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F26633]"
             >
-              Get WhatsApp &amp; Email Marketing Free
+              Free WhatsApp &amp; Email Marketing
               <span className="w-8 aspect-square flex items-center justify-center bg-white rounded-full text-[#F26633]">
                 <ICon />
               </span>
