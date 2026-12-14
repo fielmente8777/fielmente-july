@@ -305,7 +305,7 @@ export default function ServicesPage() {
 
       <CtaBandSection
         title="Not sure which service you need?"
-        body="Book a free consultation. We'll look at your marketing today and suggest the one or two changes that will make the biggest difference."
+        body="Book a consultation. We'll look at your marketing today and suggest the one or two changes that will make the biggest difference."
         actions={
           <>
             <ConsultButton />

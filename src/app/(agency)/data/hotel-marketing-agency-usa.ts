@@ -31,12 +31,12 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Get a free growth plan for your US hotel",
+    title: "Get a growth plan for your US hotel",
     body: "Share your property and your goals. We'll audit your website, Google Business Profile, Hotel Center setup, paid search and OTA listings, then send a written plan you can act on.",
     defaultCountryCode: "+1",
     needs: [
       "More direct bookings",
-      "Google Hotel Ads and free booking links",
+      "Google Hotel Ads and organic booking links",
       "SEO and AI search visibility",
       "Email and SMS marketing",
       "Lower OTA commission costs",
@@ -65,7 +65,7 @@ const page: AgencyPageData = {
     points: [
       {
         title: "Two OTA groups dominate, and commission adds up",
-        body: "Expedia and Booking together held about 93% of the US OTA leisure and unmanaged business market in 2021[[US6]]. Commission typically runs 15–30% of the booking value, and effective rates climb higher once visibility programs are added[[US7]]. Google's free booking links, by contrast, cost nothing per click[[US8]], and they only work when your booking engine sends Google accurate, live rates.",
+        body: "Expedia and Booking together held about 93% of the US OTA leisure and unmanaged business market in 2021[[US6]]. Commission typically runs 15–30% of the booking value, and effective rates climb higher once visibility programs are added[[US7]]. Google's organic booking links, by contrast, cost nothing per click[[US8]], and they only work when your booking engine sends Google accurate, live rates.",
       },
       {
         title: "Trip research is moving to AI",
@@ -81,13 +81,13 @@ const page: AgencyPageData = {
     title: "Before and after Fielmente runs your US hotel's marketing",
     without: [
       "OTAs collect commission on guests who searched for your hotel by name",
-      "Hotel Center and free booking links left unconnected or showing stale rates",
+      "Hotel Center and organic booking links left unconnected or showing stale rates",
       "Email and text lists built without clear records of who opted in",
       "Marketing squeezed into the front office manager's spare hours",
     ],
     withList: [
       "Brand-name search, Hotel Ads and retargeting that send returning guests to your booking engine",
-      "Live rates flowing from your booking engine to Google, so free and paid listings show the right price",
+      "Live rates flowing from your booking engine to Google, so organic and paid listings show the right price",
       "Opt-ins, unsubscribes and consent records built around CAN-SPAM and TCPA rules",
       "A dedicated team that works through your night and reports back in your morning",
     ],
@@ -99,7 +99,7 @@ const page: AgencyPageData = {
       {
         icon: "search",
         title: "Google Ads and Hotel Ads",
-        body: "Hotel Ads, Performance Max and paid search campaigns for travelers comparing dates, plus free booking links set up in Hotel Center.",
+        body: "Hotel Ads, Performance Max and paid search campaigns for travelers comparing dates, plus organic booking links set up in Hotel Center.",
         href: "/industries-we-serve/hotel-marketing-agency/hotel-google-ads/",
       },
       {
@@ -293,8 +293,8 @@ const page: AgencyPageData = {
       a: "Yes. We start by reading what your agreement allows. Brands often control the website, paid search on the brand name and guest email, so we focus on what stays with the property: your Google Business Profile, reviews, local SEO, social media, group and event sales, and campaigns for property-level packages. If a management company oversees the hotel, we report in the format they already use.",
     },
     {
-      q: "Are free booking links worth setting up if we already pay for Hotel Ads?",
-      a: "Yes. Clicks on free booking links cost you nothing, and Google ranks them on usefulness to the traveler while paid Hotel Ads compete in an auction, so running both gives your hotel more chances to be seen next to the OTAs. Both rely on accurate rates flowing from your booking engine to Hotel Center, so we fix that connection first and then watch price accuracy every week.",
+      q: "Are organic booking links worth setting up if we already pay for Hotel Ads?",
+      a: "Yes. Clicks on organic booking links cost you nothing, and Google ranks them on usefulness to the traveler while paid Hotel Ads compete in an auction, so running both gives your hotel more chances to be seen next to the OTAs. Both rely on accurate rates flowing from your booking engine to Hotel Center, so we fix that connection first and then watch price accuracy every week.",
     },
     {
       q: "How do we show up when travelers plan trips with ChatGPT or Google's AI Mode?",
@@ -341,7 +341,7 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Ready to keep more of every US booking?",
-    body: "Ask for a free growth plan. You'll get a written audit, a 90-day action list and a call booked in your time zone to walk through it.",
+    body: "Ask for a growth plan. You'll get a written audit, a 90-day action list and a call booked in your time zone to walk through it.",
   },
   sources: [
     { id: "US5", label: "Phocuswright, Why OTAs need hotels to keep working, Jul 2026", url: "https://www.phocuswright.com/Travel-Research/Research-Updates/2026/the-number-that-explains-why-otas-need-hotels-to-keep-working" },
@@ -352,7 +352,7 @@ const page: AgencyPageData = {
     { id: "US9", label: "Phocuswright, Travel Forward 2026: data, insights and trends", url: "https://www.phocuswright.com/Travel-Research/Research-Updates/2026/Travel-Forward-Data-Insights-and-Trends-for-2026" },
     { id: "US6", label: "PhocusWire (Phocuswright 2021 data), The state of online travel agencies", url: "https://www.phocuswire.com/the-state-of-online-travel-agencies" },
     { id: "US7", label: "EHL Insights, Hotel OTAs and commission, May 2026", url: "https://insights.ehl.edu/hotel-otas" },
-    { id: "US8", label: "Google Hotel Center Help, Free booking links and Hotel ads", url: "https://support.google.com/hotelprices/answer/10472393?hl=en" },
+    { id: "US8", label: "Google Hotel Center Help, Organic booking links and Hotel ads", url: "https://support.google.com/hotelprices/answer/10472393?hl=en" },
     { id: "GL8", label: "Google, Search at I/O 2026 (AI Mode users), May 2026", url: "https://blog.google/products-and-platforms/products/search/search-io-2026/" },
     { id: "US20", label: "Skift, Google's agentic hotel booking comes to AI Mode, Aug 2026", url: "https://skift.com/2026/08/27/googles-agentic-hotel-booking-tool-comes-to-ai-mode/" },
     { id: "US19", label: "AHLA, Front Desk Feedback survey on staffing and costs, Feb 2026", url: "https://www.ahla.com/news/rising-cost-staffing-challenges-persist-hotels-travel-demand-expected-hold-steady" },

@@ -26,11 +26,11 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Get a free metasearch review",
+    title: "Get a metasearch review",
     body: "Tell us your booking engine, your main source markets and which comparison sites you're on today. We'll check your rates, parity and tracking, and send a written plan.",
     defaultCountryCode: "+91",
     needs: [
-      "Google Hotel Ads and free booking links",
+      "Google Hotel Ads and organic booking links",
       "Tripadvisor",
       "trivago",
       "Kayak and other metasearch",
@@ -45,12 +45,12 @@ const page: AgencyPageData = {
     title: "Fewer bidding models, higher stakes on price accuracy",
     intro: [
       "Metasearch pricing has shifted in the last two years. Google retired commission-based bidding for hotel ads, so hotel ads are now bought per click and steered by value targets such as Target ROAS[[GH1]]. trivago went the other way: from 1 September 2025 it phased out cost-per-click bidding and runs only on cost per acquisition, with a global minimum net CPA of 10% and commission charged only on completed stays[[MS1]].",
-      "What hasn't changed is that metasearch rewards the right price. Google's free booking links rank partly on historical price accuracy[[GL12]], and a direct rate that's higher than an OTA's, or wrong, wastes every click. Before any budget, we check your rate parity and the feed from your booking engine.",
+      "What hasn't changed is that metasearch rewards the right price. Google's organic booking links rank partly on historical price accuracy[[GL12]], and a direct rate that's higher than an OTA's, or wrong, wastes every click. Before any budget, we check your rate parity and the feed from your booking engine.",
     ],
     stats: [
       { value: "1 Sep 2025", label: "trivago switched to CPA-only bidding, with a 10% minimum net CPA", source: "MS1" },
       { value: "Target ROAS", label: "Google's recommended bid strategy since hotel commission bidding was retired", source: "GH1" },
-      { value: "Free", label: "Google free booking links, ranked on usefulness and price accuracy", source: "GL12" },
+      { value: "Zero", label: "cost per click on Google's organic booking links, ranked on usefulness and price accuracy", source: "GL12" },
       { value: "15–30%", label: "typical OTA commission a metasearch booking has to beat", source: "GL11" },
     ],
     image: {
@@ -92,7 +92,7 @@ const page: AgencyPageData = {
     lede: "Each has its own page where it needs one. All run from the same plan and the same booking engine data.",
     items: [
       { icon: "search", title: "Google Hotel Ads", body: "Hotel campaigns and Performance Max for travel goals, bid on Target ROAS.", href: "/google-hotel-ads-agency/", platform: "google-hotels" },
-      { icon: "link", title: "Google Hotel Center and free booking links", body: "Your direct rate in Google's free listings, at no cost per click.", href: "/google-hotel-center/", platform: "google-hotel-center" },
+      { icon: "link", title: "Google Hotel Center and organic booking links", body: "Your direct rate in Google's organic listings, at no cost per click.", href: "/google-hotel-center/", platform: "google-hotel-center" },
       { icon: "globe", title: "Tripadvisor", body: "Sponsored Placements and price comparison for travellers who decide on reviews.", href: "/tripadvisor-ads-agency/", platform: "tripadvisor" },
       { icon: "percent", title: "trivago", body: "CPA campaigns at a commission level that beats your OTA cost, charged only on completed stays.", href: "/hotel-direct-booking-marketing-agency/", platform: "trivago" },
       { icon: "plane", title: "Kayak and Skyscanner", body: "Per-click campaigns for the source markets where these sites are used.", href: "/international-hotel-marketing-agency/" },
@@ -112,7 +112,7 @@ const page: AgencyPageData = {
     lede: "Rates and tracking first, then channels in the order that pays back fastest.",
     steps: [
       { when: "Week 1", title: "Rates, parity and feeds", body: "Your direct rate against OTAs by market and device, your booking engine's connections, and how bookings are tracked." },
-      { when: "Weeks 1–3", title: "Free first", body: "Google free booking links live and accurate, and parity issues fixed with your channel manager and OTAs." },
+      { when: "Weeks 1–3", title: "Organic first", body: "Google organic booking links live and accurate, and parity issues fixed with your channel manager and OTAs." },
       { when: "Weeks 3–6", title: "Paid channels", body: "Google Hotel Ads first, then Tripadvisor, trivago and Kayak where your markets use them." },
       { when: "Every month", title: "Reconcile and adjust", body: "Bookings by site reconciled with your booking engine, cost per booking against OTA commission, and bids adjusted." },
     ],
@@ -126,7 +126,7 @@ const page: AgencyPageData = {
       columns: ["Site", "How you pay", "What we watch"],
       rows: [
         ["Google Hotel Ads", "Per click, with Target ROAS recommended; commission bidding was retired[[GH1]]", "Price accuracy, booking value tracking and cost per booking"],
-        ["Google free booking links", "Free, ranked on usefulness and price accuracy[[GL12]]", "That your direct rate shows and stays accurate"],
+        ["Google organic booking links", "No cost per click, ranked on usefulness and price accuracy[[GL12]]", "That your direct rate shows and stays accurate"],
         ["trivago", "CPA only since 1 September 2025, minimum net CPA 10%, charged on completed stays[[MS1]]", "The CPA level against your OTA commission"],
         ["Tripadvisor", "Per click for price comparison and Sponsored Placements[[MS2]][[TA2]]", "Cost per click by market and bookings on your engine"],
         ["Kayak", "Per click[[MS2]]", "Whether your source markets use it enough to justify a campaign"],
@@ -162,11 +162,11 @@ const page: AgencyPageData = {
     },
     {
       q: "Can we pay Google per stay?",
-      a: "No. Google retired commission-based bidding for hotel ads. Hotel ads are bought per click and usually steered by Target ROAS. Free booking links remain free.",
+      a: "No. Google retired commission-based bidding for hotel ads. Hotel ads are bought per click and usually steered by Target ROAS. Organic booking links cost nothing per click.",
     },
     {
       q: "Which metasearch sites should we start with?",
-      a: "Usually Google free booking links, then Google Hotel Ads, because that's where most guests compare. Tripadvisor, trivago and Kayak follow if your source markets use them.",
+      a: "Usually Google organic booking links, then Google Hotel Ads, because that's where most guests compare. Tripadvisor, trivago and Kayak follow if your source markets use them.",
     },
     {
       q: "Does our booking engine need to support metasearch?",
@@ -176,17 +176,17 @@ const page: AgencyPageData = {
   related: ["google-hotel-ads-agency", "google-hotel-center", "tripadvisor-ads-agency", "ota-ads-management"],
   extraLinks: [
     { title: "ChatGPT Ads vs Google, Meta and metasearch", body: "Where each channel fits in a hotel's paid media plan, and how to split a test budget.", href: "/chatgpt-ads-vs-google-ads-for-hotels/" },
-    { title: "Hotel booking engine", body: "A commission-free booking engine for your own website.", href: "/products/hotel-booking-engine/" },
+    { title: "Hotel booking engine", body: "A zero-commission booking engine for your own website.", href: "/products/hotel-booking-engine/" },
   ],
   cta: {
     title: "Ready to win the price comparison?",
-    body: "Get a free review of your rates, parity, booking engine and metasearch channels, with a written plan.",
+    body: "Get a review of your rates, parity, booking engine and metasearch channels, with a written plan.",
   },
   sources: [
     { id: "GH1", label: "Google Ads Help, Commission-based bid strategies in hotel ads to sunset", url: "https://support.google.com/google-ads/answer/14280291?hl=en" },
     { id: "MS1", label: "Paraty Tech, trivago says goodbye to CPC: CPA takes over, 2025", url: "https://www.paratytech.com/en/news/trivago-says-goodbye-to-cpc-cpa-takes-over.html" },
     { id: "MS2", label: "Prostay, Hotel metasearch bidding 2026: the independent's guide, May 2026", url: "https://www.prostay.com/blog/hotel-metasearch-bidding-2026/" },
-    { id: "GL12", label: "Google Hotel Center Help, About hotel free booking links", url: "https://support.google.com/hotelprices/answer/10472393?hl=en" },
+    { id: "GL12", label: "Google Hotel Center Help, About hotel organic booking links", url: "https://support.google.com/hotelprices/answer/10472393?hl=en" },
     { id: "TA2", label: "Tripadvisor for Business, How to use the ads manager with Sponsored Placements", url: "https://www.tripadvisor.com/business/insights/new-and-improved-how-to-use-the-ads-manager-with-sponsored-placements" },
     { id: "GL11", label: "EHL Insights, Hotel OTAs: their business model explained, May 2026", url: "https://insights.ehl.edu/hotel-otas" },
   ],

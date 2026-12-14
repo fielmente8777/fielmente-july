@@ -226,7 +226,7 @@ export default function OurWorkPage() {
       <CtaSection
         title="Want Results Like These?"
         description="Tell us about your property and we'll show you what a faster website, sharper ads and better content can do for your direct bookings."
-        cta={{ label: "Book a Free Consultation", href: "" }}
+        cta={{ label: "Book a Consultation", href: "" }}
       />
     </main>
   );

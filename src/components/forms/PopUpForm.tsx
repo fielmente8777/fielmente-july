@@ -289,7 +289,7 @@ const PopUpForm = () => {
             ))}
 
             <button className="w-full text-center bg-secondary text-white justify-center border-secondary text-md px-8 py-3 md:text-lg font-semibold rounded-md hover:bg-white hover:text-secondary duration-300 active:scale-75 hover:scale-105 border border-blue-primary">
-                {formRes ? "Loading...." : "Get a Free Consultation"}
+                {formRes ? "Loading...." : "Get a Consultation"}
             </button>
 
             <Link target="_blank" href={`https://wa.me/${whatsappNo}`} className="text-primary2 flex items-center justify-center gap-1 text-md font-semibold px-8 py-2 duration-300 active:scale-75 hover:scale-105 group">

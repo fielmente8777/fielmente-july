@@ -36,7 +36,7 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Get a free audit for your Uttarakhand property",
+    title: "Get an audit for your Uttarakhand property",
     body: "Tell us about your resort or hotel. We'll review your ads, website, Google listing, OTA listings and how enquiries are answered, and send a written plan built around your season.",
     defaultCountryCode: "+91",
     needs: [
@@ -93,7 +93,7 @@ const page: AgencyPageData = {
     withList: [
       "Campaigns and budgets that follow your season, week by week",
       "Every call, WhatsApp chat and form tracked to its source and followed up",
-      "Brand searches, Google Hotel Ads and free booking links bringing guests to your own booking engine",
+      "Brand searches, Google Hotel Ads and organic booking links bringing guests to your own booking engine",
       "A fast mobile site with rates, packages and WhatsApp one tap away",
     ],
   },
@@ -118,7 +118,7 @@ const page: AgencyPageData = {
       {
         icon: "hotel",
         title: "Google Hotel Ads",
-        body: "Your direct rate next to the OTAs in Google's hotel results, plus free booking links.",
+        body: "Your direct rate next to the OTAs in Google's hotel results, plus organic booking links.",
         href: "/google-hotel-ads-agency/",
         platform: "google-hotels",
       },
@@ -154,11 +154,11 @@ const page: AgencyPageData = {
   },
   process: {
     title: "How we start",
-    lede: "Most properties start with a free audit and a call.",
+    lede: "Most properties start with an audit and a call.",
     steps: [
       {
         when: "Week 1",
-        title: "Free audit",
+        title: "Audit",
         body: "Your ads, website, Google listing, OTA listings, reviews and how enquiries are answered, all reviewed.",
       },
       {
@@ -233,7 +233,7 @@ const page: AgencyPageData = {
     },
     {
       q: "How much does it cost?",
-      a: "It depends on the services you need and your ad budget. After the free audit we send a written proposal with every cost listed, including ad spend, before you commit.",
+      a: "It depends on the services you need and your ad budget. After the audit we send a written proposal with every cost listed, including ad spend, before you commit.",
     },
     {
       q: "Will we own our accounts?",
@@ -254,7 +254,7 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Market your Uttarakhand property with a team that knows the hills",
-    body: "Book a free audit. You'll get a written plan for your season, whether you start with one service or all of them.",
+    body: "Book an audit. You'll get a written plan for your season, whether you start with one service or all of them.",
   },
   sources: [],
 };

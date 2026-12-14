@@ -126,7 +126,7 @@ export default function GooglePartnerHotelsArticle() {
                 Discover why hotels and resorts choose Fielmente for hospitality-focused Google Ads, direct booking strategies, better enquiry tracking and measurable marketing decisions.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
-                <Link href="/hotel-performance-marketing-agency/" className="inline-flex min-h-12 items-center gap-3 rounded-full bg-[#F26633] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#D95021]">Get a free hotel growth plan <Arrow /></Link>
+                <Link href="/hotel-performance-marketing-agency/" className="inline-flex min-h-12 items-center gap-3 rounded-full bg-[#F26633] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#D95021]">Get a hotel growth plan <Arrow /></Link>
                 <Link href="/contact-us/" className="inline-flex min-h-12 items-center rounded-full border border-white/40 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10">Talk to our team</Link>
               </div>
               <p className="mt-6 text-sm text-white/55">By the Fielmente Team · 13 November 2026 · 8 min read</p>
@@ -287,7 +287,7 @@ export default function GooglePartnerHotelsArticle() {
                 <p className="text-xs font-bold uppercase tracking-widest text-[#FFAB86]">For your property</p>
                 <h3 className="mt-3 text-xl font-extrabold leading-snug">Get a direct-booking growth plan.</h3>
                 <p className="mt-3 text-sm leading-6 text-white/75">Let's review your website, Google Ads, booking journey and opportunities to improve qualified enquiries.</p>
-                <Link href="/hotel-performance-marketing-agency/" className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#F26633] px-4 py-3 text-sm font-bold text-white hover:bg-[#DB5525]">Request a free plan <Arrow /></Link>
+                <Link href="/hotel-performance-marketing-agency/" className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#F26633] px-4 py-3 text-sm font-bold text-white hover:bg-[#DB5525]">Request a plan <Arrow /></Link>
                 <a href="tel:+919501868775" className="mt-4 block text-center text-sm text-white/80 underline underline-offset-4">Call +91 95018 68775</a>
               </div>
             </div>
@@ -319,7 +319,7 @@ export default function GooglePartnerHotelsArticle() {
               <p className="mt-4 text-[17px] leading-7 text-[#5D6474]">Tell us where your bookings come from today. We'll discuss your website, ads, room demand and the marketing gaps worth solving first.</p>
             </div>
             <div className="flex shrink-0 flex-col gap-3">
-              <Link href="/hotel-performance-marketing-agency/" className="inline-flex items-center justify-center gap-3 rounded-full bg-[#F26633] px-6 py-4 text-sm font-extrabold text-white hover:bg-[#D95021]">Get my free growth plan <Arrow /></Link>
+              <Link href="/hotel-performance-marketing-agency/" className="inline-flex items-center justify-center gap-3 rounded-full bg-[#F26633] px-6 py-4 text-sm font-extrabold text-white hover:bg-[#D95021]">Get my growth plan <Arrow /></Link>
               <Link href="/contact-us/" className="inline-flex items-center justify-center rounded-full border border-[#E7A488] px-6 py-3 text-sm font-semibold text-primary2 hover:bg-white">Contact Fielmente</Link>
             </div>
           </div>

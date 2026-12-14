@@ -59,7 +59,7 @@ const AgencyHero: React.FC<AgencyHeroProps> = ({ data: d, crumbs }) => {
           </ul>
           <div className="flex flex-wrap gap-3 pt-1 lg:hidden">
             <a href="#plan" className="inline-flex items-center justify-center gap-2 min-h-12 px-6 rounded-full bg-orange-primary text-white font-semibold">
-              Get a free growth plan <LuArrowRight aria-hidden="true" />
+              Get a growth plan <LuArrowRight aria-hidden="true" />
             </a>
             <WhatsAppChatButton />
           </div>

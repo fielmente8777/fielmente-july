@@ -27,7 +27,7 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Get a free growth plan for your Dubai hotel",
+    title: "Get a growth plan for your Dubai hotel",
     body: "Tell us about your property. We'll review your website, Google presence, ads and OTA listings and send back a written plan.",
     defaultCountryCode: "+971",
     needs: ["More direct bookings", "Google Ads and metasearch", "Recovering occupancy in 2026", "SEO and AI search", "Social media and influencers", "Pre-opening launch", "Everything"],
@@ -84,7 +84,7 @@ const page: AgencyPageData = {
     title: "Hotel marketing services for Dubai properties",
     lede: "Pick the channels you need, or let one team run the whole plan. Each service links to its full page.",
     items: [
-      { icon: "search", title: "Google Ads and metasearch", body: "Search, Performance Max and Hotel Ads aimed at guests ready to book, with free booking links set up.", href: "/industries-we-serve/hotel-marketing-agency/hotel-google-ads/", platform: "google-ads" },
+      { icon: "search", title: "Google Ads and metasearch", body: "Search, Performance Max and Hotel Ads aimed at guests ready to book, with organic booking links set up.", href: "/industries-we-serve/hotel-marketing-agency/hotel-google-ads/", platform: "google-ads" },
       { icon: "globe", title: "SEO and AI search", body: "Rank for the searches your guests make, and get recommended in AI Overviews and ChatGPT.", href: "/hospitality-marketing-services/seo-agency/", platform: "google" },
       { icon: "wallet", title: "Direct booking strategy", body: "Booking engine, rate parity, member offers and a website that converts on mobile.", href: "/hotel-direct-booking-marketing-agency/" },
       { icon: "trend", title: "Revenue-led marketing", body: "Demand campaigns for your need dates, priced with your revenue team, not against it.", href: "/hotel-revenue-marketing-agency/" },
@@ -204,7 +204,7 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Ready to win more direct bookings in Dubai?",
-    body: "Get a free growth plan for your hotel, with priorities for the next 90 days and the season ahead.",
+    body: "Get a growth plan for your hotel, with priorities for the next 90 days and the season ahead.",
   },
   sources: [
     { id: "AE1", label: "Dubai Media Office (DET data), Dubai tourism 2025 results, Feb 2026", url: "https://mediaoffice.ae/en/news/2026/february/09-02/dubais-tourism-industry-achieves-third-successive-record-breaking-year" },

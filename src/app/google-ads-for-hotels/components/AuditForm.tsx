@@ -60,7 +60,7 @@ export default function AuditForm() {
   // Keep the hook's message in sync with the audit fields, so handleSubmit sends them.
   useEffect(() => {
     const message = [
-      "Free Google Ads audit",
+      "Google Ads audit",
       `Property: ${extra.property.trim() || "-"}`,
       `City / destination: ${extra.city.trim() || "-"}`,
       `Monthly Google Ads budget: ${extra.budget || "-"}`,
@@ -88,7 +88,7 @@ export default function AuditForm() {
       <FormShield />
       <div className="flex flex-col gap-2">
         <h2 className="text-[26px]/[1.2] md:text-[28px]/[1.2] font-bold text-primary2">
-          Get a free Google Ads audit<span className="text-orange-primary">.</span>
+          Get a Google Ads audit<span className="text-orange-primary">.</span>
         </h2>
         <p className="text-sm/[1.55] text-[#55536E]">
           We&apos;ll review your account, landing page and tracking, and send back a target cost per
@@ -213,7 +213,7 @@ export default function AuditForm() {
         disabled={isSubmitting}
         className="h-14 rounded-[10px] bg-orange-primary text-white text-[17px] font-semibold transition-colors hover:bg-glaucous-3 disabled:opacity-60 disabled:cursor-not-allowed"
       >
-        {isSubmitting ? "Sending…" : "Get my free audit"}
+        {isSubmitting ? "Sending…" : "Get my audit"}
       </button>
 
       <p className="text-center text-[13px] text-[#55536E]">

@@ -81,7 +81,7 @@ const Form1 = () => {
     >
       <FormShield />
       <p className="text-xl md:text-2xl font-normal text-white">
-        Get A FREE Consultation!
+        Get A Consultation!
       </p>
       <p className="text-white max-md:text-sm">
         Let&apos;s work on boosting your hotel&apos;s profitability!

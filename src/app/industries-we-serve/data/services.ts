@@ -82,7 +82,7 @@ export const serviceTypes: Record<ServiceKey, ServiceType> = {
       isStay(I)
         ? [
             { title: "Google Hotel Ads", body: "Your direct rate in Google's hotel price results, bid for profit.", href: "/google-hotel-ads-agency/" },
-            { title: "Google Hotel Center", body: "Free booking links and accurate rates on Search and Maps.", href: "/google-hotel-center/" },
+            { title: "Google Hotel Center", body: "Organic booking links and accurate rates on Search and Maps.", href: "/google-hotel-center/" },
             { title: "ChatGPT Ads", body: "Sponsored placements for guests who plan trips with AI.", href: "/chatgpt-ads-agency/" },
           ]
         : [
@@ -373,7 +373,7 @@ export const serviceTypes: Record<ServiceKey, ServiceType> = {
     guides: () => [
       { title: "OTA ads", body: "Booking.com, Agoda and Expedia sponsored listings, for need dates only.", href: "/ota-ads-management/" },
       { title: "Hotel metasearch", body: "Your direct rate on Google, Tripadvisor, trivago and Kayak.", href: "/hotel-metasearch-marketing-agency/" },
-      { title: "Google Hotel Center", body: "Free booking links that put your direct rate beside the OTAs.", href: "/google-hotel-center/" },
+      { title: "Google Hotel Center", body: "Organic booking links that put your direct rate beside the OTAs.", href: "/google-hotel-center/" },
     ],
     build: (I) => ({
       heroTitle: `${I.name} OTA management that ranks higher and sells smarter`,
@@ -745,7 +745,7 @@ export const serviceTypes: Record<ServiceKey, ServiceType> = {
         { q: "What budget do we need?", a: "It depends on your market and goals. Many properties start small, prove the cost per enquiry, and then scale." },
         { q: "Google Ads or Meta ads?", a: "Usually Google first, because people are already searching; Meta works well for discovery, offers and retargeting." },
         { q: "Do we own the ad account?", a: "Always. It stays in your name; we manage it with access you grant." },
-        { q: "Can we get a free audit?", a: "Yes. We'll review your account, landing page and tracking and send a target cost per enquiry." },
+        { q: "Can we get an audit?", a: "Yes. We'll review your account, landing page and tracking and send a target cost per enquiry." },
       ],
     }),
   },
@@ -857,7 +857,7 @@ export const serviceTypes: Record<ServiceKey, ServiceType> = {
       heroTitle: `${I.name} influencer marketing that brings real ${I.guests}`,
       heroLede: `The right creators can fill dates faster than any ad. We find creators whose audience matches your ${I.guests}, manage the collaboration and measure the enquiries it brings.`,
       without: [
-        `Free ${isStay(I) ? "stays" : isFood(I) ? "meals" : "visits"} given to anyone with followers`,
+        `Complimentary ${isStay(I) ? "stays" : isFood(I) ? "meals" : "visits"} given to anyone with followers`,
         "No brief, so content misses what makes you special",
         "No way to know if a collaboration brought bookings",
       ],
@@ -1151,7 +1151,7 @@ export const serviceTypes: Record<ServiceKey, ServiceType> = {
     intro: (I) => {
       const a = chatgptAngle(I);
       return [
-        `ChatGPT now shows ads to adults on its Free and Go plans. Since 31 August 2026, businesses in India can buy them directly in OpenAI's Ads Manager, and by 21 October 2026 ChatGPT ads ran in 89 countries, including the UK, much of Europe, the Middle East and Southeast Asia. The ads are labelled as sponsored and sit apart from ChatGPT's answer, and OpenAI says they don't change what ChatGPT recommends.`,
+        `ChatGPT now shows ads to adults on its no-cost and Go plans. Since 31 August 2026, businesses in India can buy them directly in OpenAI's Ads Manager, and by 21 October 2026 ChatGPT ads ran in 89 countries, including the UK, much of Europe, the Middle East and Southeast Asia. The ads are labelled as sponsored and sit apart from ChatGPT's answer, and OpenAI says they don't change what ChatGPT recommends.`,
         `That makes them a new way to reach ${I.audience} at the moment they're planning. Someone might ask ChatGPT for ${a.ask}. Instead of keywords, ChatGPT ads use the context of the conversation, so we build campaigns around the questions your ${I.guests} actually ask and the ${a.offer} that answer them.`,
         ...(a.note ? [a.note] : []),
       ];
@@ -1200,7 +1200,7 @@ export const serviceTypes: Record<ServiceKey, ServiceType> = {
         ],
         faqs: [
           { q: "Are ChatGPT ads available in India?", a: "Yes. OpenAI opened self-serve buying in Ads Manager to businesses in India, Europe, the Middle East and North Africa on 31 August 2026, and by 21 October 2026 ChatGPT ads were running in 89 countries. Availability still changes, so we confirm your target markets before planning spend." },
-          { q: "Who sees ChatGPT ads?", a: "Adults using ChatGPT's Free and Go plans. Plus, Pro and Enterprise users see no ads. OpenAI says it doesn't show ads to users under 18 and keeps them away from sensitive topics such as health, mental health and politics." },
+          { q: "Who sees ChatGPT ads?", a: "Adults using ChatGPT's no-cost and Go plans. Plus, Pro and Enterprise users see no ads. OpenAI says it doesn't show ads to users under 18 and keeps them away from sensitive topics such as health, mental health and politics." },
           { q: `Will advertising make ChatGPT recommend our ${I.noun}?`, a: "No. Ads are labelled as sponsored and shown separately from the answer, and OpenAI says advertising doesn't influence what ChatGPT recommends. Getting mentioned in the answers themselves is a separate job, covered by our AI search optimisation service." },
           { q: "How much budget do we need?", a: "Enough for a meaningful test, not a big launch. We usually run four to six weeks on a fixed daily budget, measure cost per enquiry against your other channels, and only then decide whether to scale." },
           a.faq

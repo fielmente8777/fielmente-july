@@ -32,7 +32,7 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Free growth plan for your resort",
+    title: "A growth plan for your resort",
     body: "Tell us about your resort and the dates you struggle to sell. We'll review your website, Google profile, ads, OTA listings and packages, then send you a written plan.",
     defaultCountryCode: "+91",
     needs: [
@@ -249,7 +249,7 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Ready to fill the dates your resort finds hardest to sell?",
-    body: "Get a free growth plan with offers, channels and a 90-day plan for your next quiet season.",
+    body: "Get a growth plan with offers, channels and a 90-day plan for your next quiet season.",
   },
   sources: [
     { id: "IN1", label: "Ministry of Tourism, India, Annual Tourism Snapshot 2025", url: "https://tourism.gov.in/sites/default/files/2026-02/Annual%20Tourism%20Snapshot%202025.pdf" },

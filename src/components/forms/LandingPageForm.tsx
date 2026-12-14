@@ -232,7 +232,7 @@ const LandingPageForm = ({ title, bold }: { title: string; bold: string }) => {
           "Loading...."
         ) : (
           <>
-            Get Your <b>Free</b> Consultation
+            Book Your Consultation
           </>
         )}
       </button>

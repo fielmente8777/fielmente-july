@@ -185,7 +185,7 @@ function page() {
             is not responsible for anyone’s misuse of the website or for any
             misappropriation of any information that you post on the website.
             You grant to Cayuga Hospitality Consultants a nonexclusive,
-            irrevocable, unlimited, assignable, royalty-free right to use,
+            irrevocable, unlimited, assignable right, without royalty, to use,
             without any further consent, notice and/or compensation to you or to
             any third parties (unless a payment is expressly set out in a
             separate specific written agreement between you and Cayuga

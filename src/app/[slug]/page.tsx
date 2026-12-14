@@ -564,10 +564,10 @@ export default async function LandingPage({ params }: Params) {
             <div className="mt-12 flex flex-col items-start justify-between gap-5 overflow-hidden rounded-3xl bg-primary2 px-6 py-7 text-white md:flex-row md:items-center md:px-8">
               <div>
                 <p className="text-xl font-semibold md:text-2xl">Want this working for your property?</p>
-                <p className="mt-2 text-white/70">Get a free 15-minute marketing audit from the Fielmente team.</p>
+                <p className="mt-2 text-white/70">Get a 15-minute marketing audit from the Fielmente team.</p>
               </div>
               <CtaBtn
-                label="Get My Free Consultation"
+                label="Get My Consultation"
                 type="button"
                 className="rounded-full border-none bg-orange-primary text-white md:text-lg"
               />

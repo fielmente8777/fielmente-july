@@ -189,7 +189,7 @@ const AgencyPage: React.FC<AgencyPageProps> = ({ data: d, afterServices }) => {
               href="#plan"
               className="inline-flex items-center justify-center gap-2 min-h-12 px-6 rounded-full bg-orange-primary text-white font-semibold hover:bg-glaucous-3 transition-colors"
             >
-              Get a free growth plan <LuArrowRight aria-hidden="true" />
+              Get a growth plan <LuArrowRight aria-hidden="true" />
             </a>
             <WhatsAppChatButton />
           </>

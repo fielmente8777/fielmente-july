@@ -18,7 +18,7 @@ const page: AgencyPageData = {
   meta: {
     title: "Luxury Resort Marketing Agency | Fielmente",
     description:
-      "Luxury resort marketing for 5-star resorts and villas: brand-led content, search, AI visibility and direct booking that protects your rate. Get a free plan.",
+      "Luxury resort marketing for 5-star resorts and villas: brand-led content, search, AI visibility and direct booking that protects your rate. Get a plan.",
   },
   hero: {
     eyebrow: "Luxury resort marketing agency",
@@ -31,7 +31,7 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Request a free growth plan for your luxury resort",
+    title: "Request a growth plan for your luxury resort",
     body: "Tell us about your resort, villas and guests. We'll review your brand presence, website, search, OTA and partner channels, then reply with a written plan.",
     defaultCountryCode: "+91",
     needs: [
@@ -176,7 +176,7 @@ const page: AgencyPageData = {
         { icon: "wallet", title: "Value first, discounts last", body: "Offers built from extra nights, dining credits, spa time or private experiences keep your published rate intact and still give guests a reason to book now." },
         { icon: "link", title: "Parity you can defend", body: "We check what guests see on your website, OTAs and metasearch, so a channel that can take 15–30% of the booking in commission[[GL11]] doesn't undercut your own site." },
         { icon: "percent", title: "Fenced offers", body: "Member rates, returning-guest offers and advance-purchase terms reach the right guests without changing the public price everyone else sees." },
-        { icon: "search", title: "Your name, your booking", body: "Guests searching for your resort by name should land on your site. Brand campaigns, plus Google's free booking links that carry no click charge[[GL12]], help keep that booking direct." },
+        { icon: "search", title: "Your name, your booking", body: "Guests searching for your resort by name should land on your site. Brand campaigns, plus Google's organic booking links that carry no click charge[[GL12]], help keep that booking direct." },
         { icon: "star", title: "Reviews in the brand's voice", body: "We help you ask for reviews at the right moment and reply in a tone that matches the resort, because high-value guests read them closely before booking." },
         { icon: "file", title: "Total price, shown clearly", body: "Taxes and mandatory fees appear upfront. In the US, lodging businesses must show the total price, including resort fees, more prominently than other pricing[[GL14]]; we bring the same clarity to every market." },
       ],
@@ -253,7 +253,7 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Ready to grow direct revenue without lowering your rate?",
-    body: "Get a free growth plan covering brand, content, search and the guests worth winning next season.",
+    body: "Get a growth plan covering brand, content, search and the guests worth winning next season.",
   },
   sources: [
     { id: "GL5", label: "Ministry of Tourism, India, Annual Tourism Snapshot 2025", url: "https://tourism.gov.in/sites/default/files/2026-02/Annual%20Tourism%20Snapshot%202025.pdf" },
@@ -261,7 +261,7 @@ const page: AgencyPageData = {
     { id: "GL10", label: "Phocuswright, Travel Forward: data, insights and trends for 2026", url: "https://www.phocuswright.com/Travel-Research/Research-Updates/2026/Travel-Forward-Data-Insights-and-Trends-for-2026" },
     { id: "GL11", label: "EHL Insights, Hotel OTAs, May 2026", url: "https://insights.ehl.edu/hotel-otas" },
     { id: "GL6", label: "Google, Alphabet Q2 2025 earnings remarks (AI Overviews)", url: "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2025/" },
-    { id: "GL12", label: "Google Hotel Center Help, Free booking links", url: "https://support.google.com/hotelprices/answer/10472393?hl=en" },
+    { id: "GL12", label: "Google Hotel Center Help, Organic booking links", url: "https://support.google.com/hotelprices/answer/10472393?hl=en" },
     { id: "GL14", label: "FTC, Rule on Unfair or Deceptive Fees: FAQs", url: "https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions" },
     { id: "GL9", label: "Skift, Google's agentic hotel booking comes to AI Mode, Aug 2026", url: "https://skift.com/2026/08/27/googles-agentic-hotel-booking-tool-comes-to-ai-mode/" },
   ],

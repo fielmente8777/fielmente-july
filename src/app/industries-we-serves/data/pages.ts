@@ -56,8 +56,8 @@ export function serviceMetadata({ I, key, path }: ServicePageRef): Metadata {
   const base = `${st.label} for ${I.plural}: ${lowerFirst(st.card(I))}.`;
   // Longest version that fits in 160 characters (shorter than ~110 is reported as too short by SEO tools).
   const options = [
-    `${base} Marketing by hospitality specialists, with a free consultation.`,
-    `${base} Hospitality specialists — free consultation.`,
+    `${base} Marketing by hospitality specialists, with a consultation.`,
+    `${base} Hospitality specialists — consultation.`,
     base,
   ];
   const description = options.find((d) => d.length <= 158) ?? base;

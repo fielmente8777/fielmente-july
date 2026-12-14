@@ -62,7 +62,7 @@ const faqs = [
   }, // REVIEW: confirm regions
   {
     q: "How do we get started?",
-    a: "Book a free consultation. We'll review your current marketing and suggest where to start, with no obligation.",
+    a: "Book a consultation. We'll review your current marketing and suggest where to start, with no obligation.",
   },
 ];
 
@@ -338,7 +338,7 @@ export default function IndustriesWeServe() {
 
       <CtaBandSection
         title="Not sure where to start?"
-        body="Book a free consultation. We'll look at your marketing today and suggest the one or two changes that will make the biggest difference."
+        body="Book a consultation. We'll look at your marketing today and suggest the one or two changes that will make the biggest difference."
         actions={
           <>
             <ConsultButton />

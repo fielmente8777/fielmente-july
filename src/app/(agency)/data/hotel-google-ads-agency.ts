@@ -30,13 +30,13 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Get a free Google Ads audit for your hotel",
+    title: "Get a Google Ads audit for your hotel",
     body: "Send your website and, if you advertise already, read-only access to your Google Ads account. We'll review tracking, campaign structure, search terms and landing pages, then send a written plan.",
     defaultCountryCode: "+91",
     needs: [
       "Start Google Ads from scratch",
       "Fix an account that isn't converting",
-      "Hotel Ads and free booking links",
+      "Hotel Ads and organic booking links",
       "Call, WhatsApp and booking tracking",
       "Landing pages for ads",
       "Peak-season or slow-season push",
@@ -54,7 +54,7 @@ const page: AgencyPageData = {
     stats: [
       { value: "53%", label: "of travellers in 10 markets, India included, regularly use Google Search for travel", source: "GL13" },
       { value: "1bn+", label: "monthly users of Google's AI Mode, May 2026", source: "GL8" },
-      { value: "Free", label: "clicks on Google free booking links, ranked by usefulness", source: "GL12" },
+      { value: "Zero", label: "cost for clicks on Google's organic booking links, ranked by usefulness", source: "GL12" },
       { value: "15–30%", label: "typical OTA commission on each booking's value", source: "GL11" },
     ],
     image: {
@@ -68,8 +68,8 @@ const page: AgencyPageData = {
         body: "Search for an independent hotel by name and you will often see OTA ads or listings next to the hotel's own website. A guest who books through one of them costs you a commission of typically 15–30% of the booking value[[GL11]]. A brand campaign keeps that guest on your website for the price of a click, which tends to be low because your site is the most relevant result.",
       },
       {
-        title: "Free booking links reward accurate rates",
-        body: "Google shows free booking links beside paid Hotel ads. Clicks on them cost nothing, and Google ranks them on usefulness to the guest, including price accuracy and landing page experience[[GL12]]. A rate feed from your booking engine, through a Google-approved connection, can put your direct price in that box.",
+        title: "Organic booking links reward accurate rates",
+        body: "Google shows organic booking links beside paid Hotel ads. Clicks on them cost nothing, and Google ranks them on usefulness to the guest, including price accuracy and landing page experience[[GL12]]. A rate feed from your booking engine, through a Google-approved connection, can put your direct price in that box.",
       },
       {
         title: "Bidding only learns from what you track",
@@ -98,7 +98,7 @@ const page: AgencyPageData = {
     items: [
       { icon: "search", title: "Search campaigns", body: "Brand, destination, stay-type and offer campaigns, each with its own budget, ad copy and negative keyword list.", href: "/hospitality-marketing-services/google-ads-agency/", platform: "google-ads" },
       { icon: "layers", title: "Performance Max", body: "Added once Search converts, fed with your own photos and offers, and set with brand exclusions so it doesn't claim guests who already searched your name.", href: "/case-study/hotel-green-castle-google-ads/", platform: "google-ads" },
-      { icon: "hotel", title: "Hotel Ads and free booking links", body: "Your live direct rate in Google's hotel results and Maps, through a Hotel Center connection from your booking engine or channel partner.", href: "/google-hotel-ads-agency/", platform: "google-hotels" },
+      { icon: "hotel", title: "Hotel Ads and organic booking links", body: "Your live direct rate in Google's hotel results and Maps, through a Hotel Center connection from your booking engine or channel partner.", href: "/google-hotel-ads-agency/", platform: "google-hotels" },
       { icon: "camera", title: "Demand Gen and YouTube", body: "Image and video ads that show your rooms, views and experiences to guests still choosing where to go, plus remarketing to recent visitors.", href: "/industries-we-serve/hotel-marketing-agency/hotel-content-creation/", platform: "youtube" },
       { icon: "phoneCall", title: "Call and conversion tracking", body: "Calls from ads and pages, WhatsApp clicks, forms and booking engine sales, each counted once and fed back to Google.", href: "/products/hotel-call-management-system/" },
       { icon: "devices", title: "Landing pages", body: "Fast pages for each campaign, with Book Now, call and WhatsApp visible on the first screen of a phone.", href: "/industries-we-serve/hotel-marketing-agency/hotel-website-development/" },
@@ -136,7 +136,7 @@ const page: AgencyPageData = {
         ["Search: your brand", "Someone who already knows your hotel and is about to book or call.", "A separate campaign with sitelinks to rooms, offers and WhatsApp, so resellers can't take the top spot cheaply.", "Impression share on your name, and how many brand clicks end in a booking."],
         ["Search: destination and stay type", "A guest comparing places to stay in your area, such as a hill-station weekend or an Ayurveda retreat.", "Tight ad groups by intent, each sending guests to a page that answers that exact search.", "Search terms every week, cost per enquiry and click-to-enquiry rate."],
         ["Performance Max", "Guests across Search, Maps, YouTube, Gmail and Display who resemble the people who already enquire.", "Added after Search converts, fed with real photos and offers, with brand exclusions in place.", "Whether it adds new enquiries or only claims ones Search would have won."],
-        ["Hotel Ads and free booking links", "A guest comparing live prices for your hotel in Google's hotel results and Maps.", "Rates sent through a Hotel Center connection. Free booking links cost nothing per click, while paid Hotel ads are ranked by auction[[GL12]].", "Price accuracy against OTAs, and the share of clicks that reach your booking engine."],
+        ["Hotel Ads and organic booking links", "A guest comparing live prices for your hotel in Google's hotel results and Maps.", "Rates sent through a Hotel Center connection. Organic booking links cost nothing per click, while paid Hotel ads are ranked by auction[[GL12]].", "Price accuracy against OTAs, and the share of clicks that reach your booking engine."],
         ["Demand Gen", "Guests on YouTube, Discover and Gmail who haven't picked a destination yet.", "Image and short video ads for experiences and packages, plus remarketing to recent site visitors.", "Cost per engaged visit and assisted enquiries, judged over weeks."],
         ["YouTube", "Guests planning a longer or special trip, such as a wedding, a retreat or a family holiday.", "Short room, view and experience videos, each with a clear next step.", "View rate, site visits and later brand searches."],
       ],
@@ -188,8 +188,8 @@ const page: AgencyPageData = {
       a: "It can be, once Search is converting and tracking is clean. Without good conversion data it tends to spend on cheap placements and claim brand searches you would have won anyway. At Hotel Green Castle it took about 8% of spend alongside Search. We add brand exclusions and judge it on new enquiries.",
     },
     {
-      q: "What's the difference between Hotel Ads and free booking links?",
-      a: "Both show your rate in Google's hotel results. Hotel Ads are paid and ranked through an auction. Free booking links cost nothing per click and are ranked on how useful they are to the guest. To appear in either you need a Hotel Center connection, usually through your booking engine or channel manager provider.",
+      q: "What's the difference between Hotel Ads and organic booking links?",
+      a: "Both show your rate in Google's hotel results. Hotel Ads are paid and ranked through an auction. Organic booking links cost nothing per click and are ranked on how useful they are to the guest. To appear in either you need a Hotel Center connection, usually through your booking engine or channel manager provider.",
     },
     {
       q: "How do you track calls and WhatsApp enquiries from ads?",
@@ -229,14 +229,14 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Ready for Google Ads you can trace to bookings?",
-    body: "Get a free audit of your current account or a launch plan for a new one, with the tracking fixes and campaigns to build first.",
+    body: "Get an audit of your current account or a launch plan for a new one, with the tracking fixes and campaigns to build first.",
   },
   sources: [
     { id: "GL13", label: "Think with Google (Ipsos for Google, 10 countries), AI and travel search trends, Jul 2025", url: "https://business.google.com/us/think/search-and-video/ai-travel-marketing-search-trends/" },
     { id: "GL6", label: "Google, Alphabet Q2 2025 earnings: CEO remarks (AI Overviews users)", url: "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2025/" },
     { id: "GL8", label: "Google, Search at I/O 2026 (AI Mode users), May 2026", url: "https://blog.google/products-and-platforms/products/search/search-io-2026/" },
     { id: "GL9", label: "Skift, Google's agentic hotel booking tool comes to AI Mode, Aug 2026", url: "https://skift.com/2026/08/27/googles-agentic-hotel-booking-tool-comes-to-ai-mode/" },
-    { id: "GL12", label: "Google Hotel Center Help, Free booking links", url: "https://support.google.com/hotelprices/answer/10472393?hl=en" },
+    { id: "GL12", label: "Google Hotel Center Help, Organic booking links", url: "https://support.google.com/hotelprices/answer/10472393?hl=en" },
     { id: "GL11", label: "EHL Insights, Hotel OTAs: their business model explained, May 2026", url: "https://insights.ehl.edu/hotel-otas" },
     { id: "FM2", label: "Fielmente, Google Ads case studies", url: "https://fielmente.com/case-study/" },
   ],

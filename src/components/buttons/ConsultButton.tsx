@@ -8,7 +8,7 @@ interface ConsultButtonProps {
 
 // Opens the site's consultation popup (PopupForm in the root layout) through CtaBtn,
 // so every enquiry goes through the same form as the rest of the site.
-const ConsultButton: React.FC<ConsultButtonProps> = ({ label = "Get a free consultation", className = "" }) => {
+const ConsultButton: React.FC<ConsultButtonProps> = ({ label = "Get a consultation", className = "" }) => {
   return (
     <CtaBtn
       type="button"

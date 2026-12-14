@@ -56,7 +56,7 @@ const steps = [
 ] as const;
 
 const faqs = [
-  { q: "Are Google Ads promotional credits free cash?", a: "No. They are advertising credits, not cash, reimbursements or refunds. The hotel normally has to meet a qualifying ad-spend requirement first." },
+  { q: "Are Google Ads promotional credits the same as cash?", a: "No. They are advertising credits, not cash, reimbursements or refunds. The hotel normally has to meet a qualifying ad-spend requirement first." },
   { q: "Didn't hotels already receive promotional offers before Google Partner status?", a: "Yes. Standard Google Ads promotions were available before and remain available to selected eligible advertisers. The difference is that Partner agencies have a separate programme for manually allocating offers to eligible new clients." },
   { q: "Will every new hotel client receive a promotional credit?", a: "No. Eligibility, country availability, a Partner's monthly allocation and the exact promotional terms all matter. Google performs additional verification after the spending requirement is reached." },
   { q: "Can an existing hotel open another account to qualify as a new advertiser?", a: "No. A different Google Ads account does not make the same previously advertising business a new advertiser. Google may offer separate promotions to some existing advertisers." },
@@ -273,7 +273,7 @@ export default function HotelGoogleAdsPromotionalCredits() {
                 {[
                   ["High-intent guest searches", "Reach travellers comparing hotels, resorts and destination stays relevant to your property."],
                   ["Direct booking campaigns", "Send potential guests to your official website, booking engine or appropriate enquiry channels."],
-                  ["Campaign testing", "Evaluate destinations, seasonal demand and creative approaches without confusing free credit with guaranteed return."],
+                  ["Campaign testing", "Evaluate destinations, seasonal demand and creative approaches without confusing promotional credit with guaranteed return."],
                   ["Better measurement", "Compare calls, qualified leads, completed reservations and cost per booking rather than clicks alone."],
                 ].map(([heading, body]) => <div key={heading} className="rounded-2xl border border-[#E1E5EE] bg-white p-5"><h3 className="text-lg font-bold leading-snug text-primary2">{heading}</h3><p className="mt-2 text-sm leading-6 text-[#536074]">{body}</p></div>)}
               </div>
@@ -346,7 +346,7 @@ export default function HotelGoogleAdsPromotionalCredits() {
                 <p className="text-xs font-bold uppercase tracking-widest text-[#FFB48F]">Planning to advertise?</p>
                 <h3 className="mt-3 text-xl font-extrabold leading-snug">Start with a smarter hotel Google Ads plan.</h3>
                 <p className="mt-3 text-sm leading-6 text-white/75">We can review your property, campaign goals and potential promotional offer eligibility.</p>
-                <Link href="/contact-us/" className="mt-5 inline-flex w-full items-center justify-center rounded-full bg-[#F26633] px-4 py-3 text-sm font-bold text-white hover:bg-[#D65025]">Book a free consultation</Link>
+                <Link href="/contact-us/" className="mt-5 inline-flex w-full items-center justify-center rounded-full bg-[#F26633] px-4 py-3 text-sm font-bold text-white hover:bg-[#D65025]">Book a consultation</Link>
               </div>
             </div>
           </aside>
@@ -359,7 +359,7 @@ export default function HotelGoogleAdsPromotionalCredits() {
               <h2 className="mt-3 text-2xl font-extrabold leading-tight md:text-3xl">Build more direct booking opportunities—not just ad impressions.</h2>
               <p className="mt-3 text-base leading-7 text-white/75">Speak to our hospitality marketing team about your hotel website, Google Ads strategy and possible new-advertiser offers.</p>
             </div>
-            <Link href="/contact-us/" className="inline-flex min-h-12 shrink-0 items-center justify-center rounded-full bg-[#F26633] px-6 py-3 text-sm font-bold text-white hover:bg-[#D65025]">Get my free Google Ads consultation</Link>
+            <Link href="/contact-us/" className="inline-flex min-h-12 shrink-0 items-center justify-center rounded-full bg-[#F26633] px-6 py-3 text-sm font-bold text-white hover:bg-[#D65025]">Get my Google Ads consultation</Link>
           </div>
         </section>
         <p className="mt-5 text-xs leading-6 text-[#788193]">Disclosure: Promotional credits are supplied by Google to qualifying advertiser accounts, subject to offer and country availability. Fielmente does not issue or guarantee the credits. Google Partner status belongs to the eligible participating Google Ads manager account associated with Eazotel.</p>

@@ -27,7 +27,7 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Request a free growth plan for your Dubai venues",
+    title: "Request a growth plan for your Dubai venues",
     body: "Tell us which outlets you run. We'll review your Google listings, website, reservation flow, social channels and booking platforms, then send a written plan for each one.",
     defaultCountryCode: "+971",
     needs: [
@@ -254,7 +254,7 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Ready to market every Dubai outlet as one business?",
-    body: "Get a free growth plan covering your rooms, restaurants, beach club and holiday homes, with clear priorities for the next 90 days.",
+    body: "Get a growth plan covering your rooms, restaurants, beach club and holiday homes, with clear priorities for the next 90 days.",
   },
   sources: [
     { id: "AE1", label: "Dubai Media Office (DET data), Dubai tourism 2025 results, Feb 2026", url: "https://mediaoffice.ae/en/news/2026/february/09-02/dubais-tourism-industry-achieves-third-successive-record-breaking-year" },

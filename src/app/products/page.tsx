@@ -87,7 +87,7 @@ export default function ProductsIndexPage() {
               data-cta="start-trial"
               data-product="products-index"
             >
-              Start 14-day free trial
+              Start 14-day trial
             </a>
             <a
               className={`${s.btn} ${s.btnGhost}`}
@@ -131,7 +131,7 @@ export default function ProductsIndexPage() {
 
       <FinalCta
         heading="See Fielmente working on your property"
-        text="Try every product free for 14 days, or book a walkthrough with your own rooms and rates."
+        text="Try every product for 14 days, or book a walkthrough with your own rooms and rates."
         demoHref={DEMO}
         ctaSource="products-index"
       />

@@ -50,7 +50,7 @@ const faqs = [
   { q: "How long before the Hotel campaign option appears?", a: "Google says it may take up to 72 hours after linking for the Hotel campaign type to become available in Google Ads." },
   { q: "Do I need a booking engine or connectivity partner?", a: "Google Hotel campaigns need hotel rates and availability supplied through a valid price feed. Most independent hotels use a compatible booking engine, CRS or channel manager as their connectivity partner." },
   { q: "Can one Google Ads account connect to multiple Hotel Center accounts?", a: "Yes. Google allows an Ads account to link to multiple Hotel Center accounts, but not to link the same Hotel Center account twice." },
-  { q: "Will the hotel website appear above OTAs automatically?", a: "No. Free booking links and paid hotel ads have different eligibility and ranking processes. Linking does not guarantee placement, a particular price position or bookings." },
+  { q: "Will the hotel website appear above OTAs automatically?", a: "No. Organic booking links and paid hotel ads have different eligibility and ranking processes. Linking does not guarantee placement, a particular price position or bookings." },
 ];
 
 const process = [
@@ -124,7 +124,7 @@ export default function GoogleHotelCenterLinkGuide() {
               <h2 className="text-2xl font-bold text-primary2 md:text-3xl">What is Google Hotel Center?</h2>
               <p className="mt-4 text-[17px] leading-8">Google Hotel Center is the platform for managing hotel property information, booking links, price feeds and availability data used in Google&apos;s hotel booking experiences. A hotel often sends this data through a compatible booking engine, channel manager or central reservations system, rather than typing every nightly rate manually.</p>
               <p className="mt-4 text-[17px] leading-8">Google Ads is different: it is where advertisers build campaigns, choose bids and budgets, and measure results. Linking the accounts enables Hotel Center travel-feed data to be used in supported advertising formats such as Hotel campaigns and Performance Max for travel goals.</p>
-              <p className="mt-4 text-[17px] leading-8">For a deeper overview of setup and free booking links, explore <Link href="/google-hotel-center/" className="font-semibold text-[#0D54EB] underline">Fielmente&apos;s Google Hotel Center service guide</Link>.</p>
+              <p className="mt-4 text-[17px] leading-8">For a deeper overview of setup and organic booking links, explore <Link href="/google-hotel-center/" className="font-semibold text-[#0D54EB] underline">Fielmente&apos;s Google Hotel Center service guide</Link>.</p>
             </section>
 
             <section className="mt-12" id="data-flow">
@@ -181,11 +181,11 @@ export default function GoogleHotelCenterLinkGuide() {
             </section>
 
             <section className="mt-12" id="hotel-ads-vs-free-links">
-              <h2 className="text-2xl font-bold text-primary2 md:text-3xl">Visual comparison: Free booking links vs Google Hotel Ads</h2>
+              <h2 className="text-2xl font-bold text-primary2 md:text-3xl">Visual comparison: Organic booking links vs Google Hotel Ads</h2>
               <div className="mt-6 grid gap-4 sm:grid-cols-2">
                 <div className="rounded-2xl border border-[#BDD5FF] bg-[#F0F6FF] p-6">
                   <p className="text-xs font-bold uppercase tracking-widest text-[#0D54EB]">Organic hotel booking opportunity</p>
-                  <h3 className="mt-3 text-xl font-bold text-primary2">Free booking links</h3>
+                  <h3 className="mt-3 text-xl font-bold text-primary2">Organic booking links</h3>
                   <p className="mt-4 text-3xl font-extrabold text-[#0D54EB]">₹0 <span className="text-sm font-semibold text-[#4E586B]">per click</span></p>
                   <p className="mt-3 text-sm leading-7">Eligible hotel rates and bookable landing pages can be displayed without paying Google for each click. Visibility is not bought through a hotel ad bid.</p>
                 </div>
@@ -196,7 +196,7 @@ export default function GoogleHotelCenterLinkGuide() {
                   <p className="mt-3 text-sm leading-7">A linked Google Ads account enables eligible paid hotel advertising, with campaign controls, bidding, spend and performance measurement.</p>
                 </div>
               </div>
-              <p className="mt-4 text-sm leading-7 text-[#555E70]">Hotels can evaluate free booking links first and then consider paid advertising where the economics of direct bookings justify it.</p>
+              <p className="mt-4 text-sm leading-7 text-[#555E70]">Hotels can evaluate organic booking links first and then consider paid advertising where the economics of direct bookings justify it.</p>
             </section>
 
             <section className="mt-12" id="common-errors">
@@ -248,7 +248,7 @@ export default function GoogleHotelCenterLinkGuide() {
                   ["#data-flow", "How the data flows"],
                   ["#requirements", "Before you begin"],
                   ["#link-steps", "Link through Data Manager"],
-                  ["#hotel-ads-vs-free-links", "Free vs paid links"],
+                  ["#hotel-ads-vs-free-links", "Organic vs paid links"],
                   ["#common-errors", "Common mistakes"],
                   ["#faq", "FAQs"],
                 ].map(([href, label]) => <a key={href} href={href} className="block rounded-lg px-2 py-2 text-sm text-[#444D60] hover:bg-white hover:text-[#0D54EB]">{label}</a>)}
@@ -256,7 +256,7 @@ export default function GoogleHotelCenterLinkGuide() {
               <div className="rounded-2xl bg-primary2 p-6 text-white">
                 <p className="text-xl font-bold leading-snug">Need help with your hotel&apos;s Google Ads connection?</p>
                 <p className="mt-3 text-sm leading-6 text-white/75">Our hospitality marketing team can assess account access, feed readiness and direct-booking measurement.</p>
-                <div className="mt-5"><CtaBtn type="button" label="Get a Free Consultation" className="rounded-full border-none bg-orange-primary text-white" /></div>
+                <div className="mt-5"><CtaBtn type="button" label="Get a Consultation" className="rounded-full border-none bg-orange-primary text-white" /></div>
               </div>
             </div>
           </aside>

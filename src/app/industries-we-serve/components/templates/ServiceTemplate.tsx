@@ -248,7 +248,7 @@ export default function ServiceTemplate({
 
       <LeadFormSection
         pageKeyword={`${I.name} ${st.label} (service page)`}
-        title={`Get a free ${st.label} plan for your ${I.noun}`}
+        title={`Get ${/^[AEIOU]/i.test(st.label) ? "an" : "a"} ${st.label} plan for your ${I.noun}`}
         body={`Tell us where you are today. We'll review what you have and send a written plan with priorities and what to measure.`}
         points={[
           `What's working and what isn't in your ${/Google|ChatGPT|Tripadvisor|Zomato|OTA|SEO|AI|PR/.test(st.label) ? st.label : st.label.toLowerCase()} today`,
@@ -260,7 +260,7 @@ export default function ServiceTemplate({
 
       <CtaBandSection
         title={`Talk to us about ${st.label} for your ${I.noun}`}
-        body="A free consultation with no obligation. We'll review what you have today and show you what to fix first."
+        body="A consultation with no obligation. We'll review what you have today and show you what to fix first."
         actions={
           <>
             <ConsultButton />

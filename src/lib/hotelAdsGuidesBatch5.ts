@@ -87,17 +87,17 @@ export const hotelAdsGuideBatch5 = [
   },
   {
     "slug": "google-free-booking-links-and-paid-hotel-ads",
-    "title": "How Google Free Booking Links and Paid Hotel Ads Work Together",
+    "title": "How Google Organic Booking Links and Paid Hotel Ads Work Together",
     "description": "Plan a hotel acquisition strategy that combines unpaid Google booking links and paid Hotel Ads with separate rankings and shared feed hygiene.",
     "category": "Direct Bookings",
-    "primary": "free booking links vs hotel ads",
+    "primary": "organic booking links vs hotel ads",
     "intro": [
-      "A hotel can potentially participate in both free booking links and paid Hotel Ads. These surfaces are related because they use hotel rates and booking destinations, but their ranking systems and acquisition costs differ.",
+      "A hotel can potentially participate in both organic booking links and paid Hotel Ads. These surfaces are related because they use hotel rates and booking destinations, but their ranking systems and acquisition costs differ.",
       "The practical opportunity is to make the underlying hotel data accurate and then decide whether paid advertising can add profitable direct reservations beyond unpaid visibility."
     ],
     "flow": [
       "Accurate property and price feed",
-      "Free booking link eligibility",
+      "Organic booking link eligibility",
       "Optional paid hotel campaign",
       "Direct booking performance"
     ],
@@ -105,11 +105,11 @@ export const hotelAdsGuideBatch5 = [
       {
         "heading": "Understand the distinction in placement",
         "body": [
-          "Google states that free hotel booking links are unpaid and ranked using signals such as user utility, landing-page experience and historical price accuracy. Advertisers cannot pay to rank a free link higher.",
-          "Hotel Ads are paid booking links subject to their own campaign and auction rules. Participating in Hotel Ads does not automatically raise free-link ranking."
+          "Google states that organic hotel booking links are unpaid and ranked using signals such as user utility, landing-page experience and historical price accuracy. Advertisers cannot pay to rank an organic link higher.",
+          "Hotel Ads are paid booking links subject to their own campaign and auction rules. Participating in Hotel Ads does not automatically raise organic-link ranking."
         ],
         "checklist": [
-          "Identify paid versus free booking links in reporting.",
+          "Identify paid versus organic booking links in reporting.",
           "Monitor unpaid performance independently.",
           "Do not confuse ad spend with organic ranking."
         ]
@@ -117,7 +117,7 @@ export const hotelAdsGuideBatch5 = [
       {
         "heading": "Build both on a reliable hotel feed",
         "body": [
-          "The property must be matched, prices must be available and the landing page must resolve correctly. An outdated rate can undermine both paid and free performance.",
+          "The property must be matched, prices must be available and the landing page must resolve correctly. An outdated rate can undermine both paid and organic performance.",
           "Use Hotel Center's Pricing and Reports data to find missed opportunities before spending additional budget. Fixing data often helps the entire booking journey."
         ],
         "checklist": [
@@ -130,7 +130,7 @@ export const hotelAdsGuideBatch5 = [
         "heading": "Decide when paid coverage is useful",
         "body": [
           "Paid Hotel Ads can be evaluated for hotel brand searches, high-demand travel dates or competitive booking comparisons where a measured booking path exists.",
-          "Only scale when cost per confirmed booking and booking value justify the spend. A strong free-link baseline is useful context but does not prove that paid clicks will be incremental."
+          "Only scale when cost per confirmed booking and booking value justify the spend. A strong organic-link baseline is useful context but does not prove that paid clicks will be incremental."
         ],
         "checklist": [
           "Set booking conversion goals.",
@@ -141,8 +141,8 @@ export const hotelAdsGuideBatch5 = [
       {
         "heading": "Report paid and unpaid separately",
         "body": [
-          "Google Hotel Center Reports provide free and paid booking-link click information. GA4 and the booking engine can add context about actual purchase outcomes where tracking is reliable.",
-          "Review paid ROAS, free click trends and total direct bookings. Interpret changes together rather than crediting all movement to one channel."
+          "Google Hotel Center Reports provide organic and paid booking-link click information. GA4 and the booking engine can add context about actual purchase outcomes where tracking is reliable.",
+          "Review paid ROAS, organic click trends and total direct bookings. Interpret changes together rather than crediting all movement to one channel."
         ],
         "checklist": [
           "Export performance by property.",
@@ -152,18 +152,18 @@ export const hotelAdsGuideBatch5 = [
       }
     ],
     "mistakes": [
-      "Assuming free booking links cost money per click.",
-      "Assuming a paid bid raises free-link rank.",
+      "Assuming organic booking links cost money per click.",
+      "Assuming a paid bid raises organic-link rank.",
       "Reporting Hotel Center clicks as confirmed reservations."
     ],
     "faqs": [
       {
-        "q": "Can paid and free hotel booking links appear together?",
+        "q": "Can paid and organic hotel booking links appear together?",
         "a": "Yes. Google says a partner may be eligible for both types and they are ranked separately."
       },
       {
-        "q": "Will free booking links stop if a hotel pauses ads?",
-        "a": "Free booking links and paid ads have different ranking processes. Eligibility depends on the property's data and Google's applicable rules, not merely a paid bid."
+        "q": "Will organic booking links stop if a hotel pauses ads?",
+        "a": "Organic booking links and paid ads have different ranking processes. Eligibility depends on the property's data and Google's applicable rules, not merely a paid bid."
       }
     ],
     "sources": [
@@ -184,7 +184,7 @@ export const hotelAdsGuideBatch5 = [
     "flow": [
       "Hotel identity and matching",
       "Rate feed and landing-page tests",
-      "Paid and free visibility",
+      "Paid and organic visibility",
       "Confirmed booking outcomes"
     ],
     "sections": [
@@ -215,11 +215,11 @@ export const hotelAdsGuideBatch5 = [
       {
         "heading": "Audit marketing reach and conversions",
         "body": [
-          "Review free booking link clicks and paid booking link performance separately in Hotel Center. For Google Ads, inspect eligible impressions, spend, booked conversion value and cost per confirmed reservation.",
+          "Review organic booking link clicks and paid booking link performance separately in Hotel Center. For Google Ads, inspect eligible impressions, spend, booked conversion value and cost per confirmed reservation.",
           "In GA4, test whether a guest who starts on the hotel website remains attributed after visiting a hosted booking engine. Verify the final reservation event against actual bookings."
         ],
         "checklist": [
-          "Export free and paid performance.",
+          "Export organic and paid performance.",
           "Validate campaign conversion values.",
           "Check cross-domain booking attribution."
         ]
@@ -240,7 +240,7 @@ export const hotelAdsGuideBatch5 = [
     "mistakes": [
       "Using personal searches as the only visibility audit.",
       "Ignoring Hotel Center participation reports.",
-      "Mixing paid clicks, free clicks and completed reservations in one metric."
+      "Mixing paid clicks, organic clicks and completed reservations in one metric."
     ],
     "faqs": [
       {
@@ -268,7 +268,7 @@ export const hotelAdsGuideBatch5 = [
       "A connected funnel can preserve campaign attribution, record the guest's question, assign follow-up ownership and measure the reservation outcome. Automating messages only helps when prices and availability are sourced reliably."
     ],
     "flow": [
-      "Google ad or free booking link",
+      "Google ad or organic booking link",
       "Hotel booking page or enquiry",
       "WhatsApp + CRM ownership",
       "Confirmed reservation and attribution"
@@ -363,7 +363,7 @@ export const hotelAdsGuideBatch5 = [
       {
         "heading": "Build a single property-level scorecard",
         "body": [
-          "For each hotel, track matched status, feed availability, price accuracy, missed participation, paid and free link clicks, ad spend, bookings and conversion value. Use a consistent time period and separate reported data sources.",
+          "For each hotel, track matched status, feed availability, price accuracy, missed participation, paid and organic link clicks, ad spend, bookings and conversion value. Use a consistent time period and separate reported data sources.",
           "Present sample sizes and booking windows: a one-day swing in luxury resort revenue should not trigger the same response as a sustained multi-week decline."
         ],
         "checklist": [

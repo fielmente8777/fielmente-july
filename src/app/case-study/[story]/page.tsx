@@ -401,7 +401,7 @@ export default async function Page(props: Params) {
           data.cta?.description ??
           "Talk to Fielmente about Google Ads, SEO and direct bookings for your hotel, resort or restaurant."
         }
-        cta={{ label: data.cta?.label ?? "Get a Free Consultation", href: "" }}
+        cta={{ label: data.cta?.label ?? "Get a Consultation", href: "" }}
       />
     </main>
   );

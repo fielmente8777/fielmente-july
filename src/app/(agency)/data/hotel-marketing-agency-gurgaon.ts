@@ -38,7 +38,7 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Book a free audit and a meeting in Gurugram",
+    title: "Book an audit and a meeting in Gurugram",
     body: "Tell us about your business. We'll review your ads, website, Google listing, OTA or delivery-app listings and how enquiries are handled, then walk you through a written plan at our Sector 65 office, at your office or on a call.",
     defaultCountryCode: "+91",
     needs: [
@@ -153,7 +153,7 @@ const page: AgencyPageData = {
       {
         icon: "hotel",
         title: "Google Hotel Ads",
-        body: "Your direct rate next to the OTAs in Google's hotel results, plus free booking links.",
+        body: "Your direct rate next to the OTAs in Google's hotel results, plus organic booking links.",
         href: "/google-hotel-ads-agency/",
         platform: "google-hotels",
       },
@@ -203,7 +203,7 @@ const page: AgencyPageData = {
       },
       {
         when: "Week 1",
-        title: "Free audit",
+        title: "Audit",
         body: "Your ads, website, Google listing, OTA or delivery-app listings, reviews, software and how enquiries are answered, all reviewed.",
       },
       {
@@ -223,7 +223,7 @@ const page: AgencyPageData = {
       kind: "cards",
       eyebrow: "Products",
       title: "Hotel software we build and run",
-      lede: "Our products run on Eazotel, our hotel CRM and marketing platform, and come with a 14-day free trial. Our team sets them up, and they work alongside the campaigns we run.",
+      lede: "Our products run on Eazotel, our hotel CRM and marketing platform, and come with a 14-day trial. Our team sets them up, and they work alongside the campaigns we run.",
       items: [
         {
           icon: "calendarCheck",
@@ -346,7 +346,7 @@ const page: AgencyPageData = {
         "Prefer we come to you? We meet owners across Gurugram and Delhi NCR at their offices and properties, and work on calls and WhatsApp with everyone else.",
       ],
       bullets: [
-        "A free first meeting and audit",
+        "A first meeting and audit",
         "Your ads, website, Google listing, OTAs and enquiry handling reviewed",
         "A written 90-day plan that's yours to keep",
         "Marketing and software questions answered by the people who do the work",
@@ -377,11 +377,11 @@ const page: AgencyPageData = {
     },
     {
       q: "What software do you offer?",
-      a: "21 products on our Eazotel platform, including a booking engine, website builder, channel manager, CRM, WhatsApp marketing, AI chatbot, AI voice agent, call tracking and analytics. They come with a 14-day free trial, and our team sets them up.",
+      a: "21 products on our Eazotel platform, including a booking engine, website builder, channel manager, CRM, WhatsApp marketing, AI chatbot, AI voice agent, call tracking and analytics. They come with a 14-day trial, and our team sets them up.",
     },
     {
       q: "How much does it cost?",
-      a: "It depends on the services, products and ad budget you need. After the free audit we send a written proposal with every cost listed, including ad budgets, before you commit to anything.",
+      a: "It depends on the services, products and ad budget you need. After the audit we send a written proposal with every cost listed, including ad budgets, before you commit to anything.",
     },
     {
       q: "How soon will we see results?",
@@ -406,13 +406,13 @@ const page: AgencyPageData = {
       body: "Suncity Success Tower, Golf Course Extension Road, Sector 65. Directions and contact details.",
       href: "/contact-us/",
     },
-    { title: "All products", body: "All 21 Eazotel products, with features and a free trial.", href: "/products/" },
+    { title: "All products", body: "All 21 Eazotel products, with features and a trial.", href: "/products/" },
     { title: "Industries we serve", body: "Every type of hospitality business we market, with a page for each.", href: "/industries-we-serve/" },
     { title: "Case studies", body: "Detailed before-and-after figures from the businesses we market.", href: "/case-study/" },
   ],
   cta: {
     title: "In Gurgaon? Come and meet us.",
-    body: "Book a free audit and a first meeting at our Sector 65 office, at yours, or on a call. You'll leave with a written plan for your marketing and software.",
+    body: "Book an audit and a first meeting at our Sector 65 office, at yours, or on a call. You'll leave with a written plan for your marketing and software.",
   },
   sources: [],
 };

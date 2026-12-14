@@ -56,7 +56,7 @@ export const homePageData = {
     description:
       "Boost Your Online Presence, Drive More Bookings, and Grow Your Hospitality Business with AI-Driven Digital Strategies through India’s best Hospitality Marketing Company.",
     cta: {
-      label: "Get a FREE Quote",
+      label: "Get a Quote",
       href: "",
     },
     milestone: [
@@ -145,7 +145,7 @@ export const homePageData = {
       { number: "30-40%", label: "Increase in Direct Bookings" },
     ],
     cta: {
-      label: "Book My Free Consultation Call",
+      label: "Book My Consultation Call",
       href: "",
     },
   },
@@ -200,11 +200,11 @@ export const homePageData = {
   },
 
   getFreeDashboardAccessData: {
-    title: "GET FREE DASHBOARD ACCESS",
+    title: "GET DASHBOARD ACCESS",
     subTitle:
       "Manage WhatsApp, Leads, Reviews & Marketing from One Powerful Dashboard",
     description:
-      "Register Now and get access to WhatsApp Manager and all our premium tools - ABSOLUTELY FREE",
+      "Register Now and get access to WhatsApp Manager and all our premium tools",
     cards: [
       {
         icon: <WhatsappIcon />,
@@ -231,9 +231,9 @@ export const homePageData = {
         description: "Powerful Insights for smarter decisions",
       },
     ],
-    list: ["100% Free", "Secure & Reliable", "Instant Access", "24/7 Support"],
+    list: ["Secure & Reliable", "Instant Access", "24/7 Support"],
     cta: {
-      label: "Get Free Dashboard Access",
+      label: "Get Dashboard Access",
       href: "whatsapp",
     },
   },
@@ -653,7 +653,7 @@ export const homePageData = {
       },
     ],
     link: {
-      label: "Schedule A Free Consultation",
+      label: "Schedule A Consultation",
       href: "",
     },
   },
@@ -769,9 +769,9 @@ export const homePageData = {
     card: {
       src: "/home/img.png",
       title: "Still Have Questions?",
-      description: "Talk to a hospitality marketing expert, free of charge.",
+      description: "Talk to a hospitality marketing expert.",
       links: {
-        label: "Book a Free  Call",
+        label: "Book a Call",
         href: "",
       },
     },
@@ -826,7 +826,7 @@ export const homePageData = {
       {
         question: "How can I get started with Fielmente?",
         answer:
-          "Getting started is simple! Reach out to us for a free consultation. Whether you need a hotel digital marketing service, resort marketing agency support, or a long-term partnership with a hospitality marketing agency in India, our team is here to help.",
+          "Getting started is simple! Reach out to us for a consultation. Whether you need a hotel digital marketing service, resort marketing agency support, or a long-term partnership with a hospitality marketing agency in India, our team is here to help.",
       },
     ],
   },

@@ -26,7 +26,7 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Get a free paid media plan for your hotel",
+    title: "Get a paid media plan for your hotel",
     body: "Tell us where your bookings come from today and which channels you pay for. We'll send back a channel and budget plan, with the tracking you need to judge it.",
     defaultCountryCode: "+91",
     needs: [
@@ -131,7 +131,7 @@ const page: AgencyPageData = {
       rows: [
         ["Google Search, Performance Max and Hotel Ads", "Capture guests already searching for your destination, your kind of stay or your name.", "Cost per enquiry, cost per booking and brand impression share.", "When cost per booking sits well below OTA commission and there is search volume left to buy."],
         ["Meta (Facebook and Instagram)", "Create demand for your dates, packages and experiences before guests start searching.", "Cost per lead, cost per landing page visit, assisted bookings and frequency.", "When new creative holds cost per lead steady and those leads convert close to search leads."],
-        ["Metasearch and free booking links", "Win the price comparison when guests check your rate against OTAs.", "Price accuracy, click share, bookings on your engine and cost against commission.", "When your direct rate is at least level with OTAs and your booking engine converts well on mobile."],
+        ["Metasearch and organic booking links", "Win the price comparison when guests check your rate against OTAs.", "Price accuracy, click share, bookings on your engine and cost against commission.", "When your direct rate is at least level with OTAs and your booking engine converts well on mobile."],
         ["Retargeting on Google and Meta", "Bring back guests who viewed rooms or started a booking and left.", "Return visits, completed bookings and cost per recovered booking.", "When the audience is large enough and frequency stays under control."],
         ["OTA ads and visibility programmes", "Lift your ranking on Booking.com, Agoda, MakeMyTrip and others for dates you need to fill.", "Extra bookings compared with the higher commission or ad cost.", "Only on need dates, and only while the extra bookings outweigh the extra cost."],
         ["ChatGPT ads", "Reach guests asking an AI assistant where to stay. Ads are labelled as sponsored and, OpenAI says, don't influence answers[[GL43]].", "Visits, enquiries and bookings from tagged links, and cost per booking.", "When a small test beats your blended cost per booking. OpenAI began opening self-serve buying in India at the end of August 2026[[GL42]]."],
@@ -227,7 +227,7 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Ready to run your paid channels as one plan?",
-    body: "Get a free paid media plan with a channel split, the tracking to judge it, and the conversion fixes to make first.",
+    body: "Get a paid media plan with a channel split, the tracking to judge it, and the conversion fixes to make first.",
   },
   sources: [
     { id: "GL10", label: "Phocuswright, Travel Forward: data, insights and trends for 2026 (US trip research)", url: "https://www.phocuswright.com/Travel-Research/Research-Updates/2026/Travel-Forward-Data-Insights-and-Trends-for-2026" },

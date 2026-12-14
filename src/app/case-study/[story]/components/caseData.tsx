@@ -22,14 +22,14 @@ export interface CaseStudy {
   monthlyNote?: string;
 }
 
-/** A free Unsplash photo (unsplash.com/license) for a banner, served through next/image. */
+/** A no-cost Unsplash photo (unsplash.com/license) for a banner, served through next/image. */
 const unsplash = (id: string) => `https://images.unsplash.com/${id}?w=1920&q=80&fm=jpg&fit=max`;
 
 const FNB_CTA = {
   eyebrow: "Restaurants and cloud kitchens",
   title: "Want results like these for your restaurant?",
   description: "Talk to Fielmente about social media, Google listings, Swiggy and Zomato, and ads that bring diners in.",
-  label: "Get a Free Consultation",
+  label: "Get a Consultation",
 };
 
 export const casStudiesData: CaseStudy[] = [
@@ -58,7 +58,7 @@ export const casStudiesData: CaseStudy[] = [
       eyebrow: "Fielmente × Eazotel",
       title: "Run a retreat, resort or hotel?",
       description: "Fielmente is a hospitality marketing agency and certified Google Ads Partner; Eazotel is our hotel CRM. Together we build the website, the lead engine and the campaigns, and report on all of it in one place.",
-      label: "Get a Free Consultation",
+      label: "Get a Consultation",
     },
     data: [
       {
@@ -228,7 +228,7 @@ export const casStudiesData: CaseStudy[] = [
       "eyebrow": "Hotel performance marketing",
       "title": "Make your next hotel campaign measurable.",
       "description": "Talk to Fielmente about direct booking strategy, multilingual Google and Meta campaigns, and hospitality technology powered by Eazotel.",
-      "label": "Get a Free Consultation"
+      "label": "Get a Consultation"
     }
   },
   {
@@ -506,7 +506,7 @@ export const casStudiesData: CaseStudy[] = [
       title: "Want results like these for your hotel or restaurant?",
       description:
         "Connect restaurant advertising, high-converting landing pages, analytics and guest enquiry management with Fielmente and Eazotel.",
-      label: "Get a Free Consultation",
+      label: "Get a Consultation",
     },
   },
   {

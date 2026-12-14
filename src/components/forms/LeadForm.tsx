@@ -1,5 +1,5 @@
 "use client";
-// Lead form used on the agency, industry and service pages ("Get a free growth plan").
+// Lead form used on the agency, industry and service pages ("Get a growth plan").
 // Submits through the site's useConsultationForm hook: same Eazotel endpoint, validation,
 // OpenAI lead event and /thank-you/ page as the other forms. The page name, property details
 // and ad-click parameters (gclid, UTM tags) are sent inside the lead's message.
@@ -200,9 +200,9 @@ export default function LeadForm({
         disabled={isSubmitting}
         className="mt-1 inline-flex items-center justify-center gap-2 min-h-12 rounded-full bg-orange-primary px-6 font-semibold text-white hover:bg-glaucous-3 disabled:opacity-60 transition-colors cursor-pointer"
       >
-        {isSubmitting ? "Sending…" : "Get my free growth plan"} <LuArrowRight aria-hidden="true" />
+        {isSubmitting ? "Sending…" : "Get my growth plan"} <LuArrowRight aria-hidden="true" />
       </button>
-      <p className="text-xs text-[#6B6886]">Free and no obligation.</p>
+      <p className="text-xs text-[#6B6886]">No obligation.</p>
     </form>
   );
 }

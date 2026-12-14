@@ -17,7 +17,7 @@ const LandingNav = () => {
             />
           </div>
           <CustomWhatsAppButton
-            label="Get a Free Consulation"
+            label="Get a Consulation"
             type="button"
             icon="arrow"
             iconClass="max-lg:w-6 text-primary"

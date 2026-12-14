@@ -26,7 +26,7 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Get a free Zomato and Swiggy ads review",
+    title: "Get a Zomato and Swiggy ads review",
     body: "Share your outlet links and, if you advertise already, your last month's ad reports. We'll look at your listing, ratings, offers and ad spend, and send a written plan with what to fix first.",
     defaultCountryCode: "+91",
     needs: [
@@ -204,7 +204,7 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Want every ad rupee to show up as orders?",
-    body: "Get a free review of your Zomato and Swiggy listings, offers and ad spend, with a written plan for what to fix first.",
+    body: "Get a review of your Zomato and Swiggy listings, offers and ad spend, with a written plan for what to fix first.",
   },
   sources: [
     { id: "ZS1", label: "Eternal (Zomato), Sponsored listing service terms", url: "https://www.eternal.com/policies/ads/visit-pack-plus" },

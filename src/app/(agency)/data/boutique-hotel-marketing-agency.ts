@@ -32,7 +32,7 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Your boutique hotel's free growth plan",
+    title: "Your boutique hotel's growth plan",
     body: "Tell us about your hotel and what makes it different. We'll review your website, Instagram, Google profile, OTA pages and reviews, then send back a written plan.",
     defaultCountryCode: "+91",
     needs: [
@@ -166,7 +166,7 @@ const page: AgencyPageData = {
       columns: ["Where guests look", "What they see", "What we do"],
       rows: [
         ["Google Maps and the local pack", "Your Google Business Profile, photos, rating and latest reviews.", "Correct categories and amenities, fresh photos every month, answered questions, and the same name, address and phone number everywhere."],
-        ["A search for your hotel's name", "Your website, OTA listings, Google's hotel panel and sometimes ads from OTAs.", "Brand search ads where OTAs bid on your name, a fast homepage, and free booking links, which cost nothing per click[[GL12]], connected to your booking engine."],
+        ["A search for your hotel's name", "Your website, OTA listings, Google's hotel panel and sometimes ads from OTAs.", "Brand search ads where OTAs bid on your name, a fast homepage, and organic booking links, which cost nothing per click[[GL12]], connected to your booking engine."],
         ["Experience searches, such as a heritage stay or a hill retreat with a view", "Blog posts, travel lists, OTA pages and AI summaries.", "A page for each experience and room type, local guides written by your team, and listings on the travel sites guests read."],
         ["Google AI Overviews and AI Mode", "A short answer that names a few hotels and links to sources.", "Clear facts on your site, hotel schema markup, consistent listings and reviews that describe the stay. AI Mode is available in more than 200 countries and territories[[GL7]]."],
         ["ChatGPT and other assistants", "Suggestions drawn from websites, listings and reviews.", "The same foundations, plus tracking of visits from AI assistants so you can see whether that traffic is growing."],
@@ -245,7 +245,7 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Ready to be the hotel guests ask for by name?",
-    body: "Request a free plan that lists the first changes we'd make to your hotel's marketing and the reasons behind each one.",
+    body: "Request a plan that lists the first changes we'd make to your hotel's marketing and the reasons behind each one.",
   },
   sources: [
     { id: "IN1", label: "Ministry of Tourism, India, Annual Tourism Snapshot 2025", url: "https://tourism.gov.in/sites/default/files/2026-02/Annual%20Tourism%20Snapshot%202025.pdf" },
@@ -253,7 +253,7 @@ const page: AgencyPageData = {
     { id: "GL6", label: "Google, Alphabet Q2 2025 earnings remarks (AI Overviews)", url: "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2025/" },
     { id: "GL8", label: "Google, Search at I/O 2026 (AI Mode users), May 2026", url: "https://blog.google/products-and-platforms/products/search/search-io-2026/" },
     { id: "GL11", label: "EHL Insights, Hotel OTAs and commission rates, May 2026", url: "https://insights.ehl.edu/hotel-otas" },
-    { id: "GL12", label: "Google Hotel Center Help, Free booking links and hotel ads", url: "https://support.google.com/hotelprices/answer/10472393?hl=en" },
+    { id: "GL12", label: "Google Hotel Center Help, Organic booking links and hotel ads", url: "https://support.google.com/hotelprices/answer/10472393?hl=en" },
     { id: "GL7", label: "Google, AI Mode expands to more languages and locations, Oct 2025", url: "https://blog.google/products-and-platforms/products/search/ai-mode-expands-languages-locations/" },
     { id: "GL10", label: "Phocuswright, Travel Forward: data, insights and trends for 2026", url: "https://www.phocuswright.com/Travel-Research/Research-Updates/2026/Travel-Forward-Data-Insights-and-Trends-for-2026" },
   ],

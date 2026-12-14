@@ -267,7 +267,7 @@ export const travelAngles: AngleSet = {
     faqs: [
       { q: "Can a creator lead a group trip with us?", a: "Yes. Creator-led departures can sell well when the creator's audience trusts them and matches the trip." },
       { q: "How do we choose a travel creator?", a: "By audience location, interests and engagement, and whether their style fits your trips." },
-      { q: "Do creators need a free trip?", a: "Usually the trip is hosted, with agreed content in return. Terms are agreed in writing." },
+      { q: "Do creators need a complimentary trip?", a: "Usually the trip is hosted, with agreed content in return. Terms are agreed in writing." },
     ],
   },
   "chatgpt-ads": {

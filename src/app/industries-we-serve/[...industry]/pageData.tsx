@@ -393,7 +393,7 @@ export const industriesData = [
       },
     ],
     cta: {
-      label: "Get A Free Consultation",
+      label: "Get A Consultation",
       type: btnType,
     },
     whyNeedWebsite: {
@@ -419,7 +419,7 @@ export const industriesData = [
         },
       ],
       cta: {
-        label: "Book A Free Consultation",
+        label: "Book A Consultation",
         type: btnType,
       },
     },

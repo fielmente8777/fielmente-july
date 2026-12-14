@@ -108,7 +108,7 @@ export function FinalCta({
               data-cta="start-trial"
               data-product={ctaSource}
             >
-              Start 14-day free trial
+              Start 14-day trial
             </a>
             <a
               className={`${s.btn} ${s.btnOutlineDark}`}

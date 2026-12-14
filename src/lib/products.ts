@@ -51,8 +51,8 @@ export const demoLink = (productName: string) =>
 
 /** Added to every product's FAQ list (visible and in JSON-LD). */
 export const SHARED_FAQ = {
-  "q": "Is there a free trial?",
-  "a": "Yes. Fielmente products run on Eazotel, our hotel CRM and marketing platform, which comes with a 14-day free trial. Our team helps you set it up."
+  "q": "Is there a trial?",
+  "a": "Yes. Fielmente products run on Eazotel, our hotel CRM and marketing platform, which comes with a 14-day trial. Our team helps you set it up."
 };
 
 export const CHANNELS: string[] = [
@@ -287,12 +287,12 @@ export const PRODUCTS: Product[] = [
       "focusKeyword": "hotel booking engine",
       "secondaryKeywords": [
         "direct booking engine for hotels",
-        "commission-free hotel booking engine",
+        "zero-commission hotel booking engine",
         "hotel booking engine India",
         "online booking system for hotels"
       ]
     },
-    "h1": "A hotel booking engine that turns visitors into commission-free bookings",
+    "h1": "A hotel booking engine that turns visitors into zero-commission bookings",
     "intro": "A mobile-first booking engine that sits on your website and lets guests check dates, compare rooms and pay in a few taps. Every booking it takes is one you don't share with an OTA.",
     "proof": "30%+ more direct reservations",
     "summary": "Seamless booking engine designed for hotels. Boost direct reservations by 30%+ and reduce OTA commissions.",
@@ -1570,7 +1570,7 @@ export const PRODUCTS: Product[] = [
     "features": [
       {
         "title": "Virtual numbers",
-        "text": "Local or toll-free numbers for your hotel, campaigns and website."
+        "text": "Local numbers, or numbers guests call at no charge, for your hotel, campaigns and website."
       },
       {
         "title": "IVR and smart routing",

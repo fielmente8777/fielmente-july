@@ -37,7 +37,7 @@ export const clientPageData = {
     description:
       "Join the hotels and resorts growing their direct bookings with Fielmente.",
     cta: {
-      label: "Book a Free Consultation",
+      label: "Book a Consultation",
       href: "",
       type: btnType,
     },

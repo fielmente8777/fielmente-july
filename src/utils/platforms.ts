@@ -50,7 +50,7 @@ export const PLATFORMS: Record<PlatformKey, Platform> = {
   "google-ads": { name: "Google Ads", logo: "/platforms/google-ads.svg", href: "/industries-we-serve/hotel-marketing-agency/hotel-google-ads/", line: "Search, Performance Max and YouTube" },
   google: { name: "Google", service: "Google SEO", logo: "/platforms/google-icon.svg", href: "/hospitality-marketing-services/seo-agency/", line: "Rank your own website above the OTAs" },
   "google-hotels": { name: "Google Hotels", service: "Google Hotel Ads", logo: "/platforms/google-icon.svg", href: "/google-hotel-ads-agency/", line: "Your direct rate in Google's price box" },
-  "google-hotel-center": { name: "Hotel Center", service: "Google Hotel Center", logo: "/platforms/google-icon.svg", href: "/google-hotel-center/", line: "Free booking links on Search and Maps" },
+  "google-hotel-center": { name: "Hotel Center", service: "Google Hotel Center", logo: "/platforms/google-icon.svg", href: "/google-hotel-center/", line: "Organic booking links on Search and Maps" },
   "google-maps": { name: "Google Maps", service: "Google Maps & local SEO", logo: "/platforms/google-maps.svg", href: "/industries-we-serve/hotel-marketing-agency/hotel-local-seo/", line: "Business Profile, reviews and map rankings" },
   "google-business-profile": { name: "Google Business Profile", logo: "/platforms/google-maps.svg", href: "/industries-we-serve/hotel-marketing-agency/hotel-local-seo/", line: "Ranking on Google Maps" },
   "google-analytics": { name: "Google Analytics", logo: "/platforms/google-analytics.svg" },

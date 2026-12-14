@@ -18,7 +18,7 @@ const page: AgencyPageData = {
   meta: {
     title: "International Hotel Marketing Agency | Fielmente",
     description:
-      "Hotel marketing for overseas properties: source-market campaigns, multilingual search, OTA and AI-search strategy, run remotely by hoteliers. Free plan.",
+      "Hotel marketing for overseas properties: source-market campaigns, multilingual search, OTA and AI-search strategy, run remotely by hoteliers.",
   },
   hero: {
     eyebrow: "International hotel marketing agency",
@@ -31,7 +31,7 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Get your free multi-market growth plan",
+    title: "Get your multi-market growth plan",
     body: "Tell us where your property is and where your guests come from. We'll study your website, search presence, ads and OTA listings, then write you a plan for each market.",
     defaultCountryCode: "+44",
     needs: [
@@ -97,7 +97,7 @@ const page: AgencyPageData = {
     title: "International hotel marketing services",
     lede: "Pick the channels for the markets you want to grow; every card below opens the full service page.",
     items: [
-      { icon: "search", title: "Google Ads and metasearch", body: "Search, Performance Max and Hotel Ads set up by country and language, with free booking links switched on.", href: "/industries-we-serve/hotel-marketing-agency/hotel-google-ads/", platform: "google-ads" },
+      { icon: "search", title: "Google Ads and metasearch", body: "Search, Performance Max and Hotel Ads set up by country and language, with organic booking links switched on.", href: "/industries-we-serve/hotel-marketing-agency/hotel-google-ads/", platform: "google-ads" },
       { icon: "globe", title: "Multilingual SEO", body: "Language versions, hreflang and content that answers the questions each market asks before booking.", href: "/hospitality-marketing-services/seo-agency/", platform: "google" },
       { icon: "sparkles", title: "AI search visibility", body: "Clear, consistent facts about your hotel so AI Overviews, AI Mode and ChatGPT can recommend it.", href: "/industries-we-serve/hotel-marketing-agency/hotel-ai-search-optimization/", platform: "chatgpt" },
       { icon: "layers", title: "OTA management", body: "Content, photos, rate plans and visibility settings on the OTAs that matter in each of your markets.", href: "/hotel-ota-management/", platform: "booking" },
@@ -191,7 +191,7 @@ const page: AgencyPageData = {
       ],
       bullets: [
         "Language versions of your key pages with correct hreflang, so each market lands on the right page",
-        "Google free booking links, which cost nothing per click and are ranked on usefulness to the traveller[[GL12]]",
+        "Google organic booking links, which cost nothing per click and are ranked on usefulness to the traveller[[GL12]]",
         "Consent for email and WhatsApp collected to the rules of each market you sell to",
         "Monthly checks of how AI assistants describe your hotel in your main languages",
       ],
@@ -234,7 +234,7 @@ const page: AgencyPageData = {
     },
     {
       q: "What will it cost?",
-      a: "That depends on your markets, channels and goals. The free growth plan sets out what we would do and the media budget it needs, so you can decide before you commit to anything.",
+      a: "That depends on your markets, channels and goals. The growth plan sets out what we would do and the media budget it needs, so you can decide before you commit to anything.",
     },
   ],
   related: [
@@ -254,7 +254,7 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Ready to win bookings from more of the world?",
-    body: "Get a free growth plan with your priority markets, the channels for each and your first 90 days set out clearly.",
+    body: "Get a growth plan with your priority markets, the channels for each and your first 90 days set out clearly.",
   },
   sources: [
     { id: "GL1", label: "UN Tourism, World Tourism Barometer, Sep 2026 (excerpt)", url: "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2026-09/World_Tourism%20Barometer_Sep26_Excerpt.pdf?VersionId=DMPxbDVq0xveTGY3n7j1cgdL_UTn28Pk" },
@@ -271,7 +271,7 @@ const page: AgencyPageData = {
     { id: "GL13", label: "Google (Ipsos, 10 countries, Jul 2025), AI and travel search trends", url: "https://business.google.com/us/think/search-and-video/ai-travel-marketing-search-trends/" },
     { id: "GL7", label: "Google, AI Mode expands to more languages and locations, Oct 2025", url: "https://blog.google/products-and-platforms/products/search/ai-mode-expands-languages-locations/" },
     { id: "GL9", label: "Skift, Google's agentic hotel booking comes to AI Mode, Aug 2026", url: "https://skift.com/2026/08/27/googles-agentic-hotel-booking-tool-comes-to-ai-mode/" },
-    { id: "GL12", label: "Google Hotel Center Help, Free booking links", url: "https://support.google.com/hotelprices/answer/10472393?hl=en" },
+    { id: "GL12", label: "Google Hotel Center Help, Organic booking links", url: "https://support.google.com/hotelprices/answer/10472393?hl=en" },
   ],
 };
 

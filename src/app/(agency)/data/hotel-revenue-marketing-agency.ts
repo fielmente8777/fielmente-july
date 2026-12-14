@@ -31,7 +31,7 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Get a free revenue and marketing review",
+    title: "Get a revenue and marketing review",
     body: "Tell us about your property and the dates that worry you. We'll check your OTA listings, rate parity, ads and booking engine, then send a written plan for your weakest periods.",
     defaultCountryCode: "+91",
     needs: [
@@ -74,7 +74,7 @@ const page: AgencyPageData = {
       },
       {
         title: "Accurate prices are a marketing asset",
-        body: "Google ranks its free hotel booking links on signals that include the value offered, the landing page and the historical accuracy of the prices you send, and bids have no effect on that ranking[[GL12]]. Clean rate feeds and steady parity help your visibility as well as your revenue.",
+        body: "Google ranks its organic hotel booking links on signals that include the value offered, the landing page and the historical accuracy of the prices you send, and bids have no effect on that ranking[[GL12]]. Clean rate feeds and steady parity help your visibility as well as your revenue.",
       },
     ],
   },
@@ -99,7 +99,7 @@ const page: AgencyPageData = {
     items: [
       { icon: "layers", title: "OTA management", body: "Content, rates, promotions, reviews and ranking on the major OTAs, managed against your revenue goals.", href: "/hotel-ota-management/", platform: "booking" },
       { icon: "rocket", title: "OTA listing", body: "New or relaunched properties set up correctly on the OTAs that suit your guest mix.", href: "/industries-we-serve/hotel-marketing-agency/hotel-ota-listing/", platform: "makemytrip" },
-      { icon: "search", title: "Google Ads and metasearch", body: "Search and hotel campaigns switched on for the dates that need volume, with free booking links connected.", href: "/industries-we-serve/hotel-marketing-agency/hotel-google-ads/", platform: "google-ads" },
+      { icon: "search", title: "Google Ads and metasearch", body: "Search and hotel campaigns switched on for the dates that need volume, with organic booking links connected.", href: "/industries-we-serve/hotel-marketing-agency/hotel-google-ads/", platform: "google-ads" },
       { icon: "wallet", title: "Direct booking strategy", body: "Shift share from OTAs to your own channels with member rates, parity checks and a faster booking path.", href: "/hotel-direct-booking-marketing-agency/" },
       { icon: "calendarCheck", title: "Booking engine", body: "A mobile booking engine that displays packages, length-of-stay offers and total prices clearly.", href: "/products/hotel-booking-engine/" },
       { icon: "refresh", title: "Channel manager", body: "Rates and inventory updated across every channel at once, so parity and restrictions hold.", href: "/products/hotel-channel-manager/" },
@@ -167,8 +167,8 @@ const page: AgencyPageData = {
       items: [
         { icon: "calendar", title: "Date-targeted search", body: "Ads and landing pages built for specific weeks, events and long weekends, switched on when pickup lags and paused once the dates fill." },
         { icon: "layers", title: "Packages that hold rate", body: "The room plus dinner, spa time, transfers or an experience, sold as a bundle so the headline room rate stays intact on public channels." },
-        { icon: "clock", title: "Length-of-stay offers", body: "A free third night on quiet weekdays, or minimum stays on peak nights, to fill the shoulder nights around busy dates." },
-        { icon: "users", title: "Past-guest campaigns", body: "Email and WhatsApp offers to guests who stayed before, timed for the dates that need them and free of commission." },
+        { icon: "clock", title: "Length-of-stay offers", body: "A complimentary third night on quiet weekdays, or minimum stays on peak nights, to fill the shoulder nights around busy dates." },
+        { icon: "users", title: "Past-guest campaigns", body: "Email and WhatsApp offers to guests who stayed before, timed for the dates that need them and without commission." },
         { icon: "ticket", title: "OTA promotions with an end date", body: "Mobile, member or early-booker deals opened on OTAs for the dates that need volume and closed as soon as those dates are filling." },
         { icon: "percent", title: "Advance-purchase rates", body: "Non-refundable or early-booking rates for low-season periods, so demand is locked in early with terms that suit your cash flow." },
       ],
@@ -184,7 +184,7 @@ const page: AgencyPageData = {
       bullets: [
         "Weekly parity checks across your booking engine, the OTAs and Google",
         "Ad copy and landing pages updated the same day rates or inclusions change",
-        "Accurate prices sent to Google, which uses price accuracy to rank free booking links[[GL12]]",
+        "Accurate prices sent to Google, which uses price accuracy to rank organic booking links[[GL12]]",
         "Taxes and mandatory fees shown upfront wherever guests expect a total price",
       ],
       image: { src: "/industry/hotel-2.png", fallback: "/industry/hotel-2.png", alt: "Receptionist handing a key card to a guest at the front desk" },
@@ -245,14 +245,14 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Know which dates worry you? Let's fill them.",
-    body: "Get a free revenue and marketing review of your channel mix, parity, OTA listings and ads, with a plan for the need dates in your next 90 days.",
+    body: "Get a revenue and marketing review of your channel mix, parity, OTA listings and ads, with a plan for the need dates in your next 90 days.",
   },
   sources: [
     { id: "GL1", label: "UN Tourism, World Tourism Barometer (excerpt), Sep 2026", url: "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2026-09/World_Tourism%20Barometer_Sep26_Excerpt.pdf?VersionId=DMPxbDVq0xveTGY3n7j1cgdL_UTn28Pk" },
     { id: "GL11", label: "EHL Insights, Hotel OTAs and commission rates, May 2026", url: "https://insights.ehl.edu/hotel-otas" },
     { id: "GL4", label: "HOTREC, European Hotel Distribution Study 2026 (2,713 hotels)", url: "https://www.hotrec.eu/media/static/files/import/all_news_2026_2026_35/full-study_european-hotel-distribution-study-2026_hotrec.pdf" },
     { id: "GL3", label: "Phocuswright, Travel Forward: data, insights and trends for 2026", url: "https://www.phocuswright.com/Travel-Research/Research-Updates/2026/Travel-Forward-Data-Insights-and-Trends-for-2026" },
-    { id: "GL12", label: "Google Hotel Center Help, Free booking links and hotel ads", url: "https://support.google.com/hotelprices/answer/10472393?hl=en" },
+    { id: "GL12", label: "Google Hotel Center Help, Organic booking links and hotel ads", url: "https://support.google.com/hotelprices/answer/10472393?hl=en" },
     { id: "GL14", label: "US Federal Trade Commission, Rule on Unfair or Deceptive Fees: FAQs", url: "https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions" },
   ],
 };

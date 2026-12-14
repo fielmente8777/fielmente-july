@@ -37,7 +37,7 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Get a free audit for your Goa property",
+    title: "Get an audit for your Goa property",
     body: "Tell us about your resort, villa or hotel. We'll review your website, Instagram, ads, Google listing, OTA listings and how enquiries are answered, and send a written plan for the season ahead.",
     defaultCountryCode: "+91",
     needs: [
@@ -154,11 +154,11 @@ const page: AgencyPageData = {
   },
   process: {
     title: "How we start",
-    lede: "Most properties start with a free audit and a call.",
+    lede: "Most properties start with an audit and a call.",
     steps: [
       {
         when: "Week 1",
-        title: "Free audit",
+        title: "Audit",
         body: "Your website, Instagram, ads, Google listing, OTA listings, reviews and how enquiries are answered, all reviewed.",
       },
       {
@@ -231,7 +231,7 @@ const page: AgencyPageData = {
     },
     {
       q: "How much does it cost?",
-      a: "It depends on the services you need and your ad budget. After the free audit we send a written proposal with every cost listed, including ad spend, before you commit.",
+      a: "It depends on the services you need and your ad budget. After the audit we send a written proposal with every cost listed, including ad spend, before you commit.",
     },
     {
       q: "Will we own our accounts?",
@@ -252,7 +252,7 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Market your Goa property before the season starts",
-    body: "Book a free audit. You'll get a written plan for the months ahead, whether you start with one service or all of them.",
+    body: "Book an audit. You'll get a written plan for the months ahead, whether you start with one service or all of them.",
   },
   sources: [],
 };

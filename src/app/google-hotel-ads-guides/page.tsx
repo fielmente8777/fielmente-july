@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 const categories = [
   { name: "Connectivity", summary: "Hotel Center setup, hotel prices, feeds, property matching and channel integrations." },
   { name: "Campaigns", summary: "Google Hotel Ads campaigns, Performance Max travel goals, tracking, bidding and troubleshooting." },
-  { name: "Direct Bookings", summary: "Hotel revenue, OTAs, landing pages, free links, WhatsApp and CRM workflows." },
+  { name: "Direct Bookings", summary: "Hotel revenue, OTAs, landing pages, organic links, WhatsApp and CRM workflows." },
 ] as const;
 
 export default function HotelAdsGuidesHub() {
@@ -51,7 +51,7 @@ export default function HotelAdsGuidesHub() {
         <span className="mt-7 inline-flex rounded-full border border-orange-primary/60 bg-orange-primary/10 px-4 py-2 text-xs font-bold uppercase tracking-[0.12em] text-[#FFC6AC]">Fielmente Hotel Technology Knowledge Hub</span>
         <h1 className="mt-5 max-w-5xl text-4xl font-bold leading-tight tracking-tight md:text-6xl">Google Hotel Center &amp; Hotel Ads: 25 Practical Guides</h1>
         <p className="mt-6 max-w-3xl text-lg leading-8 text-white/80">
-          From booking engine connectivity and free hotel booking links to advertising, analytics and direct-booking revenue. Every guide includes actionable steps, a visual workflow and official Google documentation.
+          From booking engine connectivity and organic hotel booking links to advertising, analytics and direct-booking revenue. Every guide includes actionable steps, a visual workflow and official Google documentation.
         </p>
         <div className="mt-8 flex flex-wrap gap-3 text-sm">
           <a href="#all-guides" className="rounded-full bg-orange-primary px-6 py-3 font-bold text-white hover:bg-[#D95124]">Explore all 25 guides</a>

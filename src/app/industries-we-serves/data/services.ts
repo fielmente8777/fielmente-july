@@ -608,7 +608,7 @@ const oldServiceTypes: Record<OldServiceKey, ServiceType> = {
         { q: "What budget do we need?", a: "It depends on your market and goals. Many properties start small, prove the cost per enquiry, and then scale." },
         { q: "Google Ads or Meta ads?", a: "Usually Google first, because people are already searching; Meta works well for discovery, offers and retargeting." },
         { q: "Do we own the ad account?", a: "Always. It stays in your name; we manage it with access you grant." },
-        { q: "Can we get a free audit?", a: "Yes. We'll review your account, landing page and tracking and send a target cost per enquiry." },
+        { q: "Can we get an audit?", a: "Yes. We'll review your account, landing page and tracking and send a target cost per enquiry." },
       ],
     }),
   },
@@ -719,7 +719,7 @@ const oldServiceTypes: Record<OldServiceKey, ServiceType> = {
       heroTitle: `${I.name} influencer marketing that brings real ${I.guests}`,
       heroLede: `The right creators can fill dates faster than any ad. We find creators whose audience matches your ${I.guests}, manage the collaboration and measure the enquiries it brings.`,
       without: [
-        "Free stays given to anyone with followers",
+        "Complimentary stays given to anyone with followers",
         "No brief, so content misses what makes you special",
         "No way to know if a collaboration brought bookings",
       ],

@@ -172,7 +172,7 @@ const OtaForm = () => {
     >
       <FormShield />
       <p className="text-2xl  font-semibold text-primary2">
-        Get A FREE Consultation!
+        Get A Consultation!
       </p>
 
       {formFields.map((field) => (

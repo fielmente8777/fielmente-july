@@ -24,7 +24,7 @@ export const hotelAdsGuideBatch1 = [
         ],
         "checklist": [
           "Confirm who supplies the live price and availability feed.",
-          "Ask whether the provider supports free booking links and paid Hotel Ads.",
+          "Ask whether the provider supports organic booking links and paid Hotel Ads.",
           "Obtain the Hotel Center account ID and owner contact."
         ]
       },
@@ -191,7 +191,7 @@ export const hotelAdsGuideBatch1 = [
         "heading": "Check what the booking engine can actually supply",
         "body": [
           "Ask whether the provider supports Hotel Center hotel lists, price updates, tax and fee information, occupancy-based pricing and landing-page templates. Confirm support for real-time or frequent refreshes when rates change.",
-          "A provider may offer Google free booking links but not campaign management, or campaign management without direct control of the price feed. Separate these responsibilities in the service agreement."
+          "A provider may offer Google organic booking links but not campaign management, or campaign management without direct control of the price feed. Separate these responsibilities in the service agreement."
         ],
         "checklist": [
           "Confirm Google hotel rates integration is supported.",
@@ -227,7 +227,7 @@ export const hotelAdsGuideBatch1 = [
         "heading": "Connect advertising only after the feed is stable",
         "body": [
           "Once the Hotel Center property and prices are healthy, link the correct Google Ads account through Data Manager. Paid campaigns require their own bidding strategy, conversion measurement and budget.",
-          "Do not interpret a live price feed as guaranteed paid placement. Hotel ad auctions and free booking link ranking remain separate."
+          "Do not interpret a live price feed as guaranteed paid placement. Hotel ad auctions and organic booking link ranking remain separate."
         ],
         "checklist": [
           "Verify Hotel Center participation and price accuracy.",
@@ -259,26 +259,26 @@ export const hotelAdsGuideBatch1 = [
   },
   {
     "slug": "enable-google-hotels-free-booking-links",
-    "title": "How to Enable Free Booking Links on Google Hotels",
-    "description": "A practical guide to Google free hotel booking links, eligibility, accurate hotel rates and direct booking performance without paid clicks.",
+    "title": "How to Enable Organic Booking Links on Google Hotels",
+    "description": "A practical guide to Google organic hotel booking links, eligibility, accurate hotel rates and direct booking performance without paid clicks.",
     "category": "Connectivity",
-    "primary": "Google free booking links hotels",
+    "primary": "Google organic booking links hotels",
     "intro": [
-      "Free booking links allow eligible hotel booking sites to appear in Google's hotel booking experiences without paying Google for the click. They are not the same as sponsored Hotel Ads and cannot be ranked higher simply by increasing an ad budget.",
+      "Organic booking links allow eligible hotel booking sites to appear in Google's hotel booking experiences without paying Google for the click. They are not the same as sponsored Hotel Ads and cannot be ranked higher simply by increasing an ad budget.",
       "To participate, hotels need an eligible property with accurate rates and a relevant landing page. Many hotel owners already have a connection through their booking engine or reservation-system provider."
     ],
     "flow": [
       "Eligible hotel on Google Maps",
       "Validated price and availability feed",
       "Bookable landing page",
-      "Free booking link opportunity"
+      "Organic booking link opportunity"
     ],
     "sections": [
       {
         "heading": "First, find out whether your hotel is already connected",
         "body": [
-          "Ask your booking engine whether the property participates in Google's free booking links through its Hotel Center integration. If so, avoid creating an unnecessary second integration.",
-          "Review your hotel in Google Search and Maps using plausible dates and occupancy, while remembering that Google does not guarantee a free booking link for every query."
+          "Ask your booking engine whether the property participates in Google's organic booking links through its Hotel Center integration. If so, avoid creating an unnecessary second integration.",
+          "Review your hotel in Google Search and Maps using plausible dates and occupancy, while remembering that Google does not guarantee an organic booking link for every query."
         ],
         "checklist": [
           "Contact the current connectivity provider.",
@@ -290,7 +290,7 @@ export const hotelAdsGuideBatch1 = [
         "heading": "Meet the listing and landing-page requirements",
         "body": [
           "The hotel should have correct identity details, a working price feed and a booking page matching the requested itinerary. Taxes, mandatory charges and cancellation details must be disclosed appropriately.",
-          "Google's free booking link ranking considers user value, landing-page experience and historical price accuracy. Paying for separate Hotel Ads does not improve the ranking of free booking links."
+          "Google's organic booking link ranking considers user value, landing-page experience and historical price accuracy. Paying for separate Hotel Ads does not improve the ranking of organic booking links."
         ],
         "checklist": [
           "Verify the hotel location and property details.",
@@ -305,7 +305,7 @@ export const hotelAdsGuideBatch1 = [
           "Once pricing is active, check property participation and any missing landing-page warnings. Rates may be filtered if they violate accuracy rules."
         ],
         "checklist": [
-          "Ask the provider to enable free booking link distribution.",
+          "Ask the provider to enable organic booking link distribution.",
           "Review Hotel Center property detail diagnostics.",
           "Correct any price mismatch samples."
         ]
@@ -313,28 +313,28 @@ export const hotelAdsGuideBatch1 = [
       {
         "heading": "Measure results separately from paid hotel ads",
         "body": [
-          "In Hotel Center, use Reports → Performance to review free versus paid booking-link activity by hotel, device and user country. For a fuller business view, align referral and booking-completion analytics with your booking engine.",
-          "Free booking links still require operational care: they can drive high-intent travellers, but direct reservations depend on availability, rates, booking UX and brand trust."
+          "In Hotel Center, use Reports → Performance to review organic versus paid booking-link activity by hotel, device and user country. For a fuller business view, align referral and booking-completion analytics with your booking engine.",
+          "Organic booking links still require operational care: they can drive high-intent travellers, but direct reservations depend on availability, rates, booking UX and brand trust."
         ],
         "checklist": [
-          "Review the free-link clicks trend weekly.",
+          "Review the organic-link clicks trend weekly.",
           "Compare direct booking revenue with booking-engine records.",
           "Improve the landing-page experience before adding ad spend."
         ]
       }
     ],
     "mistakes": [
-      "Believing that a free booking link is guaranteed to appear for every search.",
+      "Believing that an organic booking link is guaranteed to appear for every search.",
       "Mistaking a sponsored hotel ad for an unpaid booking link.",
       "Ignoring final checkout fees that differ from the feed."
     ],
     "faqs": [
       {
-        "q": "Does Google charge for free booking link clicks?",
-        "a": "No. Google's Hotel Center documentation says there is no click fee for free booking links."
+        "q": "Does Google charge for organic booking link clicks?",
+        "a": "No. Google's Hotel Center documentation says there is no click fee for organic booking links."
       },
       {
-        "q": "Can a hotel use both free booking links and paid Hotel Ads?",
+        "q": "Can a hotel use both organic booking links and paid Hotel Ads?",
         "a": "Yes. They use separate ranking processes and can both be eligible for the same booking module."
       }
     ],

@@ -31,7 +31,7 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Get a free growth plan for your UK hotel",
+    title: "Get a growth plan for your UK hotel",
     body: "Tell us about your hotel. We'll review your website, booking engine, Google listing, paid search, OTA content and email consent, then send a written plan with clear priorities.",
     defaultCountryCode: "+44",
     needs: [
@@ -99,7 +99,7 @@ const page: AgencyPageData = {
       {
         icon: "search",
         title: "Google Ads and Hotel Ads",
-        body: "Google Search and Hotel Ads campaigns for guests checking dates, with free booking links tied to your live rates.",
+        body: "Google Search and Hotel Ads campaigns for guests checking dates, with organic booking links tied to your live rates.",
         href: "/industries-we-serve/hotel-marketing-agency/hotel-google-ads/",
       },
       {
@@ -216,7 +216,7 @@ const page: AgencyPageData = {
         ],
         [
           "A common gap to check",
-          "Free booking links, which cost nothing per click[[GL12]], not connected to live rates.",
+          "Organic booking links, which cost nothing per click[[GL12]], not connected to live rates.",
           "A Google Business Profile with old photos, the wrong categories or no booking link.",
         ],
       ],
@@ -341,7 +341,7 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Want more guests booking your UK hotel direct?",
-    body: "Request a free growth plan: an audit of your channels in writing, a 90-day priority list and a marketing calendar for the year ahead, talked through on a call in UK hours.",
+    body: "Request a growth plan: an audit of your channels in writing, a 90-day priority list and a marketing calendar for the year ahead, talked through on a call in UK hours.",
   },
   sources: [
     { id: "UK18", label: "UKHospitality (SiteMinder data), Hotel booking trends 2026, Feb 2026", url: "https://www.ukhospitality.org.uk/hotel-booking-trends-2026-what-the-data-means-for-uk-hospitality/" },
@@ -355,7 +355,7 @@ const page: AgencyPageData = {
     { id: "GL13", label: "Google / Ipsos, AI and travel marketing search trends, Jul 2025", url: "https://business.google.com/us/think/search-and-video/ai-travel-marketing-search-trends/" },
     { id: "UK20", label: "Phocuswright, Travel Forward 2026: data, insights and trends", url: "https://www.phocuswright.com/Travel-Research/Research-Updates/2026/Travel-Forward-Data-Insights-and-Trends-for-2026" },
     { id: "GL6", label: "Alphabet, Q2 2025 earnings: CEO remarks (AI Overviews users)", url: "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2025/" },
-    { id: "GL12", label: "Google Hotel Center Help, Free booking links and Hotel ads", url: "https://support.google.com/hotelprices/answer/10472393?hl=en" },
+    { id: "GL12", label: "Google Hotel Center Help, Organic booking links and Hotel ads", url: "https://support.google.com/hotelprices/answer/10472393?hl=en" },
     { id: "UK17", label: "GOV.UK, UK bank holidays", url: "https://www.gov.uk/bank-holidays" },
     { id: "UK11", label: "GOV.UK, Apply for an electronic travel authorisation (ETA)", url: "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta" },
     { id: "UK12", label: "GOV.UK, No permission, no travel: UK set to enforce ETA scheme", url: "https://gov.uk/government/news/no-permission-no-travel-uk-set-to-enforce-eta-scheme" },

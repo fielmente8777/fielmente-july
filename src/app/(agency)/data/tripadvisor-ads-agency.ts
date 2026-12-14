@@ -26,7 +26,7 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Get a free Tripadvisor ads plan",
+    title: "Get a Tripadvisor ads plan",
     body: "Share your Tripadvisor listing and the countries your guests come from. We'll review the listing, your reviews and your competitors, and send a written plan with targeting, budget and what to fix first.",
     defaultCountryCode: "+91",
     needs: [
@@ -154,7 +154,7 @@ const page: AgencyPageData = {
       bullets: [
         "Sponsored Placements for visibility in traveller searches",
         "Direct rates in price comparison through your booking engine",
-        "Google Hotel Ads and free booking links in the same plan",
+        "Google Hotel Ads and organic booking links in the same plan",
         "One report across Tripadvisor, Google and your booking engine",
       ],
       image: { src: "https://images.unsplash.com/photo-1538061879026-7703d25d483c?w=1920&q=80&fm=jpg&fit=max", alt: "Traveller planning a trip on a world map" },
@@ -199,7 +199,7 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Ready to be chosen on Tripadvisor?",
-    body: "Get a free plan with the markets to target, the budget to start with and the listing fixes to make first.",
+    body: "Get a plan with the markets to target, the budget to start with and the listing fixes to make first.",
   },
   sources: [
     { id: "TA1", label: "Tripadvisor, Ads for restaurants", url: "https://www.tripadvisor.com/ForRestaurants/ads" },

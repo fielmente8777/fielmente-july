@@ -26,7 +26,7 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Get a free AI visibility check for your hotel",
+    title: "Get an AI visibility check for your hotel",
     body: "Share your hotel's name and website. We'll ask the main AI assistants about your hotel, note what they get right and wrong, time how fast your enquiries get a reply, and send a written plan.",
     defaultCountryCode: "+91",
     needs: [
@@ -149,14 +149,14 @@ const page: AgencyPageData = {
         ["AI-assisted creative", "First drafts of ad variations, captions and emails, edited and approved by our team and yours.", "Performance against previous versions, plus brand and fact checks before anything is published."],
         ["AI-assisted reporting", "Automated data pulls and first-draft insights, reviewed and signed off by your account lead.", "Whether the actions in each report move enquiries and bookings the following month."],
       ],
-      note: "OpenAI said in August 2026 that it would start showing ads on ChatGPT's Free and Go plans in India[[GL35]], the same month ChatGPT Ads reached 31 European countries[[GL34]]. Availability changes quickly, so we confirm what's open in your market before planning any spend.",
+      note: "OpenAI said in August 2026 that it would start showing ads on ChatGPT's no-cost and Go plans in India[[GL35]], the same month ChatGPT Ads reached 31 European countries[[GL34]]. Availability changes quickly, so we confirm what's open in your market before planning any spend.",
     },
     {
       kind: "split",
       eyebrow: "How we use AI",
       title: "A person checks everything AI produces",
       paragraphs: [
-        "AI writes fast and sounds sure of itself, including when it's wrong. A caption that invents a rooftop bar, or a chatbot that promises a free upgrade, costs more than it saves. So every AI draft we produce, from ad copy to a monthly report, is read by someone who knows your property before a guest sees it.",
+        "AI writes fast and sounds sure of itself, including when it's wrong. A caption that invents a rooftop bar, or a chatbot that promises a complimentary upgrade, costs more than it saves. So every AI draft we produce, from ad copy to a monthly report, is read by someone who knows your property before a guest sees it.",
         "Paid AI placements follow the same rule. ChatGPT labels its ads, keeps them separate from its answers, and OpenAI says advertising doesn't influence what ChatGPT recommends[[GL34]]. Buying ads won't change what the AI says about you. Its answers depend on what it can read and trust. OpenAI lists access for its search crawler as a condition for appearing in ChatGPT search, and says placement isn't guaranteed[[GL36]].",
       ],
       bullets: [
@@ -223,7 +223,7 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Find out what AI says about your hotel",
-    body: "Get a free AI visibility check and a step-by-step plan for answering every enquiry faster over the coming quarter.",
+    body: "Get an AI visibility check and a step-by-step plan for answering every enquiry faster over the coming quarter.",
   },
   sources: [
     { id: "GL8", label: "Google, Search at I/O 2026 (AI Mode users), May 2026", url: "https://blog.google/products-and-platforms/products/search/search-io-2026/" },
@@ -231,7 +231,7 @@ const page: AgencyPageData = {
     { id: "GL10", label: "Phocuswright, Travel Forward: data, insights and trends for 2026", url: "https://www.phocuswright.com/Travel-Research/Research-Updates/2026/Travel-Forward-Data-Insights-and-Trends-for-2026" },
     { id: "GL6", label: "Google, Alphabet Q2 2025 earnings remarks (AI Overviews users)", url: "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2025/" },
     { id: "GL7", label: "Google, AI Mode expands to more languages and locations, Oct 2025", url: "https://blog.google/products-and-platforms/products/search/ai-mode-expands-languages-locations/" },
-    { id: "GL35", label: "TechCrunch, OpenAI to show ads on ChatGPT's Free and Go tiers in India, Aug 2026", url: "https://techcrunch.com/2026/08/27/openai-to-start-showing-ads-on-chatgpts-free-and-go-tiers-in-india/" },
+    { id: "GL35", label: "TechCrunch, OpenAI to show ads on ChatGPT's no-cost and Go tiers in India, Aug 2026", url: "https://techcrunch.com/2026/08/27/openai-to-start-showing-ads-on-chatgpts-free-and-go-tiers-in-india/" },
     { id: "GL37", label: "OpenAI Help Center, Publishers and developers FAQ", url: "https://help.openai.com/en/articles/12627856-publishers-and-developers-faq" },
     { id: "GL30", label: "Google Search Central, AI features and your website", url: "https://developers.google.com/search/docs/appearance/ai-features" },
     { id: "GL34", label: "OpenAI, ChatGPT Ads expands across Europe, Aug 2026", url: "https://openai.com/index/chatgpt-ads-expands-across-europe/" },

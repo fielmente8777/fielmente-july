@@ -88,7 +88,7 @@ export const hotelAdsGuideBatch4 = [
   {
     "slug": "increase-direct-hotel-bookings-from-google",
     "title": "How to Get More Direct Hotel Bookings from Google Without Relying Entirely on OTAs",
-    "description": "Build a direct hotel booking strategy using Google Business Profile, free booking links, Hotel Ads, Search campaigns and conversion tracking.",
+    "description": "Build a direct hotel booking strategy using Google Business Profile, organic booking links, Hotel Ads, Search campaigns and conversion tracking.",
     "category": "Direct Bookings",
     "primary": "increase hotel direct bookings Google",
     "intro": [
@@ -115,15 +115,15 @@ export const hotelAdsGuideBatch4 = [
         ]
       },
       {
-        "heading": "Use free booking links as a baseline",
+        "heading": "Use organic booking links as a baseline",
         "body": [
-          "A compatible provider can supply Hotel Center rates and make a hotel eligible for free booking links. Google does not charge per click for these links, though visibility is not guaranteed.",
-          "Monitor hotel rate accuracy and booking links in Hotel Center, because poor pricing data can suppress both free and paid participation."
+          "A compatible provider can supply Hotel Center rates and make a hotel eligible for organic booking links. Google does not charge per click for these links, though visibility is not guaranteed.",
+          "Monitor hotel rate accuracy and booking links in Hotel Center, because poor pricing data can suppress both organic and paid participation."
         ],
         "checklist": [
           "Confirm connectivity partner participation.",
           "Validate property matching and prices.",
-          "Review free-link performance by property."
+          "Review organic-link performance by property."
         ]
       },
       {
@@ -159,7 +159,7 @@ export const hotelAdsGuideBatch4 = [
     "faqs": [
       {
         "q": "Can hotels appear in Google booking links without paying for ads?",
-        "a": "Yes. Eligible hotels can participate in free booking links through a compatible price feed."
+        "a": "Yes. Eligible hotels can participate in organic booking links through a compatible price feed."
       },
       {
         "q": "Should a hotel stop using OTAs entirely?",

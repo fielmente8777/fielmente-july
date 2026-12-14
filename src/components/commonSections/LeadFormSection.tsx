@@ -1,4 +1,4 @@
-// Inline "Get a free growth plan" section, used on industry and service pages.
+// Inline "Get a growth plan" section, used on industry and service pages.
 // The form is the shared LeadForm (useConsultationForm hook), like the agency page heroes.
 import LeadForm from "@/components/forms/LeadForm";
 import Container from "@/components/sectionComponants/Container";
@@ -27,7 +27,7 @@ export default function LeadFormSection({
     <section id="plan" className="scroll-mt-28 bg-[#F5F5F9] py-14 md:py-22">
       <Container className="grid lg:grid-cols-[0.9fr_1.1fr] gap-10 lg:gap-14 items-start">
         <div className="flex flex-col gap-4">
-          <Eyebrow>Free growth plan</Eyebrow>
+          <Eyebrow>Growth plan</Eyebrow>
           <SectionTitle>{title}</SectionTitle>
           <p className="text-base/relaxed text-[#55536E]">{body}</p>
           <ul className="mt-1 flex flex-col gap-3">

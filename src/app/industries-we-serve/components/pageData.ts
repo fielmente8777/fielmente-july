@@ -6,7 +6,7 @@ export const industriesWeServePageData = {
   subTitle:
     "Hospitality Marketing Agency with over 10+ Years of Experience in the industries we serve",
   cta: {
-    label: "Get Free Consultation",
+    label: "Get a Consultation",
     type: btnType,
   },
   sections: [

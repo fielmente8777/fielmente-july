@@ -14,7 +14,7 @@ export const ourPartnersPageData = {
         href: "/contact-us",
       },
       {
-        label: "Book a Free Consultation",
+        label: "Book a Consultation",
         href: "/contact-us",
       },
     ],
@@ -25,7 +25,7 @@ export const ourPartnersPageData = {
       "Our ecosystem includes top-tier technology and business partners to ensure reliability, performance, and growth.",
     cards: homePageData.businessPartnersData.cards,
     cta: {
-      label: "Book a Free Consultation",
+      label: "Book a Consultation",
       href: "/contact-us",
       type: btnType,
     },
@@ -33,14 +33,14 @@ export const ourPartnersPageData = {
   ctaSection: {
     title: "Start growing with Fielmente",
     description:
-      "Tell us about your property and get a free marketing audit with a plan to grow your direct bookings.",
+      "Tell us about your property and get a marketing audit with a plan to grow your direct bookings.",
     ctas: [
       {
-        label: "Get a Free Audit",
+        label: "Get an Audit",
         href: "/contact-us",
       },
       {
-        label: "Book a Free Consultation",
+        label: "Book a Consultation",
         href: "/contact-us",
       },
     ],

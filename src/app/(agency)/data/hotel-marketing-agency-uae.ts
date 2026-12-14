@@ -26,7 +26,7 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Ask for a free growth plan for your UAE hotel",
+    title: "Ask for a growth plan for your UAE hotel",
     body: "Tell us where your property is and who stays with you. We'll study your website, Google listing, ads, OTA rankings and reviews, and come back with a written plan for your emirate.",
     defaultCountryCode: "+971",
     needs: [
@@ -91,7 +91,7 @@ const page: AgencyPageData = {
     title: "Hotel marketing services for properties across the UAE",
     lede: "Choose the channels your hotel needs, or hand us the full plan. Every card opens a page with more detail.",
     items: [
-      { icon: "search", title: "Google Ads and Hotel Ads", body: "Search, Performance Max and hotel price ads by source market, plus Google's free booking links.", href: "/industries-we-serve/hotel-marketing-agency/hotel-google-ads/", platform: "google-ads" },
+      { icon: "search", title: "Google Ads and Hotel Ads", body: "Search, Performance Max and hotel price ads by source market, plus Google's organic booking links.", href: "/industries-we-serve/hotel-marketing-agency/hotel-google-ads/", platform: "google-ads" },
       { icon: "pin", title: "Local SEO", body: "A complete Google Business Profile, local citations and steady reviews, so you appear when guests search your emirate.", href: "/industries-we-serve/hotel-marketing-agency/hotel-local-seo/", platform: "google-maps" },
       { icon: "layers", title: "OTA management", body: "Content, rate plans, promotions and review replies on Booking.com, Expedia and Agoda, run alongside your direct channels.", href: "/hotel-ota-management/", platform: "booking" },
       { icon: "palm", title: "Beach and mountain resort marketing", body: "Campaigns for resorts in Ras Al Khaimah, Fujairah and Abu Dhabi, built around stays and experiences.", href: "/industries-we-serve/resort-marketing-agency/" },
@@ -226,7 +226,7 @@ const page: AgencyPageData = {
       a: "Gurugram is 1.5 hours ahead of Abu Dhabi. When your team arrives at 9am it's 10:30 for us, and our afternoon covers the rest of your working day. Your named account lead keeps a live dashboard up to date, answers on WhatsApp through the day and books a monthly video review in UAE hours.",
     },
     {
-      q: "What does the free growth plan include?",
+      q: "What does the growth plan include?",
       a: "A written review of your website, booking engine, Google listing, OTA content, reviews and any ad accounts, with the priorities we'd tackle in the first 90 days and how we'd measure them. There's no obligation to work with us afterwards.",
     },
   ],
@@ -246,7 +246,7 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Ready to grow direct bookings outside Dubai?",
-    body: "We'll send a free growth plan for your UAE hotel, setting out the source markets, channels and priorities for your next 90 days.",
+    body: "We'll send a growth plan for your UAE hotel, setting out the source markets, channels and priorities for your next 90 days.",
   },
   sources: [
     { id: "AE13", label: "Khaleej Times, UAE hotel revenues in 2025", url: "https://www.khaleejtimes.com/business/uae-hotel-revenues-jump-97-to-dh4921-billion-in-2025" },

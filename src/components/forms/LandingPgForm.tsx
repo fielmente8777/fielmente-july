@@ -100,7 +100,7 @@ const LandingPgForm = ({
       <FormShield />
       {/* Form title as text, not a heading: it is not a section of the page's content. */}
       <p className="text-xl md:text-2xl text-center font-semibold ">
-        Get A FREE Consultation!
+        Get A Consultation!
       </p>
       <p className={`font-medium text-center ${subTextColor && subTextColor}`}>
         Let&apos;s work on boosting your hotel&apos;s profitability!

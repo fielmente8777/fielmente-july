@@ -22,7 +22,7 @@ export const landingPageData = [
       subtitle: "Trusted by 500+ Hotels & Resorts Across 10+ Countries",
       description:
         "Worked with more than 500+ brands since 2020 across the globe we help to increase revenue through our marketing strategies and Eazotel product",
-      cta: "Get A FREE Consultation!",
+      cta: "Get A Consultation!",
       images: ["/home/Frame-3.png", "/landing-pages/images.png"],
     },
     businessPartnersData: {
@@ -126,7 +126,7 @@ export const landingPageData = [
         ],
       },
       cta: {
-        label: "Book My Free Consultation Call",
+        label: "Book My Consultation Call",
         type: btnType,
         href: contacts.WhatsAppCta,
         target: "_blank",
@@ -197,7 +197,7 @@ export const landingPageData = [
         //   target: "_blank",
         // },
         {
-          label: "Book a Free Strategy Call",
+          label: "Book a Strategy Call",
           type: btnType,
           href: contacts.WhatsAppCta,
           target: "_blank",
@@ -247,7 +247,7 @@ export const landingPageData = [
             "Rank higher on Google and attract booking ready travelers.",
           result: "Top 3 in 90 days on average",
           cta: {
-            label: "Book a free SEO audit",
+            label: "Book an SEO audit",
             type: btnType,
             href: contacts.WhatsAppCta,
             target: "_blank",
@@ -293,9 +293,9 @@ export const landingPageData = [
       ctaCard: {
         title: "Not sure where to start?",
         description:
-          "Free 15-minute strategy call. No sales pitch. Just clear growth advice.",
+          "15-minute strategy call. No sales pitch. Just clear growth advice.",
         cta: {
-          label: "Book My Free Consultation Call",
+          label: "Book My Consultation Call",
           type: btnType,
           href: contacts.WhatsAppCta,
           target: "_blank",

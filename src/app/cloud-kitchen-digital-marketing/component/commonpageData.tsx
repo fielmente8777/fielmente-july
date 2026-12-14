@@ -47,7 +47,7 @@ export const commonPageData = [
       },
     ],
     cta: {
-      label: "Get A Free Consultation",
+      label: "Get A Consultation",
       type: btnType,
     },
     whyNeedWebsite: {
@@ -73,7 +73,7 @@ export const commonPageData = [
         },
       ],
       cta: {
-        label: "Book A Free Consultation",
+        label: "Book A Consultation",
         type: btnType,
       },
     },

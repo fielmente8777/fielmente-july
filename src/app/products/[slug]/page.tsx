@@ -135,7 +135,7 @@ export default async function ProductPage({ params }: Props) {
                 data-cta="start-trial"
                 data-product={p.slug}
               >
-                Start 14-day free trial
+                Start 14-day trial
               </a>
               <a
                 className={`${s.btn} ${s.btnGhost}`}
@@ -323,7 +323,7 @@ export default async function ProductPage({ params }: Props) {
 
       <FinalCta
         heading={`See Fielmente ${p.name} working on your property`}
-        text="Try it free for 14 days, or book a walkthrough set up with your own rooms and rates."
+        text="Try it for 14 days, or book a walkthrough set up with your own rooms and rates."
         demoHref={demo}
         ctaSource={p.slug}
       />

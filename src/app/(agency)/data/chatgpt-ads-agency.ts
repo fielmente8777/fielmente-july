@@ -26,7 +26,7 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Get a free ChatGPT Ads plan",
+    title: "Get a ChatGPT Ads plan",
     body: "Tell us your property or brand, the markets you sell to and your best offers. We'll check whether ChatGPT Ads are open there, suggest the first campaign and the tracking it needs, and send a written plan.",
     defaultCountryCode: "+91",
     needs: [
@@ -45,7 +45,7 @@ const page: AgencyPageData = {
     title: "ChatGPT went from no ads to 89 countries in eight months",
     intro: [
       "OpenAI began testing ads in ChatGPT in the US in February 2026, added cost-per-click bidding and a self-serve Ads Manager in May, and opened self-serve buying to India, Europe, the Middle East and North Africa on 31 August[[CG4]][[CG5]]. Southeast Asia and Taiwan followed in September[[CG6]], and an expansion on 21 October took ChatGPT ads to 89 countries, with more than 100,000 advertisers having run campaigns[[CG4]].",
-      "The format is different from search ads. Ads appear only for adults on ChatGPT's Free and Go plans, they're labelled and kept apart from the answer, and OpenAI says they don't influence what ChatGPT recommends[[GL34]]. Instead of keywords, advertisers give ChatGPT \"context hints\" about the conversations they want to appear in[[CG4]]. For a hotel or restaurant, that means building campaigns around the planning questions guests actually ask.",
+      "The format is different from search ads. Ads appear only for adults on ChatGPT's no-cost and Go plans, they're labelled and kept apart from the answer, and OpenAI says they don't influence what ChatGPT recommends[[GL34]]. Instead of keywords, advertisers give ChatGPT \"context hints\" about the conversations they want to appear in[[CG4]]. For a hotel or restaurant, that means building campaigns around the planning questions guests actually ask.",
     ],
     stats: [
       { value: "89", label: "countries where ChatGPT ads run, after the 21 October 2026 expansion", source: "CG4" },
@@ -127,7 +127,7 @@ const page: AgencyPageData = {
       lede: "The timeline so far. It moves quickly, so we check your target markets before planning any spend.",
       columns: ["When", "What changed", "What it means for you"],
       rows: [
-        ["February 2026", "Ads tested in the US, on the Free and Go plans only[[CG4]].", "Paid placements in ChatGPT became real, for adults on the free tiers."],
+        ["February 2026", "Ads tested in the US, on the no-cost and Go plans only[[CG4]].", "Paid placements in ChatGPT became real, for adults on the no-cost tiers."],
         ["May 2026", "Self-serve Ads Manager and cost-per-click bidding in the US, with a pixel and Conversions API[[CG4]].", "Smaller advertisers could buy directly and measure conversions."],
         ["31 August 2026", "Self-serve buying opened in India, Europe, the Middle East and North Africa[[CG5]].", "Indian hotels and restaurants can run their own campaigns."],
         ["September 2026", "Rollout in Indonesia, Malaysia, the Philippines, Singapore, Thailand, Vietnam and Taiwan[[CG6]].", "Reach for properties that sell to Southeast Asian travellers."],
@@ -154,11 +154,11 @@ const page: AgencyPageData = {
       eyebrow: "Rules and limits",
       title: "What ChatGPT Ads can and can't do",
       paragraphs: [
-        "ChatGPT shows ads only to adults on its Free and Go plans; Plus, Pro and Enterprise users don't see them[[CG4]]. OpenAI has said it keeps ads away from users under 18 and from sensitive topics such as health, mental health and politics[[CG4]]. That matters for wellness retreats, whose campaigns have to be built around travel and retreat planning rather than health claims.",
+        "ChatGPT shows ads only to adults on its no-cost and Go plans; Plus, Pro and Enterprise users don't see them[[CG4]]. OpenAI has said it keeps ads away from users under 18 and from sensitive topics such as health, mental health and politics[[CG4]]. That matters for wellness retreats, whose campaigns have to be built around travel and retreat planning rather than health claims.",
         "Ads are labelled as sponsored and kept separate from the answer[[GL34]]. They won't make ChatGPT recommend you, and nobody can promise that they will. What a campaign can do is put a relevant offer in front of someone at the moment they're deciding, and send them to a page that makes booking easy.",
       ],
       bullets: [
-        "Shown to adults on Free and Go plans only",
+        "Shown to adults on no-cost and Go plans only",
         "Labelled as sponsored and separate from ChatGPT's answer",
         "Matched to conversation context rather than single keywords",
         "Bought per click or by impression, with conversion tracking",
@@ -175,7 +175,7 @@ const page: AgencyPageData = {
     },
     {
       q: "Who sees ChatGPT ads?",
-      a: "Adults using ChatGPT's Free and Go plans. Users on Plus, Pro and Enterprise don't see ads, and OpenAI has said it doesn't show ads to people under 18 or next to sensitive topics such as health and politics.",
+      a: "Adults using ChatGPT's no-cost and Go plans. Users on Plus, Pro and Enterprise don't see ads, and OpenAI has said it doesn't show ads to people under 18 or next to sensitive topics such as health and politics.",
     },
     {
       q: "Can you get our hotel recommended in ChatGPT's answers?",
@@ -215,14 +215,14 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Ready to test ChatGPT Ads properly?",
-    body: "Get a free plan with the first campaign, the landing page it needs and the numbers we'll judge it on.",
+    body: "Get a plan with the first campaign, the landing page it needs and the numbers we'll judge it on.",
   },
   sources: [
     { id: "CG4", label: "PPC Land, Advertisers in 26 more countries gain ChatGPT ads, bringing the total to 89, Oct 2026", url: "https://ppc.land/advertisers-in-26-more-countries-gain-chatgpt-ads-bringing-the-total-to-89/" },
     { id: "CG5", label: "IANS via New Kerala, Indian advertisers get direct access to ChatGPT ads, 31 Aug 2026", url: "https://www.newkerala.com/news/a/indian-advertisers-get-direct-access-chatgpt-ads-as-516.htm" },
     { id: "CG6", label: "Digital Applied, Where ChatGPT ads are sold: every market and date, Oct 2026", url: "https://www.digitalapplied.com/blog/where-chatgpt-ads-are-sold-every-market-and-date" },
     { id: "GL34", label: "OpenAI, ChatGPT Ads expands across Europe, Aug 2026", url: "https://openai.com/index/chatgpt-ads-expands-across-europe/" },
-    { id: "GL35", label: "TechCrunch, OpenAI to show ads on ChatGPT's Free and Go tiers in India, Aug 2026", url: "https://techcrunch.com/2026/08/27/openai-to-start-showing-ads-on-chatgpts-free-and-go-tiers-in-india/" },
+    { id: "GL35", label: "TechCrunch, OpenAI to show ads on ChatGPT's no-cost and Go tiers in India, Aug 2026", url: "https://techcrunch.com/2026/08/27/openai-to-start-showing-ads-on-chatgpts-free-and-go-tiers-in-india/" },
   ],
 };
 

@@ -27,14 +27,14 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Get a free direct booking plan",
+    title: "Get a direct booking plan",
     body: "Send us your website and, if you have it, your channel mix. We'll check your booking engine, rate parity, Google presence and enquiry follow-up, and show where direct bookings are leaking.",
     defaultCountryCode: "+91",
     needs: [
       "Lower OTA commission costs",
       "A new or better booking engine",
       "Rate parity and member rates",
-      "Brand search and free booking links",
+      "Brand search and organic booking links",
       "WhatsApp, CRM and email",
       "Website conversion",
       "Everything",
@@ -62,7 +62,7 @@ const page: AgencyPageData = {
     points: [
       {
         title: "Win the guests who search your name",
-        body: "A guest who types your hotel's name has already chosen you. If an OTA listing or ad sits above your website, you pay commission on a guest you'd already won. Brand search ads, a complete Google Business Profile and free booking links keep that guest with you, and clicks on free booking links cost nothing[[GL12]].",
+        body: "A guest who types your hotel's name has already chosen you. If an OTA listing or ad sits above your website, you pay commission on a guest you'd already won. Brand search ads, a complete Google Business Profile and organic booking links keep that guest with you, and clicks on organic booking links cost nothing[[GL12]].",
       },
       {
         title: "Price is the first thing guests check",
@@ -84,7 +84,7 @@ const page: AgencyPageData = {
     ],
     withList: [
       "Parity checked every week, with member rates and perks only direct guests get",
-      "Brand campaigns, free booking links and a complete Google profile for your name",
+      "Brand campaigns, organic booking links and a complete Google profile for your name",
       "Every call, chat and form logged in one CRM and followed up the same day",
       "Pre-arrival, post-stay and return-visit messages that bring guests back direct",
     ],
@@ -118,7 +118,7 @@ const page: AgencyPageData = {
     steps: [
       { when: "Week 1", title: "Channel and leak audit", body: "Your channel mix, parity across OTAs, booking engine steps on a phone, Google profile, brand search results and how fast enquiries get a reply." },
       { when: "Weeks 2–4", title: "Fix the booking path", body: "Booking engine set-up or clean-up, rate rules, a direct-only offer, and tracking from first click to confirmed booking." },
-      { when: "Weeks 4–8", title: "Win your brand search", body: "Brand campaigns, free booking links where your booking engine supports them, and a complete Google Business Profile with a booking link." },
+      { when: "Weeks 4–8", title: "Win your brand search", body: "Brand campaigns, organic booking links where your booking engine supports them, and a complete Google Business Profile with a booking link." },
       { when: "Month 3 onwards", title: "Grow repeat and direct share", body: "CRM, WhatsApp and email journeys for past guests, and a monthly report on direct share, commission saved and cost per direct booking." },
     ],
   },
@@ -131,7 +131,7 @@ const page: AgencyPageData = {
       columns: ["Where it leaks", "What the guest sees", "What we do"],
       rows: [
         ["Rate parity", "A lower price on an OTA than on your website.", "Weekly parity checks across your main OTAs, fixes in the channel manager, and a member rate or perk so your site is never the worse deal."],
-        ["Brand search", "OTA ads and listings above your own site when they search your name.", "Brand search ads, a complete Google Business Profile and free booking links, so your website is the obvious result."],
+        ["Brand search", "OTA ads and listings above your own site when they search your name.", "Brand search ads, a complete Google Business Profile and organic booking links, so your website is the obvious result."],
         ["Mobile booking engine", "Too many steps, a slow page, or a total price that only appears at the end.", "Dates and prices on the first screen, the full price shown before payment, and familiar payment options."],
         ["Slow replies", "A missed call at night, or a WhatsApp message answered the next day.", "A shared WhatsApp inbox, missed-call follow-up and an AI reservation assistant that replies in seconds."],
         ["No reason to book direct", "The same rate and terms as the OTA, with less certainty about the booking.", "Direct-only perks such as breakfast, late check-out or flexible cancellation, shown clearly on the website and in ads."],
@@ -189,7 +189,7 @@ const page: AgencyPageData = {
       a: "Not always. We test your current engine on a phone and fix what we can. If it is slow or hides the total price until the last step, we can move you to the Eazotel booking engine, which 120+ hotels use.",
     },
     {
-      q: "What are free booking links, and how do we get them?",
+      q: "What are organic booking links, and how do we get them?",
       a: "They're the unpaid links to booking sites, including a hotel's own website, that Google shows with a hotel's prices in search and Maps. Clicks cost nothing. To appear, your rates need to reach Google Hotel Center through a connection, usually from your booking engine or channel manager provider.",
     },
     {
@@ -227,7 +227,7 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Ready to take bookings back from the OTAs?",
-    body: "Get a free direct booking plan showing where bookings leak today, what to fix first, and how we'll measure the change.",
+    body: "Get a direct booking plan showing where bookings leak today, what to fix first, and how we'll measure the change.",
   },
   sources: [
     { id: "GL11", label: "EHL Insights, Hotel OTAs: their business model explained, May 2026", url: "https://insights.ehl.edu/hotel-otas" },
@@ -235,7 +235,7 @@ const page: AgencyPageData = {
     { id: "GL4", label: "HOTREC, European Hotel Distribution Study 2026 (2,713 hotels, 2025 data)", url: "https://www.hotrec.eu/media/static/files/import/all_news_2026_2026_35/full-study_european-hotel-distribution-study-2026_hotrec.pdf" },
     { id: "GL40", label: "HOTREC, European Hotel Distribution Study 2026: direct share 2013–2025", url: "https://www.hotrec.eu/media/static/files/import/all_news_2026_2026_35/full-study_european-hotel-distribution-study-2026_hotrec.pdf" },
     { id: "GL41", label: "HOTREC, European Hotel Distribution Study 2026: OTA rate undercutting", url: "https://www.hotrec.eu/media/static/files/import/all_news_2026_2026_35/full-study_european-hotel-distribution-study-2026_hotrec.pdf" },
-    { id: "GL12", label: "Google Hotel Center Help, Free booking links", url: "https://support.google.com/hotelprices/answer/10472393?hl=en" },
+    { id: "GL12", label: "Google Hotel Center Help, Organic booking links", url: "https://support.google.com/hotelprices/answer/10472393?hl=en" },
     { id: "FM2", label: "Fielmente, Google Ads case studies", url: "https://fielmente.com/case-study/" },
   ],
 };

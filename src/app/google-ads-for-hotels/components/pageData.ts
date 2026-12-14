@@ -104,7 +104,7 @@ export const included = [
 
 export const faqs = [
   {
-    q: "What does the free audit include?",
+    q: "What does the audit include?",
     a: "A scored review of your Google Ads account, landing page and conversion tracking, a benchmark against the hospitality accounts we manage, and a target cost per enquiry for your property.",
   },
   {

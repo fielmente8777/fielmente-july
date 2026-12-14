@@ -169,7 +169,7 @@ const FormOld = () => {
     >
       <FormShield />
       <p className="text-xl lg:text-[1.8rem]/[2.5rem] font-normal text-primary2">
-        Get A <b className="capitalize">FREE</b> Consultation!
+        Get A Consultation!
       </p>
       {/* <p className="text-gray-primary max-md:text-sm">
         Fill in your details and a Venue Specialist will get back to you

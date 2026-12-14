@@ -20,7 +20,7 @@ export const testimonialsData = {
     description: "Real feedback from real hoteliers across India.",
     testimonials: data,
     cta: {
-      label: "Book a Free Consultation Call",
+      label: "Book a Consultation Call",
       href: "",
     },
   },
@@ -29,7 +29,7 @@ export const testimonialsData = {
     description:
       "Talk to Fielmente about growing your direct bookings and reducing OTA dependency.",
     cta: {
-      label: "Book a Free Consultation",
+      label: "Book a Consultation",
       href: "",
     },
   },

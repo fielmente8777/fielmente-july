@@ -141,7 +141,7 @@ export const resortAngles: AngleSet = {
     ],
     faqs: [
       { q: "What makes a resort newsworthy?", a: "Something new or unusual: a new wing or experience, a strong local or sustainability angle, a notable chef, an anniversary, an award, or a seasonal event. A good story matters more than the size of the resort." },
-      { q: "Do you invite journalists to stay?", a: "Yes, when it suits the publication. We agree the itinerary with you and make sure visits lead to coverage, not just a free stay." },
+      { q: "Do you invite journalists to stay?", a: "Yes, when it suits the publication. We agree the itinerary with you and make sure visits lead to coverage, not just a complimentary stay." },
       { q: "How do you measure PR for a resort?", a: "Coverage secured, the audience of each outlet, links to your website, and the visits and enquiries that follow each piece." },
     ],
   },

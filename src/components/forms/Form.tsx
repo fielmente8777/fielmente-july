@@ -35,12 +35,12 @@ const Form = () => {
     <form
       onSubmit={handleSubmit}
       noValidate
-      aria-label="Get a free quote"
+      aria-label="Get a quote"
       className="relative flex flex-col gap-3 rounded-[22px] border border-white/20 bg-white/10 p-5 sm:p-6 shadow-[0_24px_60px_rgba(0,0,0,0.45)] backdrop-blur-md"
     >
       <FormShield />
       <div className="mb-1 text-white text-left">
-        <p className="text-xl font-semibold">Get a free quote</p>
+        <p className="text-xl font-semibold">Get a quote</p>
         <p className="mt-1 text-sm text-white/80">Share your details and our team will get back to you.</p>
       </div>
 
@@ -131,7 +131,7 @@ const Form = () => {
           "Sending…"
         ) : (
           <>
-            Get a FREE Quote!
+            Get a Quote!
             <span className="flex aspect-square w-7 items-center justify-center rounded-full bg-black text-white">
               <MdArrowOutward />
             </span>

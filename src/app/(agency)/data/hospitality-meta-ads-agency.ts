@@ -26,7 +26,7 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Get a free Meta ads plan",
+    title: "Get a Meta ads plan",
     body: "Share your Instagram and Facebook pages and, if you advertise already, read-only access to Ads Manager. We'll review creative, audiences, tracking and landing pages, and send a written plan.",
     defaultCountryCode: "+91",
     needs: [
@@ -180,7 +180,7 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Want Meta ads judged on bookings?",
-    body: "Get a free plan with campaigns, creative and the tracking to measure them on enquiries and bookings.",
+    body: "Get a plan with campaigns, creative and the tracking to measure them on enquiries and bookings.",
   },
   sources: [
     { id: "MT1", label: "Meta for Developers, Travel ads (Advantage+ catalog ads for travel)", url: "https://developers.facebook.com/docs/marketing-api/travel-ads" },

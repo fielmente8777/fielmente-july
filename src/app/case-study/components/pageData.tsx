@@ -21,7 +21,7 @@ export const caseStudyPageData = {
     title: "Want Results Like These?",
     description: "Let's discuss what Fielmente can do for your property's direct bookings.",
     cta: {
-      label: "Book a Free Consultation",
+      label: "Book a Consultation",
       href: "",
     },
   },

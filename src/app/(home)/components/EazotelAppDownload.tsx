@@ -87,7 +87,7 @@ function WhatsAppScreen() {
         </div>
       </div>
       <div className="space-y-2 bg-[#ECE5DD] px-3 py-3 text-[11px] leading-snug" style={{ minHeight: 330 }}>
-        <p className="max-w-[80%] rounded-lg rounded-tl-none bg-white p-2">Hi, is a pool villa free from 22 to 24 March for 2 adults?</p>
+        <p className="max-w-[80%] rounded-lg rounded-tl-none bg-white p-2">Hi, is a pool villa available from 22 to 24 March for 2 adults?</p>
         <p className="ml-auto max-w-[80%] rounded-lg rounded-tr-none bg-[#DCF8C6] p-2">Hello Priya! Yes, it&apos;s available. ₹14,500 a night with breakfast.</p>
         <p className="ml-auto max-w-[80%] rounded-lg rounded-tr-none bg-[#DCF8C6] p-2">Shall I send the booking link?</p>
         <p className="max-w-[80%] rounded-lg rounded-tl-none bg-white p-2">Yes please 🙏</p>
@@ -250,7 +250,7 @@ export default function EazotelAppDownload() {
               </span>
               <FiArrowUpRight className="ml-2 text-xl text-white/75 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
             </a>
-            <span className="text-sm text-white/60">Free to download, for Android</span>
+            <span className="text-sm text-white/60">Available for Android</span>
           </div>
         </div>
 

@@ -101,7 +101,7 @@ export const aboutUsPageData = {
     title: "GET STARTED",
     subTitle: "Let s Work Together!",
     description: [
-      "Get a free consultation and let us know your restaurants and hotel business idea to turn it into an amazing digital asset.",
+      "Get a consultation and let us know your restaurants and hotel business idea to turn it into an amazing digital asset.",
     ],
 
     action: {

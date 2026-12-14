@@ -20,7 +20,7 @@ import {
 const PAGE_URL = "https://fielmente.com/google-ads-for-hotels/";
 const TITLE = "Google Ads for Hotels & Resorts | Fielmente";
 const DESCRIPTION =
-  "Fielmente runs Google Ads for hotels, resorts and wellness retreats — more direct enquiries at a lower cost per enquiry. Get a free Google Ads audit.";
+  "Fielmente runs Google Ads for hotels, resorts and wellness retreats — more direct enquiries at a lower cost per enquiry. Get a Google Ads audit.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -264,7 +264,7 @@ export default function GoogleAdsForHotelsPage() {
               href="#audit"
               className="mt-2.5 inline-flex self-start items-center min-h-13 px-7 rounded-[10px] bg-orange-primary text-white font-semibold hover:bg-glaucous-3"
             >
-              Get my free audit
+              Get my audit
             </a>
           </div>
           <ul className="grid sm:grid-cols-2 gap-4 md:gap-4.5">
@@ -307,7 +307,7 @@ export default function GoogleAdsForHotelsPage() {
                 Find out what your enquiries should cost.
               </h2>
               <p className="text-[15px]/relaxed md:text-[17px]/relaxed text-white">
-                Free audit, no obligation. Most properties hear back within 3 working days.
+                Audit with no obligation. Most properties hear back within 3 working days.
               </p>
             </div>
             <div className="flex flex-col gap-3 shrink-0">
@@ -315,7 +315,7 @@ export default function GoogleAdsForHotelsPage() {
                 href="#audit"
                 className="inline-flex justify-center items-center min-h-14 px-8 rounded-[10px] bg-primary2 text-white text-[17px] font-semibold hover:text-skyBlue"
               >
-                Get my free audit
+                Get my audit
               </a>
               <a
                 href={contacts.WhatsAppCta}

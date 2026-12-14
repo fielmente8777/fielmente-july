@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   title: "Restaurant Marketing Agency in Dubai | SEO, Ads & Growth",
 
   description:
-    "Top restaurant marketing agency in Dubai. Boost your sales with SEO, social media, ads, and food aggregator optimization. Get a free consultation today.",
+    "Top restaurant marketing agency in Dubai. Boost your sales with SEO, social media, ads, and food aggregator optimization. Get a consultation today.",
 
   keywords: [
     "restaurant marketing agency Dubai",

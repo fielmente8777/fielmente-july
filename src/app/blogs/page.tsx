@@ -265,12 +265,12 @@ export default async function Blogs({ searchParams }: { searchParams: BlogsSearc
             <div className="max-w-2xl">
               <h2 className="text-2xl font-bold md:text-3xl">Want these ideas working for your property?</h2>
               <p className="mt-3 text-white/75 md:text-lg">
-                Get a free marketing audit of your website, Google profile and ads from the Fielmente team.
+                Get a marketing audit of your website, Google profile and ads from the Fielmente team.
               </p>
             </div>
             <CtaBtn
               type="button"
-              label="Get My Free Audit"
+              label="Get My Audit"
               className="rounded-full border-none bg-orange-primary text-white md:text-lg"
             />
           </div>

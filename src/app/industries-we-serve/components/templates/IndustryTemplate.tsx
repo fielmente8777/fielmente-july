@@ -34,7 +34,7 @@ import {
 } from "../../data/industries";
 import { serviceHref, serviceTypes } from "../../data/services";
 
-/** Free Google Ads audit (the paid-traffic landing page). */
+/** Google Ads audit (the paid-traffic landing page). */
 const AUDIT_URL = "/google-ads-for-hotels/#audit";
 
 /** Agency landing pages linked from each industry page. */
@@ -275,7 +275,7 @@ export default function IndustryTemplate({ I }: { I: IndustryProfile }) {
                 href={AUDIT_URL}
                 className="font-semibold text-sapphireBlue hover:underline"
               >
-                Get a free Google Ads audit
+                Get a Google Ads audit
               </Link>
             </p>
           )}
@@ -336,7 +336,7 @@ export default function IndustryTemplate({ I }: { I: IndustryProfile }) {
         title={`How we work with ${I.plural}`}
         steps={[
           {
-            title: "Free audit",
+            title: "Audit",
             body: "We review your website, Google profile, social media and ads against nearby competitors.",
           },
           {
@@ -419,7 +419,7 @@ export default function IndustryTemplate({ I }: { I: IndustryProfile }) {
 
       <LeadFormSection
         pageKeyword={`${I.label} (industry page)`}
-        title={`Get a free growth plan for your ${I.noun}`}
+        title={`Get a growth plan for your ${I.noun}`}
         body={`Tell us where you are today. Within a few working days we'll send a written plan with priorities for ${I.goal}, the channels to use and a realistic target.`}
         points={[
           "A review of your website, Google profile, ads and listings",
@@ -431,7 +431,7 @@ export default function IndustryTemplate({ I }: { I: IndustryProfile }) {
 
       <CtaBandSection
         title={`Ready to grow your ${I.noun}?`}
-        body={`Book a free consultation. We'll review your marketing and show you where more ${I.goal} can come from.`}
+        body={`Book a consultation. We'll review your marketing and show you where more ${I.goal} can come from.`}
         actions={
           <>
             <ConsultButton />

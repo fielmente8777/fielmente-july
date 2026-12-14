@@ -130,7 +130,7 @@ export const homestayAngles: AngleSet = {
     ],
     faqs: [
       { q: "Do micro-influencers work for small properties?", a: "Often better than large accounts. Their audiences are smaller but closer to your guests, and they are more likely to share an honest, detailed experience." },
-      { q: "Should we pay creators or offer a free stay?", a: "Many smaller creators accept a stay in exchange for agreed content. We agree terms in writing before they arrive." },
+      { q: "Should we pay creators or offer a complimentary stay?", a: "Many smaller creators accept a stay in exchange for agreed content. We agree terms in writing before they arrive." },
       { q: "How do we know if it worked?", a: "Each creator gets a tracked link or code to your website or WhatsApp, so you can see enquiries and bookings from their posts." },
     ],
   },

@@ -235,7 +235,7 @@ const FormNew = () => {
     >
       <FormShield />
       <p className="text-xl lg:text-[1.8rem]/[2.5rem] font-normal text-primary2">
-        Get A <b className="capitalize">FREE</b> Consultation!
+        Get A Consultation!
       </p>
 
       {formData.map((data, index) => (

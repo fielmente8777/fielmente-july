@@ -27,7 +27,7 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Get a free SEO review for your property",
+    title: "Get an SEO review for your property",
     body: "Send us your website. We'll check indexing, speed, local listings, schema and how AI answers describe you, then send a prioritised list of fixes.",
     defaultCountryCode: "+91",
     needs: [
@@ -224,7 +224,7 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Find out what's holding your website back",
-    body: "Get a free SEO review with the technical, local and content fixes that will matter most for your bookings over the next 90 days.",
+    body: "Get an SEO review with the technical, local and content fixes that will matter most for your bookings over the next 90 days.",
   },
   sources: [
     { id: "GL13", label: "Google (Ipsos research, 10 countries, Jul 2025), AI and travel search trends", url: "https://business.google.com/us/think/search-and-video/ai-travel-marketing-search-trends/" },

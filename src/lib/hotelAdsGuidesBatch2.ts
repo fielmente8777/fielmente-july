@@ -73,7 +73,7 @@ export const hotelAdsGuideBatch2 = [
     "faqs": [
       {
         "q": "Can Google stop showing links for inaccurate hotel rates?",
-        "a": "Yes. Google states that poor or failed price accuracy can restrict or turn off hotel ads and free booking links."
+        "a": "Yes. Google states that poor or failed price accuracy can restrict or turn off hotel ads and organic booking links."
       },
       {
         "q": "Where can I see mismatch examples?",
@@ -215,7 +215,7 @@ export const hotelAdsGuideBatch2 = [
       {
         "heading": "What a direct booking setup still requires",
         "body": [
-          "A verified Business Profile does not by itself create a live hotel price feed. For free booking links or eligible hotel ad formats, there must be rates, availability and an appropriately matched bookable landing page.",
+          "A verified Business Profile does not by itself create a live hotel price feed. For organic booking links or eligible hotel ad formats, there must be rates, availability and an appropriately matched bookable landing page.",
           "Similarly, Hotel Center participation does not guarantee placement in local search packs; Google's local listing systems and hotel booking systems evaluate different signals."
         ],
         "checklist": [

@@ -26,7 +26,7 @@ const page: AgencyPageData = {
     ],
   },
   form: {
-    title: "Get a free OTA ads review",
+    title: "Get an OTA ads review",
     body: "Tell us which OTAs you sell on and which dates are hard to fill. We'll look at your listings, ranking and any ads or visibility programmes you pay for, and send a written plan.",
     defaultCountryCode: "+91",
     needs: [
@@ -179,7 +179,7 @@ const page: AgencyPageData = {
   ],
   cta: {
     title: "Want OTA ads that only run when they pay?",
-    body: "Get a free review of your listings, rankings and OTA ad spend, with a plan for the dates you need to fill.",
+    body: "Get a review of your listings, rankings and OTA ad spend, with a plan for the dates you need to fill.",
   },
   sources: [
     { id: "GL11", label: "EHL Insights, Hotel OTAs: their business model explained, May 2026", url: "https://insights.ehl.edu/hotel-otas" },
