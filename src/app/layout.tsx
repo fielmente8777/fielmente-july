@@ -8,7 +8,9 @@ import PopupForm from "@/components/pop-ups/PopupForm";
 import MobileNav from "@/components/navbars/MobileNav";
 import Whatsapp from "@/components/ContactButton/WhatsApp";
 import Script from "next/script";
-import Salesiq from "@/components/zohochatbot/Salesiq";
+// Zoho SalesIQ chat replaced by Eazbot (Dec 2026)
+// import Salesiq from "@/components/zohochatbot/Salesiq";
+import Eazbot from "@/components/eazbot/Eazbot";
 import OffscreenMotionPause from "@/components/OffscreenMotionPause";
 import { buildSiteMenu } from "@/components/navbars/menuData";
 
@@ -224,7 +226,7 @@ export default function RootLayout({
           }}
         />
 
-        <Salesiq />
+        {/* <Salesiq /> */}
 
         <Script
           src="https://cdn-in.pagesense.io/js/60034673689/951315c77e9d4021b7f24a6ebc690257.js"
@@ -297,6 +299,7 @@ export default function RootLayout({
           <Whatsapp />
           <OffscreenMotionPause />
         </AppProvider>
+        <Eazbot />
       </body>
     </html>
   );
