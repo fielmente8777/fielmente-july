@@ -66,16 +66,16 @@ const LandingPageForm = ({ title, bold }: { title: string; bold: string }) => {
 
     try {
       const { data } = await axios.post(
-        `https://nexon.eazotel.com/eazotel/addcontacts`,
+        `https://gn.eazotel.com/api/v1/public/leads`,
         // `https://www.privyr.com/api/v1/incoming-leads/0vZfjMQw/7lHAUjtz#generic-webhook`,
         {
-          Domain: contacts.formDomain,
+          domain: contacts.formDomain,
           email: userEmail,
-          Name: userName,
-          Contact: `${countryCode}${userPhone}`,
-          Description: userMessage,
-          created_from: "webform",
-          source_url: window.location.href,
+          name: userName,
+          phone: `${countryCode}${userPhone}`,
+          message: userMessage,
+          source: "webform",
+          sourceUrl: window.location.href,
           // email: userEmail,
           // name: userName,
           // phone: `${countryCode}${userPhone}`,
@@ -88,7 +88,7 @@ const LandingPageForm = ({ title, bold }: { title: string; bold: string }) => {
         }
       );
 
-      if (data?.Status) {
+      if (data?.success) {
       // if (data.success) {
         setFormRes(true);
         setUserName("");

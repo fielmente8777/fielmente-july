@@ -17,7 +17,7 @@ import { NextResponse } from "next/server";
 import { contacts } from "../../../../contact";
 import { emailError, LeadPayload, MIN_FILL_MS, nameError, phoneError } from "@/lib/leadGuard";
 
-const CRM_ENDPOINT = "https://nexon.eazotel.com/eazotel/addcontacts";
+const CRM_ENDPOINT = "https://gn.eazotel.com/api/v1/public/leads";
 const WINDOW_MS = 10 * 60 * 1000;
 const MAX_PER_IP = 5;
 
@@ -104,20 +104,20 @@ export async function POST(request: Request) {
       method: "POST",
       headers: { "Content-Type": "application/json", Origin: "https://fielmente.com", Referer: String(body.sourceUrl || "https://fielmente.com/") },
       body: JSON.stringify({
-        Domain: contacts.formDomain,
-        Name: name,
+        domain: contacts.formDomain,
+        name: name,
         email,
-        Contact: fullPhone,
-        Description: String(body.description ?? "").slice(0, 2000),
-        created_from: "webform",
-        source_url: String(body.sourceUrl ?? "").slice(0, 500),
+        phone: fullPhone,
+        message: String(body.description ?? "").slice(0, 2000),
+        source: "webform",
+        sourceUrl: String(body.sourceUrl ?? "").slice(0, 500),
       }),
     });
     const data = await res.json().catch(() => ({}));
-    if (!res.ok || !data?.Status) {
+    if (!res.ok || !data?.success) {
       // Let the visitor retry if the CRM did not take it.
       recentPhones.delete(fullPhone);
-      return NextResponse.json({ Status: false, message: data?.message || "Something went wrong. Please try again." }, { status: 502 });
+      return NextResponse.json({ Status: false, message: data?.error?.message || data?.message || "Something went wrong. Please try again." }, { status: 502 });
     }
     return ok();
   } catch (e) {
