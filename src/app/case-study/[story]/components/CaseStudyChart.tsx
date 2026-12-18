@@ -14,6 +14,8 @@ interface CaseStudyChartProps {
   /** Months (YYYY-MM) from which the "after" period starts; bars from here are highlighted. */
   highlightFrom?: string;
   note?: string;
+  /** Line under the title; defaults to the Google Ads wording. */
+  subtitle?: string;
 }
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -23,7 +25,7 @@ const label = (m: string) => {
 };
 const fmt = (n: number) => n.toLocaleString("en-IN");
 
-const CaseStudyChart: React.FC<CaseStudyChartProps> = ({ title, data, highlightFrom, note }) => {
+const CaseStudyChart: React.FC<CaseStudyChartProps> = ({ title, data, highlightFrom, note, subtitle }) => {
   if (!data.length) return null;
   const W = 760;
   const H = 300;
@@ -44,7 +46,7 @@ const CaseStudyChart: React.FC<CaseStudyChartProps> = ({ title, data, highlightF
       <figcaption className="mb-3">
         <span className="block text-lg font-bold text-primary2">{title}</span>
         <span className="text-sm text-[#55536E]">
-          Tracked enquiries per month from Google Ads (calls, WhatsApp chats, forms and booking clicks).
+          {subtitle ?? "Tracked enquiries per month from Google Ads (calls, WhatsApp chats, forms and booking clicks)."}
         </span>
       </figcaption>
       <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`${title}. Peak: ${fmt(peak.enquiries)} enquiries in ${label(peak.month)}.`} className="w-full h-auto">

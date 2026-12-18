@@ -20,6 +20,8 @@ export interface CaseStudy {
   monthly?: MonthlyPoint[];
   monthlyHighlightFrom?: string;
   monthlyNote?: string;
+  /** Line under the chart title, when the enquiries do not come from Google Ads. */
+  monthlySubtitle?: string;
 }
 
 /** A no-cost Unsplash photo (unsplash.com/license) for a banner, served through next/image. */
@@ -587,6 +589,77 @@ export const casStudiesData: CaseStudy[] = [
           "• Expand content for ‘near me’ and seasonal travel keywords.",
           "• Continue building authority with backlinks.",
           "• Leverage ranking success in paid campaigns to boost bookings.",
+        ],
+      },
+    ],
+  },
+  {
+    // Full story (Google Ads, Meta, SEO, Google Maps, content, Eazotel chatbot and WhatsApp), Jun 2025 – Dec 2026.
+    // Visual sections: ./NaturovilleStory.tsx. Marketing metrics only, agreed with the client: no revenue or booking figures.
+    slug: "naturoville-wellness-resort",
+    metaData: {
+      title: "Wellness Resort Marketing Case Study: Naturoville, Rishikesh | Fielmente",
+      description: "How Fielmente and Eazotel grew Naturoville Wellness Resort's enquiries 85% and took it to #1 on Google Maps for Rishikesh naturopathy searches.",
+    },
+    className: "object-contain",
+    img: "/clientsLogo/naturoville.png",
+    hotelImg: "/case-study/naturoville/shirodhara.webp",
+    hotelImgAlt: "Shirodhara therapy at Naturoville Wellness Resort",
+    title: "Full-Funnel Case Study: Naturoville Wellness Resort",
+    description: "18 months of Google and Meta ads, SEO, Google Maps, content, chatbot and WhatsApp for a 23-acre Ayurveda resort near Rishikesh: enquiries up 85% and #1 on Maps.",
+    metrics: [
+      { label: "Enquiries a month", value: "647", note: "up from about 350 before us (+85%)" },
+      { label: "Enquiries logged", value: "10,822", note: "Jul 2025 – Dec 2026, every channel" },
+      { label: "Cost per Google Ads conversion", value: "₹188", note: "264 conversions in 5 days after the relaunch" },
+      { label: "Google Maps position", value: "#1", note: "naturopathy centre in rishikesh; wellness retreat in uttarakhand" },
+      { label: "Map searches in the top 5", value: "7 of 8", note: "up from 1 of 8 when we started" },
+      { label: "Backlinks built", value: "3,094", note: "to the website and the Google profile" },
+      { label: "Domain Authority", value: "20", note: "up from 16" },
+      { label: "People reached on Meta in 30 days", value: "13 lakh", note: "at ₹5.73 per 1,000 impressions" },
+    ],
+    metricsNote: "Enquiries and sources come from Naturoville’s own reservations tracker and include every channel, not only ads. Enquiries are not confirmed bookings.",
+    monthly: [
+      { month: "2025-01", enquiries: 251 },
+      { month: "2025-02", enquiries: 405 },
+      { month: "2025-03", enquiries: 294 },
+      { month: "2025-04", enquiries: 277 },
+      { month: "2025-05", enquiries: 382 },
+      { month: "2025-06", enquiries: 492 },
+      { month: "2025-07", enquiries: 286 },
+      { month: "2025-08", enquiries: 814 },
+      { month: "2025-09", enquiries: 726 },
+      { month: "2025-10", enquiries: 652 },
+      { month: "2025-11", enquiries: 612 },
+      { month: "2025-12", enquiries: 736 },
+      { month: "2026-01", enquiries: 744 },
+      { month: "2026-02", enquiries: 521 },
+      { month: "2026-03", enquiries: 898 },
+      { month: "2026-04", enquiries: 751 },
+      { month: "2026-05", enquiries: 680 },
+      { month: "2026-06", enquiries: 727 },
+      { month: "2026-07", enquiries: 537 },
+      { month: "2026-08", enquiries: 598 },
+      { month: "2026-09", enquiries: 374 },
+      { month: "2026-10", enquiries: 422 },
+      { month: "2026-11", enquiries: 562 },
+    ],
+    monthlyHighlightFrom: "2025-08",
+    monthlySubtitle: "Enquiries per month from every channel (chatbot, WhatsApp, phone, forms and Meta), as logged by the resort's reservations team.",
+    monthlyNote: "Source: Naturoville reservations team’s enquiry tracker, all channels, Jan 2025 – Nov 2026. January to June 2025 is before Fielmente (about 350 a month); July 2025 was the changeover. Highlighted months average 647.",
+    data: [
+      {
+        title: "Overview",
+        lists: [
+          "<b>Brand:</b> Naturoville Wellness Resort and Cabanas by the Pool",
+          "<b>Location:</b> Haridwar–Dehradun road, near Rishikesh, Uttarakhand, India",
+          "<b>Services:</b> Google Ads, Meta Ads, SEO, Google Maps and local citations, social media, shoots and influencers, landing pages, Eazotel chatbot and WhatsApp",
+          "<b>Period:</b> June 2025 to December 2026",
+        ],
+      },
+      {
+        title: "How We Measured",
+        description: [
+          "Enquiries and their sources come from the resort’s own reservations tracker, so they include every channel and the reservations team’s work, not only ads. Google Ads figures come from the account and our review calls; Google Maps positions were checked by our team; Domain Authority and organic visits are SEO-tool estimates. Enquiries are not confirmed bookings, and no revenue or booking figures are published here.",
         ],
       },
     ],

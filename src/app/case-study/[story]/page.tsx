@@ -11,6 +11,7 @@ import { notFound } from "next/navigation";
 import CaseStudyChart from "./components/CaseStudyChart";
 import CaseStudyKpis, { kpisFromResults } from "./components/CaseStudyKpis";
 import NaadWellnessStory, { NaadWellnessHero } from "./components/NaadWellnessStory";
+import NaturovilleStory, { NaturovilleHero } from "./components/NaturovilleStory";
 import VillaAntillaInsights from "./components/VillaAntillaInsights";
 
 interface Params {
@@ -95,6 +96,8 @@ export default async function Page(props: Params) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
       {data.slug === "naad-wellness" ? (
         <NaadWellnessHero />
+      ) : data.slug === "naturoville-wellness-resort" ? (
+        <NaturovilleHero />
       ) : data.slug === "villa-antilla-black-friday-2026" ? (
         <section className="relative isolate overflow-hidden bg-[#17143f] text-white">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,rgba(242,102,51,0.17),transparent_57%)]" />
@@ -204,7 +207,7 @@ export default async function Page(props: Params) {
 
       {hasKpis && (
         <SectionWithContainer sectionClassName="">
-          <h2 id={data.slug === "naad-wellness" ? "naad-results" : data.slug === "villa-antilla-black-friday-2026" ? "villa-results" : data.slug === "pearl-courtyard-varanasi-google-business-profile-calls" ? "pearl-results" : undefined} className="mb-5 scroll-mt-28 text-[1.75rem]/[2.5rem] text-primary2 font-semibold">Results at a glance</h2>
+          <h2 id={data.slug === "naad-wellness" ? "naad-results" : data.slug === "naturoville-wellness-resort" ? "naturoville-results" : data.slug === "villa-antilla-black-friday-2026" ? "villa-results" : data.slug === "pearl-courtyard-varanasi-google-business-profile-calls" ? "pearl-results" : undefined} className="mb-5 scroll-mt-28 text-[1.75rem]/[2.5rem] text-primary2 font-semibold">Results at a glance</h2>
           <CaseStudyKpis kpis={kpis} metrics={data.metrics} />
           {data.metricsNote && (
             <p className="mt-4 text-sm/relaxed text-[#55536E]">{data.metricsNote}</p>
@@ -216,6 +219,7 @@ export default async function Page(props: Params) {
                 data={data.monthly}
                 highlightFrom={data.monthlyHighlightFrom}
                 note={data.monthlyNote}
+                subtitle={data.monthlySubtitle}
               />
             </div>
           )}
@@ -223,6 +227,7 @@ export default async function Page(props: Params) {
       )}
 
       {data.slug === "naad-wellness" && <NaadWellnessStory />}
+      {data.slug === "naturoville-wellness-resort" && <NaturovilleStory />}
       {data.slug === "villa-antilla-black-friday-2026" && (
         <SectionWithContainer sectionClassName="">
           <VillaAntillaInsights />
