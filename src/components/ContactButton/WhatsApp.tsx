@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import { FaPhoneAlt, FaWhatsapp } from "react-icons/fa";
 import { contacts } from "../../../contact";
+import { trackWhatsAppClick } from "@/lib/trackWhatsAppClick";
 
 /**
  * Floating contact buttons on every page: call above WhatsApp, stacked at bottom left.
@@ -39,6 +40,7 @@ export default function Whatsapp() {
         href={whatsappHref}
         target="_blank"
         rel="noreferrer noopener"
+        onClick={trackWhatsAppClick}
         aria-label="Chat on WhatsApp"
         title="Chat on WhatsApp"
         className="whatsapp-button flex h-12 w-12 items-center justify-center rounded-full bg-green-500 text-white shadow-2xl transition-colors hover:bg-green-600"
