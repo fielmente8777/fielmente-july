@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useDebounce } from "./useDebounce";
 import { emailError, nameError, phoneError } from "@/lib/leadGuard";
 import { submitLead } from "@/lib/submitLead";
+import { useOnVisitorCountry } from "@/hooks/useVisitorCountry";
 
 declare global {
   interface Window {
@@ -46,6 +47,11 @@ const useConsultationForm = ({
   const [formData, setFormData] =
     useState<ConsultationFormData>(initialFormData);
   const [errors, setErrors] = useState<FormErrors>({});
+
+  // Start with the visitor's own country code, unless they have already picked another one.
+  const visitorCountry = useOnVisitorCountry(({ code }) =>
+    setFormData((prev) => (prev.countryCode === initialFormData.countryCode ? { ...prev, countryCode: code } : prev))
+  );
 
   const debouncedEmail = useDebounce(formData.email, 500);
   const debouncedPhone = useDebounce(formData.phone, 500);
@@ -167,7 +173,7 @@ const useConsultationForm = ({
 
   // reset form
   const resetForm = () => {
-    setFormData(initialFormData);
+    setFormData({ ...initialFormData, countryCode: visitorCountry?.code ?? initialFormData.countryCode });
     setErrors({});
   };
 

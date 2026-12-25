@@ -5,6 +5,7 @@ import { countries } from "@/utils/countryCode";
 import { OutlineCallIcon, OutlineDrpopdown, OutlineMail, OutlineMessageIcon, OutlineUserIcon, WhatsAppIcon } from "@/utils/icons";
 import { nameError, phoneError } from "@/lib/leadGuard";
 import { submitLead } from "@/lib/submitLead";
+import { useOnVisitorCountry } from "@/hooks/useVisitorCountry";
 import FormShield from "./FormShield";
 import Link from "next/link";
 import React, { useEffect, useRef, useState } from "react";
@@ -15,7 +16,8 @@ const PopUpForm = () => {
     const [userEmail, setUserEmail] = useState("");
     const [userMessage, setUserMessage] = useState("");
     const [userPhone, setUserPhone] = useState("");
-    const [countryCode, setCountryCode] = useState("+91"); // Default country code
+    const [countryCode, setCountryCode] = useState("+91"); // Until the visitor's country is known
+    const visitorCountry = useOnVisitorCountry(({ code }) => setCountryCode((prev) => (prev === "+91" ? code : prev)));
     const [formRes, setFormRes] = useState(false);
     const [emailErrorMessage, setEmailErrorMessage] = useState("");
     const [errorMessage, setErrorMessage] = useState("");
@@ -85,7 +87,7 @@ const PopUpForm = () => {
                 setUserEmail("");
                 setUserMessage("");
                 setUserPhone("");
-                setCountryCode("+91"); // Reset country code
+                setCountryCode(visitorCountry?.code ?? "+91"); // Reset country code
                 window.open("/thank-you/", "_blank");
             } else {
                 alert(result.message || "Something went wrong!");
