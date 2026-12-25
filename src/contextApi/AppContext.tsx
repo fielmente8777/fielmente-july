@@ -2,6 +2,7 @@
 
 import React, { createContext, useContext, useState } from "react";
 import { contacts, WhatsAppEmbeddedMessage } from "../../contact";
+import { trackWhatsAppClick } from "@/lib/trackWhatsAppClick";
 
 type WhatsappPosition = "left" | "right";
 
@@ -56,6 +57,10 @@ export const AppProvider = ({ children }: { children: React.ReactNode }) => {
     button?: HTMLButtonElement,
     btnClickText?: string
   ) => {
+    // Google Ads conversion in GTM listens for "click_whatsapp" (same event as lp.fielmente.com).
+    // Sent before the request below so a slow reply never loses the click.
+    trackWhatsAppClick();
+
     try {
       const currentPath = pathname ?? window.location.pathname;
 
