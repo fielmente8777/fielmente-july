@@ -3,6 +3,8 @@ import { countries } from "@/utils/countryCode";
 import CountryCodeOptions from "@/components/forms/CountryCodeOptions";
 import FormShield from "@/components/forms/FormShield";
 import { submitLead } from "@/lib/submitLead";
+import { phoneError } from "@/lib/leadGuard";
+import { useOnVisitorCountry } from "@/hooks/useVisitorCountry";
 import { useRouter } from "next/navigation";
 import React, { useState, useEffect, useRef } from "react";
 
@@ -20,6 +22,8 @@ const OtaForm = () => {
     userPhone: "",
   });
   const [countryCode, setCountryCode] = useState("+91");
+  // Start with the visitor's own country code, unless they have already picked another one.
+  const visitorCountry = useOnVisitorCountry(({ code }) => setCountryCode((prev) => (prev === "+91" ? code : prev)));
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [errors, setErrors] = useState({
     email: "",
@@ -45,11 +49,11 @@ const OtaForm = () => {
 
   const handlePhoneChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const value = e.target.value.replace(/\D/g, "");
-    if (value.length <= 10) {
+    if (value.length <= (countryCode === "+91" ? 10 : 15)) {
       setFormData((prev) => ({ ...prev, userPhone: value }));
       setErrors((prev) => ({
         ...prev,
-        phone: value.length < 10 ? "Please enter a valid number" : "",
+        phone: phoneError(countryCode, value) ?? "",
       }));
     }
   };
@@ -63,8 +67,9 @@ const OtaForm = () => {
       isValid = false;
     }
 
-    if (formData.userPhone.length !== 10) {
-      newErrors.phone = "Phone number must be exactly 10 digits";
+    const phoneProblem = phoneError(countryCode, formData.userPhone);
+    if (phoneProblem) {
+      newErrors.phone = phoneProblem;
       isValid = false;
     }
 
@@ -101,7 +106,7 @@ const OtaForm = () => {
           userMessage: "",
           userPhone: "",
         });
-        setCountryCode("+91");
+        setCountryCode(visitorCountry?.code ?? "+91");
         window.open("/thank-you/", "_blank");
       } else {
         alert(data.message || "Something went wrong. Please try again.");
