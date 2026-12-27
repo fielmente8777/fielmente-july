@@ -37,9 +37,10 @@ const FormNew = () => {
     countryCode: "+91",
   });
   // Start with the visitor's own country code, unless they have already picked another one.
-  const visitorCountry = useOnVisitorCountry(({ code }) =>
-    setFormState((prev) => (prev.countryCode === "+91" ? { ...prev, countryCode: code } : prev))
-  );
+  const pickedCode = useRef(false);
+  const visitorCountry = useOnVisitorCountry(({ code }) => {
+    if (!pickedCode.current) setFormState((prev) => ({ ...prev, countryCode: code }));
+  });
   
   const [formRes, setFormRes] = useState(false);
   const [validationErrors, setValidationErrors] = useState<ValidationErrors>({});
@@ -188,7 +189,10 @@ const FormNew = () => {
             id="countryCode"
             name="countryCode"
             value={formState.countryCode}
-            onChange={(e) => setFormState(prev => ({ ...prev, countryCode: e.target.value }))}
+            onChange={(e) => {
+              pickedCode.current = true;
+              setFormState(prev => ({ ...prev, countryCode: e.target.value }));
+            }}
             className="w-auto bg-transparent rounded-lg text-[#333333] focus:outline-none"
             style={{ inlineSize: `${formState.countryCode.length + 2}ch` }}
             aria-label="Country Code"

@@ -23,7 +23,10 @@ const OtaForm = () => {
   });
   const [countryCode, setCountryCode] = useState("+91");
   // Start with the visitor's own country code, unless they have already picked another one.
-  const visitorCountry = useOnVisitorCountry(({ code }) => setCountryCode((prev) => (prev === "+91" ? code : prev)));
+  const pickedCode = useRef(false);
+  const visitorCountry = useOnVisitorCountry(({ code }) => {
+    if (!pickedCode.current) setCountryCode(code);
+  });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [errors, setErrors] = useState({
     email: "",
@@ -133,7 +136,10 @@ const OtaForm = () => {
         <div className="flex gap-2 w-full text-lg divide-x divide-[#D7D7D7]">
           <select
             value={countryCode}
-            onChange={(e) => setCountryCode(e.target.value)}
+            onChange={(e) => {
+              pickedCode.current = true;
+              setCountryCode(e.target.value);
+            }}
             className="bg-transparent ps-2 w-fit text-[#333333] focus:outline-none"
             style={{ inlineSize: `${countryCode.length + 6.5}ch` }}
             aria-label="Country Code"

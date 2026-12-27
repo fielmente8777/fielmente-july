@@ -17,7 +17,10 @@ const PopUpForm = () => {
     const [userMessage, setUserMessage] = useState("");
     const [userPhone, setUserPhone] = useState("");
     const [countryCode, setCountryCode] = useState("+91"); // Until the visitor's country is known
-    const visitorCountry = useOnVisitorCountry(({ code }) => setCountryCode((prev) => (prev === "+91" ? code : prev)));
+    const pickedCode = useRef(false);
+    const visitorCountry = useOnVisitorCountry(({ code }) => {
+        if (!pickedCode.current) setCountryCode(code);
+    });
     const [formRes, setFormRes] = useState(false);
     const [emailErrorMessage, setEmailErrorMessage] = useState("");
     const [errorMessage, setErrorMessage] = useState("");
@@ -185,6 +188,7 @@ const PopUpForm = () => {
                                         key={country.name}
                                         onClick={(e) => {
                                             e.preventDefault();
+                                            pickedCode.current = true;
                                             setCountryCode(country.code);
                                             setIsOpen(false); // Close after selection
                                         }}
