@@ -21,7 +21,7 @@ const Form = () => {
 
   const handlePhoneChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const value = e.target.value.replace(/\D/g, ""); // digits only
-    if (value.length <= 10) setFieldValue("phone", value);
+    if (value.length <= (formData.countryCode === "+91" ? 10 : 15)) setFieldValue("phone", value);
   };
 
   const errorText = (name: string) =>

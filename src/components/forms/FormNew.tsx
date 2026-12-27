@@ -4,6 +4,8 @@ import CountryCodeOptions from "@/components/forms/CountryCodeOptions";
 import { FillMail, FillMessage, FillPhone, FillUser } from "@/utils/OldFormIcons";
 import FormShield from "@/components/forms/FormShield";
 import { submitLead } from "@/lib/submitLead";
+import { phoneError } from "@/lib/leadGuard";
+import { useOnVisitorCountry } from "@/hooks/useVisitorCountry";
 import React, { ChangeEvent, FormEvent, useCallback, useMemo, useState, useEffect, useRef } from "react";
 import CustomCaptchaForm from "./CaptchaForm";
 
@@ -34,6 +36,11 @@ const FormNew = () => {
     userPhone: "",
     countryCode: "+91",
   });
+  // Start with the visitor's own country code, unless they have already picked another one.
+  const pickedCode = useRef(false);
+  const visitorCountry = useOnVisitorCountry(({ code }) => {
+    if (!pickedCode.current) setFormState((prev) => ({ ...prev, countryCode: code }));
+  });
   
   const [formRes, setFormRes] = useState(false);
   const [validationErrors, setValidationErrors] = useState<ValidationErrors>({});
@@ -48,10 +55,8 @@ const FormNew = () => {
   // Validation functions
   const validatePhone = useCallback((phone: string): string => {
     if (!phone) return "Phone number is required";
-    if (phone.length !== 10) return "Phone number must be exactly 10 digits";
-    if (!/^\d+$/.test(phone)) return "Phone number must contain only digits";
-    return "";
-  }, []);
+    return phoneError(formState.countryCode, phone) ?? "";
+  }, [formState.countryCode]);
 
   const validateEmail = useCallback((email: string): string => {
     if (!email) return "Email is required";
@@ -67,7 +72,7 @@ const FormNew = () => {
 
   // Event handlers
   const handlePhoneChange = useCallback((e: ChangeEvent<HTMLInputElement>) => {
-    const value = e.target.value.replace(/\D/g, "").slice(0, 10);
+    const value = e.target.value.replace(/\D/g, "").slice(0, formState.countryCode === "+91" ? 10 : 15);
     setFormState(prev => ({ ...prev, userPhone: value }));
     
     if (value.length > 0) {
@@ -76,7 +81,7 @@ const FormNew = () => {
         phone: validatePhone(value),
       }));
     }
-  }, [validatePhone]);
+  }, [validatePhone, formState.countryCode]);
 
   const handleEmailChange = useCallback((e: ChangeEvent<HTMLInputElement>) => {
     const value = e.target.value;
@@ -141,7 +146,7 @@ const FormNew = () => {
           userEmail: "",
           userMessage: "",
           userPhone: "",
-          countryCode: "+91",
+          countryCode: visitorCountry?.code ?? "+91",
         });
         setCaptchaInput("");
         setValidationErrors({});
@@ -157,7 +162,7 @@ const FormNew = () => {
     } finally {
       setFormRes(false);
     }
-  }, [formState, captchaInput, captcha, validateEmail, validatePhone, validateCaptcha]);
+  }, [formState, captchaInput, captcha, validateEmail, validatePhone, validateCaptcha, visitorCountry]);
 
   // Memoized form configuration
   const formData = useMemo(() => [
@@ -184,7 +189,10 @@ const FormNew = () => {
             id="countryCode"
             name="countryCode"
             value={formState.countryCode}
-            onChange={(e) => setFormState(prev => ({ ...prev, countryCode: e.target.value }))}
+            onChange={(e) => {
+              pickedCode.current = true;
+              setFormState(prev => ({ ...prev, countryCode: e.target.value }));
+            }}
             className="w-auto bg-transparent rounded-lg text-[#333333] focus:outline-none"
             style={{ inlineSize: `${formState.countryCode.length + 2}ch` }}
             aria-label="Country Code"

@@ -1,8 +1,12 @@
 // Checks shared by the website forms (in the browser) and the /api/lead route (on the server),
 // so a real visitor sees the same rule as an error message before the server would refuse it.
 
-/** Hidden field that people never see or fill in. Bots that fill every input fill this one too. */
-export const HONEYPOT_FIELD = "company_website";
+/**
+ * Hidden field that people never see or fill in. Bots that fill every input fill this one too.
+ * The name and label must not look like contact details: Chrome's autofill and password managers ignore
+ * autocomplete="off", and can fill the old "Company website" field for real visitors, who are then dropped.
+ */
+export const HONEYPOT_FIELD = "leave_empty";
 
 /** Nobody types a name, phone number and email in under this time; form-filling bots do. */
 export const MIN_FILL_MS = 3000;

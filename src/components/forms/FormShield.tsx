@@ -70,8 +70,20 @@ export default function FormShield() {
       {/* Off-screen, not display:none (some bots skip hidden fields), and out of the tab order. */}
       <div aria-hidden="true" style={{ position: "absolute", left: "-10000px", top: "auto", width: 1, height: 1, overflow: "hidden" }}>
         <label>
-          Company website
-          <input type="text" name={HONEYPOT_FIELD} tabIndex={-1} autoComplete="off" defaultValue="" />
+          Leave this empty
+          {/* The data attributes tell 1Password, LastPass, Bitwarden, Dashlane and Proton Pass to skip it. */}
+          <input
+            type="text"
+            name={HONEYPOT_FIELD}
+            tabIndex={-1}
+            autoComplete="off"
+            defaultValue=""
+            data-1p-ignore=""
+            data-lpignore="true"
+            data-bwignore=""
+            data-form-type="other"
+            data-protonpass-ignore="true"
+          />
         </label>
       </div>
       {/* Turnstile box: a full-width last row, so it never takes a column of a one-line form. */}

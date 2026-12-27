@@ -6,9 +6,10 @@
 import useConsultationForm from "@/hooks/useConsultationForm";
 import { countries } from "@/utils/countryCode";
 import CountryCodeOptions from "@/components/forms/CountryCodeOptions";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { LuArrowRight } from "react-icons/lu";
 import FormShield from "@/components/forms/FormShield";
+import { useOnVisitorCountry } from "@/hooks/useVisitorCountry";
 
 const TRACKING_PARAMS = ["gclid", "gbraid", "wbraid", "fbclid", "utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content"];
 
@@ -52,7 +53,7 @@ export default function LeadForm({
   const { formData, isSubmitting, handleSubmit, handleChange, errors, setFieldValue } = useConsultationForm({
     includeMessage: true,
     onSubmitSuccess: () => {
-      // The hook resets the phone code to +91; put back the code shown in the dropdown.
+      // The hook resets the phone code; put back the code shown in the dropdown.
       setFieldValue("countryCode", country.split("|")[1] || defaultCountryCode);
       setExtra({ property: "", type: PROPERTY_TYPES[0], location: "", need: needs[0] ?? "", website: "" });
       window.dataLayer = window.dataLayer || [];
@@ -66,6 +67,14 @@ export default function LeadForm({
   // country as well as the code. Default to the main market for each code.
   const PREFERRED: Record<string, string> = { "+1": "USA", "+44": "GBR", "+971": "ARE", "+91": "IND" };
   const [country, setCountry] = useState(`${PREFERRED[defaultCountryCode] ?? ""}|${defaultCountryCode}`);
+
+  // Show the visitor's own country instead, unless they have already picked one.
+  const pickedCountry = useRef(false);
+  useOnVisitorCountry(({ name, code }) => {
+    if (pickedCountry.current) return;
+    setCountry(`${name}|${code}`);
+    setFieldValue("countryCode", code);
+  });
 
   // Default the phone country code for this market, and read ad-click parameters once.
   useEffect(() => {
@@ -138,6 +147,7 @@ export default function LeadForm({
             name="countryCode"
             value={selectedCountry}
             onChange={(e) => {
+              pickedCountry.current = true;
               setCountry(e.target.value);
               setFieldValue("countryCode", e.target.value.split("|")[1]);
             }}

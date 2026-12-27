@@ -37,8 +37,14 @@ const ok = () => NextResponse.json({ Status: true });
 const refuse = (message: string) => NextResponse.json({ Status: false, message }, { status: 400 });
 const mask = (phone: string) => phone.replace(/\d(?=\d{3})/g, "•");
 
-function dropped(reason: string, phone: string) {
-  console.warn(`[lead] dropped (${reason}) ${mask(phone)}`);
+function dropped(reason: string, phone: string, body: LeadPayload, request: Request) {
+  // Enough to tell a bot from a real visitor later: the page, whether an ad brought them, time taken, browser.
+  const url = String(body.sourceUrl ?? "").slice(0, 500);
+  const page = url.replace(/[?#].*$/, "");
+  const fromAd = /[?&](gclid|gbraid|wbraid)=/.test(url);
+  const agent = (request.headers.get("user-agent") || "none").slice(0, 160);
+  const country = request.headers.get("x-vercel-ip-country") || "?";
+  console.warn(`[lead] dropped (${reason}) ${mask(phone)} page=${page} ad=${fromAd} ms=${Number(body.elapsedMs)} country=${country} agent=${agent}`);
   return ok();
 }
 
@@ -78,8 +84,8 @@ export async function POST(request: Request) {
   const now = Date.now();
   prune(now);
 
-  if (body.hp) return dropped("honeypot", fullPhone);
-  if (typeof body.elapsedMs !== "number" || body.elapsedMs < MIN_FILL_MS) return dropped("too fast", fullPhone);
+  if (body.hp) return dropped("honeypot", fullPhone, body, request);
+  if (typeof body.elapsedMs !== "number" || body.elapsedMs < MIN_FILL_MS) return dropped("too fast", fullPhone, body, request);
 
   const problem = nameError(name) || phoneError(countryCode, phone) || emailError(email);
   if (problem) {
@@ -87,9 +93,9 @@ export async function POST(request: Request) {
     return refuse(problem);
   }
 
-  if (recentPhones.has(fullPhone)) return dropped("duplicate", fullPhone);
+  if (recentPhones.has(fullPhone)) return dropped("duplicate", fullPhone, body, request);
   const ipTimes = recentByIp.get(ip) ?? [];
-  if (ipTimes.length >= MAX_PER_IP) return dropped("too many from one IP", fullPhone);
+  if (ipTimes.length >= MAX_PER_IP) return dropped("too many from one IP", fullPhone, body, request);
 
   if (!(await turnstilePasses(body.turnstileToken, ip))) {
     console.warn(`[lead] refused (turnstile) ${mask(fullPhone)}`);
